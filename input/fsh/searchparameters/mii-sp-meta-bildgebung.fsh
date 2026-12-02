@@ -220,6 +220,42 @@ Usage: #definition
 * target[+] = #DiagnosticReport
 * target[+] = #DocumentReference
 
+Instance: mii-sp-meta-imaging-study-bodyweight
+InstanceOf: SearchParameter
+Usage: #definition
+* insert SP_Publisher
+* insert Version
+* insert LicenseCodeableCCBY40Instance
+* insert SP_Profile
+* name = "MII_SP_Bildgebung_Imaging_Study_Bodyweight"
+* status = #active
+* experimental = false
+* date = "2026-12-02"
+* description = "Suchparameter für ImagingStudy.Extension.Bodyweight"
+* code = #body-weight
+* base = #ImagingStudy
+* type = #reference
+* expression = "ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht').value"
+* target = #Observation
+
+Instance: mii-sp-meta-imaging-study-bodyheight
+InstanceOf: SearchParameter
+Usage: #definition
+* insert SP_Publisher
+* insert Version
+* insert LicenseCodeableCCBY40Instance
+* insert SP_Profile
+* name = "MII_SP_Bildgebung_Imaging_Study_Bodyheight"
+* status = #active
+* experimental = false
+* date = "2026-12-02"
+* description = "Suchparameter für ImagingStudy.Extension.Bodyheight"
+* code = #body-height
+* base = #ImagingStudy
+* type = #reference
+* expression = "ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse').value"
+* target = #Observation
+
 Instance: mii-sp-meta-imaging-study-number-series
 InstanceOf: SearchParameter
 Usage: #definition
