@@ -522,6 +522,16 @@ Migration-generated proposal describing the resource types and search parameters
         "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?bildgebungsgrund=Verdacht auf`"
       },
       {
+        "name" : "body-height",
+        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight",
+        "type" : "reference"
+      },
+      {
+        "name" : "body-weight",
+        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight",
+        "type" : "reference"
+      },
+      {
         "name" : "contrast-bolus",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-contrast-bolus",
         "type" : "token",

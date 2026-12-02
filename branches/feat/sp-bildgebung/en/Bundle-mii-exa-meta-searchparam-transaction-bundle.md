@@ -12230,6 +12230,156 @@
     }
   },
   {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/SearchParameter/mii-sp-meta-imaging-study-bodyweight",
+    "resource" : {
+      "resourceType" : "SearchParameter",
+      "id" : "mii-sp-meta-imaging-study-bodyweight",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.meta"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0-ballot"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"]
+      },
+      "text" : {
+        "status" : "extensions",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"SearchParameter_mii-sp-meta-imaging-study-bodyweight\"> </a><p class=\"res-header-id\"><b>Generated Narrative: SearchParameter mii-sp-meta-imaging-study-bodyweight</b></p><a name=\"mii-sp-meta-imaging-study-bodyweight\"> </a><a name=\"hcmii-sp-meta-imaging-study-bodyweight\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-meta-searchparameter.html\">MII PR Meta SearchParameter</a></p></div><p><b>Artifact Version Algorithm</b>: <a href=\"http://hl7.org/fhir/R5/codesystem-version-algorithm.html#version-algorithm-semver\">Version Algorithm: semver</a> (SemVer)</p><p><b>Artifact Version Policy</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes package}\">Package</span></p><p><b>url</b>: <a href=\"SearchParameter-mii-sp-meta-imaging-study-bodyweight.html\">MII_SP_Bildgebung_Imaging_Study_Bodyweight</a></p><p><b>version</b>: 2027.0.0-ballot</p><p><b>name</b>: MII_SP_Bildgebung_Imaging_Study_Bodyweight</p><p><b>status</b>: Active</p><p><b>experimental</b>: false</p><p><b>date</b>: 2026-12-02</p><p><b>publisher</b>: Medizininformatik Initiative</p><p><b>contact</b>: <a href=\"https://www.medizininformatik-initiative.de\">https://www.medizininformatik-initiative.de</a></p><p><b>description</b>: </p><div><p>Suchparameter für ImagingStudy.Extension.Bodyweight</p>\n</div><p><b>code</b>: body-weight</p><p><b>base</b>: ImagingStudy</p><p><b>type</b>: Reference</p><p><b>expression</b>: ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht').value</p><p><b>target</b>: Observation</p></div></div>"
+      },
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+        "valueCoding" : {
+          "system" : "http://hl7.org/fhir/version-algorithm",
+          "code" : "semver",
+          "display" : "SemVer"
+        }
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
+        "valueCodeableConcept" : {
+          "coding" : [{
+            "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version" : "3.0.0",
+            "code" : "package",
+            "display" : "Package"
+          }]
+        }
+      }],
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight",
+      "version" : "2027.0.0-ballot",
+      "name" : "MII_SP_Bildgebung_Imaging_Study_Bodyweight",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2026-12-02",
+      "publisher" : "Medizininformatik Initiative",
+      "contact" : [{
+        "telecom" : [{
+          "system" : "url",
+          "value" : "https://www.medizininformatik-initiative.de"
+        }]
+      }],
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyweight",
+      "code" : "body-weight",
+      "base" : ["ImagingStudy"],
+      "type" : "reference",
+      "expression" : "ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht').value",
+      "target" : ["Observation"]
+    },
+    "request" : {
+      "method" : "PUT",
+      "url" : "SearchParameter/mii-sp-meta-imaging-study-bodyweight"
+    }
+  },
+  {
+    "fullUrl" : "https://www.medizininformatik-initiative.de/SearchParameter/mii-sp-meta-imaging-study-bodyheight",
+    "resource" : {
+      "resourceType" : "SearchParameter",
+      "id" : "mii-sp-meta-imaging-study-bodyheight",
+      "meta" : {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license",
+          "valueCode" : "CC-BY-4.0"
+        },
+        {
+          "extension" : [{
+            "url" : "packageId",
+            "valueId" : "de.medizininformatikinitiative.kerndatensatz.meta"
+          },
+          {
+            "url" : "version",
+            "valueString" : "2027.0.0-ballot"
+          },
+          {
+            "url" : "uri",
+            "valueUri" : "https://www.medizininformatik-initiative.de/fhir/modul-meta"
+          }],
+          "url" : "http://hl7.org/fhir/StructureDefinition/package-source"
+        }],
+        "profile" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"]
+      },
+      "text" : {
+        "status" : "extensions",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"SearchParameter_mii-sp-meta-imaging-study-bodyheight\"> </a><p class=\"res-header-id\"><b>Generated Narrative: SearchParameter mii-sp-meta-imaging-study-bodyheight</b></p><a name=\"mii-sp-meta-imaging-study-bodyheight\"> </a><a name=\"hcmii-sp-meta-imaging-study-bodyheight\"> </a><div style=\"display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-meta-searchparameter.html\">MII PR Meta SearchParameter</a></p></div><p><b>Artifact Version Algorithm</b>: <a href=\"http://hl7.org/fhir/R5/codesystem-version-algorithm.html#version-algorithm-semver\">Version Algorithm: semver</a> (SemVer)</p><p><b>Artifact Version Policy</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes package}\">Package</span></p><p><b>url</b>: <a href=\"SearchParameter-mii-sp-meta-imaging-study-bodyheight.html\">MII_SP_Bildgebung_Imaging_Study_Bodyheight</a></p><p><b>version</b>: 2027.0.0-ballot</p><p><b>name</b>: MII_SP_Bildgebung_Imaging_Study_Bodyheight</p><p><b>status</b>: Active</p><p><b>experimental</b>: false</p><p><b>date</b>: 2026-12-02</p><p><b>publisher</b>: Medizininformatik Initiative</p><p><b>contact</b>: <a href=\"https://www.medizininformatik-initiative.de\">https://www.medizininformatik-initiative.de</a></p><p><b>description</b>: </p><div><p>Suchparameter für ImagingStudy.Extension.Bodyheight</p>\n</div><p><b>code</b>: body-height</p><p><b>base</b>: ImagingStudy</p><p><b>type</b>: Reference</p><p><b>expression</b>: ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse').value</p><p><b>target</b>: Observation</p></div></div>"
+      },
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
+        "valueCoding" : {
+          "system" : "http://hl7.org/fhir/version-algorithm",
+          "code" : "semver",
+          "display" : "SemVer"
+        }
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy",
+        "valueCodeableConcept" : {
+          "coding" : [{
+            "system" : "http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes",
+            "version" : "3.0.0",
+            "code" : "package",
+            "display" : "Package"
+          }]
+        }
+      }],
+      "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight",
+      "version" : "2027.0.0-ballot",
+      "name" : "MII_SP_Bildgebung_Imaging_Study_Bodyheight",
+      "status" : "active",
+      "experimental" : false,
+      "date" : "2026-12-02",
+      "publisher" : "Medizininformatik Initiative",
+      "contact" : [{
+        "telecom" : [{
+          "system" : "url",
+          "value" : "https://www.medizininformatik-initiative.de"
+        }]
+      }],
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyheight",
+      "code" : "body-height",
+      "base" : ["ImagingStudy"],
+      "type" : "reference",
+      "expression" : "ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse').value",
+      "target" : ["Observation"]
+    },
+    "request" : {
+      "method" : "PUT",
+      "url" : "SearchParameter/mii-sp-meta-imaging-study-bodyheight"
+    }
+  },
+  {
     "fullUrl" : "https://www.medizininformatik-initiative.de/SearchParameter/mii-sp-meta-dokument-documentreference-attachment-creation",
     "resource" : {
       "resourceType" : "SearchParameter",
