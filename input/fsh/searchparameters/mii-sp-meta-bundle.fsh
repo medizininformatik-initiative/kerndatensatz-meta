@@ -192,6 +192,8 @@ Description: "Transaction bundle containing the SearchParameter resources publis
 * insert AddTransactionEntry(mii-sp-meta-read-proc-report)
 * insert AddTransactionEntry(mii-sp-meta-imaging-study-series-convolutional-kernel)
 * insert AddTransactionEntry(mii-sp-meta-imaging-study-series-slice-thickness)
+* insert AddTransactionEntry(mii-sp-meta-imaging-study-bodyweight)
+* insert AddTransactionEntry(mii-sp-meta-imaging-study-bodyheight)
 // Dokument
 * insert AddTransactionEntry(mii-sp-meta-dokument-documentreference-attachment-creation)
 * insert AddTransactionEntry(mii-sp-meta-dokument-documentreference-doc-status)
@@ -382,6 +384,8 @@ Description: "Collection bundle containing the SearchParameter resources publish
 * insert AddCollectionEntry(mii-sp-meta-read-proc-report)
 * insert AddCollectionEntry(mii-sp-meta-imaging-study-series-convolutional-kernel)
 * insert AddCollectionEntry(mii-sp-meta-imaging-study-series-slice-thickness)
+* insert AddCollectionEntry(mii-sp-meta-imaging-study-bodyweight)
+* insert AddCollectionEntry(mii-sp-meta-imaging-study-bodyheight)
 // Dokument
 * insert AddCollectionEntry(mii-sp-meta-dokument-documentreference-attachment-creation)
 * insert AddCollectionEntry(mii-sp-meta-dokument-documentreference-doc-status)
