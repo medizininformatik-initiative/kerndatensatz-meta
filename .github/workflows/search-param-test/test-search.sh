@@ -315,6 +315,13 @@ test_at_least_one "ImagingStudy with description=Mamma count" \
 test_at_least_one "ImagingStudy with bildgebungsgrund=Verdacht auf count" \
                   "$(search "ImagingStudy" "bildgebungsgrund=Verdacht%20auf")"
 
+# body-weight, body-height: mii-testdata has no ImagingStudy with these
+# extensions yet; strict handling fails the search if the parameter is unknown
+test "ImagingStudy with body-weight=Observation/no-such-id count" \
+     "$(search "ImagingStudy" "body-weight=Observation/no-such-id")" "0"
+test "ImagingStudy with body-height=Observation/no-such-id count" \
+     "$(search "ImagingStudy" "body-height=Observation/no-such-id")" "0"
+
 # instance-image-type
 test_at_least_one "ImagingStudy with instance-image-type=https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type|ORIGINAL count" \
                   "$(search "ImagingStudy" "instance-image-type=https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type%7CORIGINAL")"

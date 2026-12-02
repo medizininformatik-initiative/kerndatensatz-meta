@@ -238,6 +238,12 @@ Description: "Requirements CapabilityStatement listing the resource types and th
 * rest[0].resource[=].searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bildgebungsgrund"
 * rest[0].resource[=].searchParam[=].type = #string
 * rest[0].resource[=].searchParam[=].documentation = "**Example** (tested in CI): `GET [base]/ImagingStudy?bildgebungsgrund=Verdacht auf`"
+* rest[0].resource[=].searchParam[+].name = "body-height"
+* rest[0].resource[=].searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight"
+* rest[0].resource[=].searchParam[=].type = #reference
+* rest[0].resource[=].searchParam[+].name = "body-weight"
+* rest[0].resource[=].searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight"
+* rest[0].resource[=].searchParam[=].type = #reference
 * rest[0].resource[=].searchParam[+].name = "contrast-bolus"
 * rest[0].resource[=].searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-contrast-bolus"
 * rest[0].resource[=].searchParam[=].type = #token
