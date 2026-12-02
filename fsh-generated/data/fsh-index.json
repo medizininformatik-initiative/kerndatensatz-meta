@@ -4,8 +4,8 @@
     "fshName": "mii-exa-meta-searchparam-collection-bundle",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bundle.fsh",
-    "startLine": 200,
-    "endLine": 388
+    "startLine": 202,
+    "endLine": 392
   },
   {
     "outputFile": "Bundle-mii-exa-meta-searchparam-transaction-bundle.json",
@@ -13,7 +13,7 @@
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bundle.fsh",
     "startLine": 11,
-    "endLine": 198
+    "endLine": 200
   },
   {
     "outputFile": "CapabilityStatement-mii-cps-meta-server-capabilities.json",
@@ -21,7 +21,7 @@
     "fshType": "Instance",
     "fshFile": "capabilitystatements/mii-cps-meta-server-capabilities.fsh",
     "startLine": 10,
-    "endLine": 811
+    "endLine": 817
   },
   {
     "outputFile": "CodeSystem-mii-cs-meta-diz-standorte.json",
@@ -400,52 +400,68 @@
     "endLine": 174
   },
   {
+    "outputFile": "SearchParameter-mii-sp-meta-imaging-study-bodyheight.json",
+    "fshName": "mii-sp-meta-imaging-study-bodyheight",
+    "fshType": "Instance",
+    "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
+    "startLine": 241,
+    "endLine": 257
+  },
+  {
+    "outputFile": "SearchParameter-mii-sp-meta-imaging-study-bodyweight.json",
+    "fshName": "mii-sp-meta-imaging-study-bodyweight",
+    "fshType": "Instance",
+    "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
+    "startLine": 223,
+    "endLine": 239
+  },
+  {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-instance-burned-in-annotation.json",
     "fshName": "mii-sp-meta-imaging-study-instance-burned-in-annotation",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1107,
-    "endLine": 1130
+    "startLine": 1143,
+    "endLine": 1166
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-instance-image-type.json",
     "fshName": "mii-sp-meta-imaging-study-instance-image-type",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1082,
-    "endLine": 1105
+    "startLine": 1118,
+    "endLine": 1141
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-instance-number.json",
     "fshName": "mii-sp-meta-imaging-study-instance-number",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1132,
-    "endLine": 1153
+    "startLine": 1168,
+    "endLine": 1189
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-instance-pixel-x.json",
     "fshName": "mii-sp-meta-imaging-study-instance-pixel-x",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1013,
-    "endLine": 1034
+    "startLine": 1049,
+    "endLine": 1070
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-instance-pixel-y.json",
     "fshName": "mii-sp-meta-imaging-study-instance-pixel-y",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1036,
-    "endLine": 1057
+    "startLine": 1072,
+    "endLine": 1093
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-instance-slice-thickness.json",
     "fshName": "mii-sp-meta-imaging-study-instance-slice-thickness",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1059,
-    "endLine": 1080
+    "startLine": 1095,
+    "endLine": 1116
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-modality-body-site.json",
@@ -468,272 +484,272 @@
     "fshName": "mii-sp-meta-imaging-study-number-instances",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 246,
-    "endLine": 267
+    "startLine": 282,
+    "endLine": 303
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-number-series.json",
     "fshName": "mii-sp-meta-imaging-study-number-series",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 223,
-    "endLine": 244
+    "startLine": 259,
+    "endLine": 280
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-procedure-reference.json",
     "fshName": "mii-sp-meta-imaging-study-procedure-reference",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 269,
-    "endLine": 286
+    "startLine": 305,
+    "endLine": 322
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-contrast-bolus-details.json",
     "fshName": "mii-sp-meta-imaging-study-series-contrast-bolus-details",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 904,
-    "endLine": 922
+    "startLine": 940,
+    "endLine": 958
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-contrast-bolus.json",
     "fshName": "mii-sp-meta-imaging-study-series-contrast-bolus",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 879,
-    "endLine": 902
+    "startLine": 915,
+    "endLine": 938
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-convolutional-kernel.json",
     "fshName": "mii-sp-meta-imaging-study-series-convolutional-kernel",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 288,
-    "endLine": 307
+    "startLine": 324,
+    "endLine": 343
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-ctdi-volume.json",
     "fshName": "mii-sp-meta-imaging-study-series-ctdi-volume",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 309,
-    "endLine": 330
+    "startLine": 345,
+    "endLine": 366
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-echo-time.json",
     "fshName": "mii-sp-meta-imaging-study-series-echo-time",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 522,
-    "endLine": 543
+    "startLine": 558,
+    "endLine": 579
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-exposure-time.json",
     "fshName": "mii-sp-meta-imaging-study-series-exposure-time",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 332,
-    "endLine": 353
+    "startLine": 368,
+    "endLine": 389
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-exposure.json",
     "fshName": "mii-sp-meta-imaging-study-series-exposure",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 355,
-    "endLine": 376
+    "startLine": 391,
+    "endLine": 412
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-flip-angle.json",
     "fshName": "mii-sp-meta-imaging-study-series-flip-angle",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 591,
-    "endLine": 612
+    "startLine": 627,
+    "endLine": 648
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-inversion-time.json",
     "fshName": "mii-sp-meta-imaging-study-series-inversion-time",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 568,
-    "endLine": 589
+    "startLine": 604,
+    "endLine": 625
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-kvp.json",
     "fshName": "mii-sp-meta-imaging-study-series-kvp",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 401,
-    "endLine": 422
+    "startLine": 437,
+    "endLine": 458
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-laterality.json",
     "fshName": "mii-sp-meta-imaging-study-series-laterality",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 970,
-    "endLine": 993
+    "startLine": 1006,
+    "endLine": 1029
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-magnetic-field-strength.json",
     "fshName": "mii-sp-meta-imaging-study-series-magnetic-field-strength",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 449,
-    "endLine": 470
+    "startLine": 485,
+    "endLine": 506
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-number.json",
     "fshName": "mii-sp-meta-imaging-study-series-number",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 947,
-    "endLine": 968
+    "startLine": 983,
+    "endLine": 1004
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-pulse-frequency.json",
     "fshName": "mii-sp-meta-imaging-study-series-pulse-frequency",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 831,
-    "endLine": 852
+    "startLine": 867,
+    "endLine": 888
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-radionuclide-half-life.json",
     "fshName": "mii-sp-meta-imaging-study-series-radionuclide-half-life",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 735,
-    "endLine": 756
+    "startLine": 771,
+    "endLine": 792
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-radionuclide-total-dose.json",
     "fshName": "mii-sp-meta-imaging-study-series-radionuclide-total-dose",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 712,
-    "endLine": 733
+    "startLine": 748,
+    "endLine": 769
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-radionuclide.json",
     "fshName": "mii-sp-meta-imaging-study-series-radionuclide",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 639,
-    "endLine": 662
+    "startLine": 675,
+    "endLine": 698
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-radiopharmaceutical.json",
     "fshName": "mii-sp-meta-imaging-study-series-radiopharmaceutical",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 614,
-    "endLine": 637
+    "startLine": 650,
+    "endLine": 673
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-repetition-time.json",
     "fshName": "mii-sp-meta-imaging-study-series-repetition-time",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 545,
-    "endLine": 566
+    "startLine": 581,
+    "endLine": 602
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-scanning-sequence-variant.json",
     "fshName": "mii-sp-meta-imaging-study-series-scanning-sequence-variant",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 497,
-    "endLine": 520
+    "startLine": 533,
+    "endLine": 556
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-scanning-sequence.json",
     "fshName": "mii-sp-meta-imaging-study-series-scanning-sequence",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 472,
-    "endLine": 495
+    "startLine": 508,
+    "endLine": 531
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-series-type.json",
     "fshName": "mii-sp-meta-imaging-study-series-series-type",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 758,
-    "endLine": 781
+    "startLine": 794,
+    "endLine": 817
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-slice-thickness.json",
     "fshName": "mii-sp-meta-imaging-study-series-slice-thickness",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 924,
-    "endLine": 945
+    "startLine": 960,
+    "endLine": 981
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-started.json",
     "fshName": "mii-sp-meta-imaging-study-series-started",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 995,
-    "endLine": 1011
+    "startLine": 1031,
+    "endLine": 1047
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-tracer-exposure-time.json",
     "fshName": "mii-sp-meta-imaging-study-series-tracer-exposure-time",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 664,
-    "endLine": 685
+    "startLine": 700,
+    "endLine": 721
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-transducer-frequency.json",
     "fshName": "mii-sp-meta-imaging-study-series-transducer-frequency",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 808,
-    "endLine": 829
+    "startLine": 844,
+    "endLine": 865
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-transducer-type.json",
     "fshName": "mii-sp-meta-imaging-study-series-transducer-type",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 783,
-    "endLine": 806
+    "startLine": 819,
+    "endLine": 842
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-ultrasound-color.json",
     "fshName": "mii-sp-meta-imaging-study-series-ultrasound-color",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 854,
-    "endLine": 877
+    "startLine": 890,
+    "endLine": 913
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-units.json",
     "fshName": "mii-sp-meta-imaging-study-series-units",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 687,
-    "endLine": 710
+    "startLine": 723,
+    "endLine": 746
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-view-position.json",
     "fshName": "mii-sp-meta-imaging-study-series-view-position",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 424,
-    "endLine": 447
+    "startLine": 460,
+    "endLine": 483
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-imaging-study-series-xray-tube-current.json",
     "fshName": "mii-sp-meta-imaging-study-series-xray-tube-current",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 378,
-    "endLine": 399
+    "startLine": 414,
+    "endLine": 435
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-library-quellregister.json",
@@ -916,8 +932,8 @@
     "fshName": "mii-sp-meta-observation-body-structure",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1206,
-    "endLine": 1223
+    "startLine": 1242,
+    "endLine": 1259
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-observation-bodysite.json",
@@ -1004,16 +1020,16 @@
     "fshName": "mii-sp-meta-observation-series-uid",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1156,
-    "endLine": 1179
+    "startLine": 1192,
+    "endLine": 1215
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-observation-sop-instance-uid.json",
     "fshName": "mii-sp-meta-observation-sop-instance-uid",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1181,
-    "endLine": 1204
+    "startLine": 1217,
+    "endLine": 1240
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-observation-value-ratio-denominator.json",
@@ -1180,8 +1196,8 @@
     "fshName": "mii-sp-meta-read-proc-report",
     "fshType": "Instance",
     "fshFile": "searchparameters/mii-sp-meta-bildgebung.fsh",
-    "startLine": 1226,
-    "endLine": 1245
+    "startLine": 1262,
+    "endLine": 1281
   },
   {
     "outputFile": "SearchParameter-mii-sp-meta-reason-reference.json",

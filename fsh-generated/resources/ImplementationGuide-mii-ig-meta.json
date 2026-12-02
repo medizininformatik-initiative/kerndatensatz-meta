@@ -625,6 +625,22 @@
       },
       {
         "reference": {
+          "reference": "SearchParameter/mii-sp-meta-imaging-study-bodyheight"
+        },
+        "name": "mii-sp-meta-imaging-study-bodyheight",
+        "description": "Suchparameter für ImagingStudy.Extension.Bodyheight",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
+          "reference": "SearchParameter/mii-sp-meta-imaging-study-bodyweight"
+        },
+        "name": "mii-sp-meta-imaging-study-bodyweight",
+        "description": "Suchparameter für ImagingStudy.Extension.Bodyweight",
+        "exampleBoolean": false
+      },
+      {
+        "reference": {
           "reference": "SearchParameter/mii-sp-meta-imaging-study-instance-burned-in-annotation"
         },
         "name": "mii-sp-meta-imaging-study-instance-burned-in-annotation",

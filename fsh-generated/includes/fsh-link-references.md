@@ -51,6 +51,8 @@
 [mii-sp-meta-familymemberhistory-reasoncode]: SearchParameter-mii-sp-meta-familymemberhistory-reasoncode.html
 [mii-sp-meta-familymemberhistory-reasonreference]: SearchParameter-mii-sp-meta-familymemberhistory-reasonreference.html
 [mii-sp-meta-imaging-study-bildgebungsgrund]: SearchParameter-mii-sp-meta-imaging-study-bildgebungsgrund.html
+[mii-sp-meta-imaging-study-bodyheight]: SearchParameter-mii-sp-meta-imaging-study-bodyheight.html
+[mii-sp-meta-imaging-study-bodyweight]: SearchParameter-mii-sp-meta-imaging-study-bodyweight.html
 [mii-sp-meta-imaging-study-instance-burned-in-annotation]: SearchParameter-mii-sp-meta-imaging-study-instance-burned-in-annotation.html
 [mii-sp-meta-imaging-study-instance-image-type]: SearchParameter-mii-sp-meta-imaging-study-instance-image-type.html
 [mii-sp-meta-imaging-study-instance-number]: SearchParameter-mii-sp-meta-imaging-study-instance-number.html
