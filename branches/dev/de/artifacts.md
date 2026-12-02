@@ -5,7 +5,7 @@
 
 ## Artefaktübersicht
 
- Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in der Standardsprache dargestellt. 
+Für die aktuelle Seite ist keine Übersetzung verfügbar, daher wurde sie in der Standardsprache dargestellt.
 
 Diese Seite bietet eine Liste der FHIR-Artefakte, die in diesem Implementierungsleitfaden definiert sind.
 
@@ -73,6 +73,8 @@ Diese definieren die Eigenschaften, nach denen ein RESTful-Server durchsucht wer
 | [ mii-sp-meta-familymemberhistory-reasoncode  ](SearchParameter-mii-sp-meta-familymemberhistory-reasoncode.md) | Suchparameter für FamilyMemberHistory.reasonCode |
 | [ mii-sp-meta-familymemberhistory-reasonreference  ](SearchParameter-mii-sp-meta-familymemberhistory-reasonreference.md) | Suchparameter für FamilyMemberHistory.reasonReference |
 | [ mii-sp-meta-imaging-study-bildgebungsgrund  ](SearchParameter-mii-sp-meta-imaging-study-bildgebungsgrund.md) | Suchparameter für ImagingStudy.Extension.Bildgebungsgrund |
+| [ mii-sp-meta-imaging-study-bodyheight  ](SearchParameter-mii-sp-meta-imaging-study-bodyheight.md) | Suchparameter für ImagingStudy.Extension.Bodyheight |
+| [ mii-sp-meta-imaging-study-bodyweight  ](SearchParameter-mii-sp-meta-imaging-study-bodyweight.md) | Suchparameter für ImagingStudy.Extension.Bodyweight |
 | [ mii-sp-meta-imaging-study-instance-burned-in-annotation  ](SearchParameter-mii-sp-meta-imaging-study-instance-burned-in-annotation.md) | Suchparameter für ImagingStudy.series.instance.extension.burnedInAnnotation |
 | [ mii-sp-meta-imaging-study-instance-image-type  ](SearchParameter-mii-sp-meta-imaging-study-instance-image-type.md) | Suchparameter für ImagingStudy.series.instance.extension.imageType |
 | [ mii-sp-meta-imaging-study-instance-number  ](SearchParameter-mii-sp-meta-imaging-study-instance-number.md) | Suchparameter für ImagingStudy.series.instance.number |

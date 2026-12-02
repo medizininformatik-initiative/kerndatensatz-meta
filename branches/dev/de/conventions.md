@@ -6,6 +6,8 @@
 
 ## Modulkonventionen
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Diese Seite beschreibt Konventionen, die die KDS-Module auf ihre Artefakte und Beispiele anwenden. Das Meta-Modul dokumentiert sie, weil sie modulübergreifend gelten. Umgesetzt sind sie als gemeinsame Bibliothek von FSH-`RuleSet`s, die jedes Modul in seine Artefakte einfügt; siehe [input/fsh/rulesets](https://github.com/medizininformatik-initiative/kerndatensatz-meta/tree/main/input/fsh/rulesets).
 
 ### Kennzeichnung von Testdaten

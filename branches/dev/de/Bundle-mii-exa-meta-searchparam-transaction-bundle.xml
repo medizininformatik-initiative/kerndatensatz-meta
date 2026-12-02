@@ -11417,6 +11417,144 @@
     </request>
   </entry>
   <entry>
+    <fullUrl value="https://www.medizininformatik-initiative.de/SearchParameter/mii-sp-meta-imaging-study-bodyweight"/>
+    <resource>
+      <SearchParameter>
+        <id value="mii-sp-meta-imaging-study-bodyweight"/>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.meta"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0-ballot"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-meta"/>
+            </extension>
+          </extension>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"/>
+        </meta>
+        <language value="de"/>
+        <text>
+          <status value="extensions"/>
+        </text>
+        <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+          <valueCoding>
+            <system value="http://hl7.org/fhir/version-algorithm"/>
+            <code value="semver"/>
+            <display value="SemVer"/>
+          </valueCoding>
+        </extension>
+        <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy">
+          <valueCodeableConcept>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+              <version value="3.0.0"/>
+              <code value="package"/>
+              <display value="Package"/>
+            </coding>
+          </valueCodeableConcept>
+        </extension>
+        <url value="https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight"/>
+        <version value="2027.0.0-ballot"/>
+        <name value="MII_SP_Bildgebung_Imaging_Study_Bodyweight"/>
+        <status value="active"/>
+        <experimental value="false"/>
+        <date value="2026-12-02"/>
+        <publisher value="Medizininformatik Initiative"/>
+        <contact>
+          <telecom>
+            <system value="url"/>
+            <value value="https://www.medizininformatik-initiative.de"/>
+          </telecom>
+        </contact>
+        <description value="Suchparameter für ImagingStudy.Extension.Bodyweight"/>
+        <code value="body-weight"/>
+        <base value="ImagingStudy"/>
+        <type value="reference"/>
+        <expression value="ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht').value"/>
+        <target value="Observation"/>
+      </SearchParameter>
+    </resource>
+    <request>
+      <method value="PUT"/>
+      <url value="SearchParameter/mii-sp-meta-imaging-study-bodyweight"/>
+    </request>
+  </entry>
+  <entry>
+    <fullUrl value="https://www.medizininformatik-initiative.de/SearchParameter/mii-sp-meta-imaging-study-bodyheight"/>
+    <resource>
+      <SearchParameter>
+        <id value="mii-sp-meta-imaging-study-bodyheight"/>
+        <meta>
+          <extension url="http://hl7.org/fhir/uv/crmi/StructureDefinition/crmi-license">
+            <valueCode value="CC-BY-4.0"/>
+          </extension>
+          <extension url="http://hl7.org/fhir/StructureDefinition/package-source">
+            <extension url="packageId">
+              <valueId value="de.medizininformatikinitiative.kerndatensatz.meta"/>
+            </extension>
+            <extension url="version">
+              <valueString value="2027.0.0-ballot"/>
+            </extension>
+            <extension url="uri">
+              <valueUri value="https://www.medizininformatik-initiative.de/fhir/modul-meta"/>
+            </extension>
+          </extension>
+          <profile value="https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"/>
+        </meta>
+        <language value="de"/>
+        <text>
+          <status value="extensions"/>
+        </text>
+        <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm">
+          <valueCoding>
+            <system value="http://hl7.org/fhir/version-algorithm"/>
+            <code value="semver"/>
+            <display value="SemVer"/>
+          </valueCoding>
+        </extension>
+        <extension url="http://hl7.org/fhir/StructureDefinition/artifact-versionPolicy">
+          <valueCodeableConcept>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes"/>
+              <version value="3.0.0"/>
+              <code value="package"/>
+              <display value="Package"/>
+            </coding>
+          </valueCodeableConcept>
+        </extension>
+        <url value="https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight"/>
+        <version value="2027.0.0-ballot"/>
+        <name value="MII_SP_Bildgebung_Imaging_Study_Bodyheight"/>
+        <status value="active"/>
+        <experimental value="false"/>
+        <date value="2026-12-02"/>
+        <publisher value="Medizininformatik Initiative"/>
+        <contact>
+          <telecom>
+            <system value="url"/>
+            <value value="https://www.medizininformatik-initiative.de"/>
+          </telecom>
+        </contact>
+        <description value="Suchparameter für ImagingStudy.Extension.Bodyheight"/>
+        <code value="body-height"/>
+        <base value="ImagingStudy"/>
+        <type value="reference"/>
+        <expression value="ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse').value"/>
+        <target value="Observation"/>
+      </SearchParameter>
+    </resource>
+    <request>
+      <method value="PUT"/>
+      <url value="SearchParameter/mii-sp-meta-imaging-study-bodyheight"/>
+    </request>
+  </entry>
+  <entry>
     <fullUrl value="https://www.medizininformatik-initiative.de/SearchParameter/mii-sp-meta-dokument-documentreference-attachment-creation"/>
     <resource>
       <SearchParameter>

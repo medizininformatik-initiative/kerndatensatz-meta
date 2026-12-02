@@ -2082,6 +2082,38 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-bodyheight.html"
+      }],
+      "reference" : {
+        "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyheight"
+      },
+      "name" : "mii-sp-meta-imaging-study-bodyheight",
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyheight",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "SearchParameter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-bodyweight.html"
+      }],
+      "reference" : {
+        "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyweight"
+      },
+      "name" : "mii-sp-meta-imaging-study-bodyweight",
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyweight",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "SearchParameter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-instance-burned-in-annotation.html"
       }],
       "reference" : {

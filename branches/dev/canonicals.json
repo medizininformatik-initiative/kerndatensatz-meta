@@ -342,6 +342,20 @@
   "name" : "MII_SP_Bildgebung_Imaging_Study_Bildgebungsgrund"
 },
 {
+  "id" : "mii-sp-meta-imaging-study-bodyheight",
+  "type" : "SearchParameter",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_SP_Bildgebung_Imaging_Study_Bodyheight"
+},
+{
+  "id" : "mii-sp-meta-imaging-study-bodyweight",
+  "type" : "SearchParameter",
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight",
+  "version" : "2027.0.0-ballot",
+  "name" : "MII_SP_Bildgebung_Imaging_Study_Bodyweight"
+},
+{
   "id" : "mii-sp-meta-imaging-study-instance-burned-in-annotation",
   "type" : "SearchParameter",
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-instance-burned-in-annotation",

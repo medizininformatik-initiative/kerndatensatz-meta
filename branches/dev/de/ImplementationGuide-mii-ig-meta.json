@@ -1815,6 +1815,30 @@
         "valueString" : "SearchParameter"
       }],
       "reference" : {
+        "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyheight"
+      },
+      "name" : "mii-sp-meta-imaging-study-bodyheight",
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyheight",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "SearchParameter"
+      }],
+      "reference" : {
+        "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyweight"
+      },
+      "name" : "mii-sp-meta-imaging-study-bodyweight",
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyweight",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "SearchParameter"
+      }],
+      "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-instance-burned-in-annotation"
       },
       "name" : "mii-sp-meta-imaging-study-instance-burned-in-annotation",

@@ -5,6 +5,8 @@
 
 ## Suchparameter
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Das Meta-Modul definiert die Suchparameter, die von den Modulen des MII-Kerndatensatzes gemeinsam genutzt werden. Die Tabelle listet alle aktiven Suchparameter, sortiert nach dem Ressourcentyp, für den sie gelten.
 
 * **Code** ist der Name, der in einer Suchanfrage verwendet wird, und verlinkt auf die vollständige Definition.
@@ -63,6 +65,8 @@ Um alle Suchparameter in einen FHIR-Server zu laden, nutzen Sie das [Collection-
 | FamilyMemberHistory | [reason-code](SearchParameter-mii-sp-meta-familymemberhistory-reasoncode.md) | token | FamilyMemberHistory.reasonCode |
 | FamilyMemberHistory | [reason-reference](SearchParameter-mii-sp-meta-familymemberhistory-reasonreference.md) | reference | FamilyMemberHistory.reasonReference |
 | ImagingStudy | [bildgebungsgrund](SearchParameter-mii-sp-meta-imaging-study-bildgebungsgrund.md) | string | ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund').value |
+| ImagingStudy | [body-height](SearchParameter-mii-sp-meta-imaging-study-bodyheight.md) | reference | ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-groesse').value |
+| ImagingStudy | [body-weight](SearchParameter-mii-sp-meta-imaging-study-bodyweight.md) | reference | ImagingStudy.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-gewicht').value |
 | ImagingStudy | [contrast-bolus](SearchParameter-mii-sp-meta-imaging-study-series-contrast-bolus.md) | token | ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-kontrastmittel').extension('contrastBolus').value |
 | ImagingStudy | [contrast-bolus-details](SearchParameter-mii-sp-meta-imaging-study-series-contrast-bolus-details.md) | reference | ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-kontrastmittel').extension('contrastBolusDetails').value |
 | ImagingStudy | [convolutional-kernel](SearchParameter-mii-sp-meta-imaging-study-series-convolutional-kernel.md) | string | ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-ct').extension('convolutionalKernel').value |

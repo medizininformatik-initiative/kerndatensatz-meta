@@ -5,6 +5,8 @@
 
 ## MII ImplementationGuide Ressource
 
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
+
 Diese ImplementationGuide-Ressource definiert die technischen Details dieser Publikation, einschließlich Abhängigkeiten und Veröffentlichungsparametern.
 
 * [XML](../ImplementationGuide-mii-ig-meta.xml)
@@ -2073,6 +2075,38 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
       },
       "name" : "mii-sp-meta-imaging-study-bildgebungsgrund",
       "description" : "Suchparameter für ImagingStudy.Extension.Bildgebungsgrund",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "SearchParameter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-bodyheight.html"
+      }],
+      "reference" : {
+        "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyheight"
+      },
+      "name" : "mii-sp-meta-imaging-study-bodyheight",
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyheight",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "SearchParameter"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-bodyweight.html"
+      }],
+      "reference" : {
+        "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyweight"
+      },
+      "name" : "mii-sp-meta-imaging-study-bodyweight",
+      "description" : "Suchparameter für ImagingStudy.Extension.Bodyweight",
       "exampleBoolean" : false
     },
     {

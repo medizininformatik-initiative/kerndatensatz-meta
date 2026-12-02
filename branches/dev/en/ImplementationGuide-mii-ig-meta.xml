@@ -1468,6 +1468,28 @@
         <valueString value="SearchParameter"/>
       </extension>
       <reference>
+        <reference value="SearchParameter/mii-sp-meta-imaging-study-bodyheight"/>
+      </reference>
+      <name value="mii-sp-meta-imaging-study-bodyheight"/>
+      <description value="Suchparameter für ImagingStudy.Extension.Bodyheight"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
+        <reference value="SearchParameter/mii-sp-meta-imaging-study-bodyweight"/>
+      </reference>
+      <name value="mii-sp-meta-imaging-study-bodyweight"/>
+      <description value="Suchparameter für ImagingStudy.Extension.Bodyweight"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="SearchParameter"/>
+      </extension>
+      <reference>
         <reference value="SearchParameter/mii-sp-meta-imaging-study-instance-burned-in-annotation"/>
       </reference>
       <name value="mii-sp-meta-imaging-study-instance-burned-in-annotation"/>
