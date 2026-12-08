@@ -9,6 +9,8 @@
 
 **Date:** unreleased
 
+* **Changed:** Dependency `hl7.terminology.r4`: `7.1.0` → `7.5.0`
+* **Changed:** Dependency `hl7.fhir.uv.extensions.r4`: `5.2.0` → `5.4.1`
 * **Changed:** The home page lists the author and, new, the contributors by name and GitHub handle. The contributor metadata of the conformance artifacts names Julian Saß as author and editor (`artifact-author`, `artifact-editor`). See: [#275](https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/275)
 * **Added:** The [Guidance for Implementers](implementer-guidance.md) explains how module CapabilityStatements list the result parameters `_count`, `_summary` and `_elements`. See: [#91](https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/91)
 * **Changed:** The [Metadata Overview](metadata.md) states the current approval date and the metadata the CapabilityStatement and the SearchParameter resources carry.
