@@ -5,6 +5,8 @@
 
 **Date:** unreleased
 
+* **Changed:** Dependency `hl7.terminology.r4`: `7.1.0` → `7.5.0`
+* **Changed:** Dependency `hl7.fhir.uv.extensions.r4`: `5.2.0` → `5.4.1`
 * **Changed:** The home page lists the author and, new, the contributors by
   name and GitHub handle. The contributor metadata of the conformance
   artifacts names Julian Saß as author and editor (`artifact-author`,
