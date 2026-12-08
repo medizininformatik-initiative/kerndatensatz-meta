@@ -180,10 +180,10 @@ dependencies:
   # package) cannot control the version. As the meta module, this IG is the
   # KDS family's reference for the THO / Extensions Pack pins; the Monday
   # dependency check proposes newer releases like for every other pin.
-  hl7.terminology.r4: 7.1.0
+  hl7.terminology.r4: 7.5.0
   # HL7 Extensions Pack — same rationale and same drift watch as
   # hl7.terminology.r4 above.
-  hl7.fhir.uv.extensions.r4: 5.2.0
+  hl7.fhir.uv.extensions.r4: 5.4.1
 #
 #
 # The pages property corresponds to IG.definition.page. SUSHI can
