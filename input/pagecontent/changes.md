@@ -11,6 +11,7 @@
   [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy).
 * **Changed:** Dependency `hl7.terminology.r4`: `7.1.0` → `7.5.0`
 * **Changed:** Dependency `hl7.fhir.uv.extensions.r4`: `5.2.0` → `5.4.1`
+* **Changed:** Dependency `hl7.fhir.uv.crmi`: `2.0.0` → `3.0.0-ballot`
 * **Changed:** The home page lists the author and, new, the contributors by
   name and GitHub handle. The contributor metadata of the conformance
   artifacts names Julian Saß as author and editor (`artifact-author`,
