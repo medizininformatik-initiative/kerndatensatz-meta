@@ -172,7 +172,7 @@ dependencies:
   # Canonical Resource Management Infrastructure — required by the CRMI
   # profiles claimed under meta.profile above (kerndatensatz-basis pins the
   # same 2.0.0).
-  hl7.fhir.uv.crmi: 2.0.0
+  hl7.fhir.uv.crmi: 3.0.0-ballot
   # HL7 Terminology (THO) — pinned DIRECTLY on purpose. The IG Publisher's
   # auto-add guard reads only THIS IG's own dependsOn (PublisherIGLoader,
   # verified at the pinned 2.2.11): without a direct pin every build silently
