@@ -23,14 +23,14 @@
 // $sct pins the SNOMED CT International release bound to this MII CalVer line;
 // $sct-no-ver is the plain system URI for instance-level codings.
 //
-// The MII binds each CalVer release to ONE SNOMED CT International release so
-// that ValueSet expansions are reproducible — MII meta wiki, "Terminology
+// The MII binds each CalVer release to ONE SNOMED CT release so that ValueSet
+// expansions are reproducible — MII meta wiki, "Terminology
 // Version Policy" (https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy):
 //
-//   MII release (CalVer) | SNOMED CT International release | version string
-//   v2025.*              | 2024-07-01 | http://snomed.info/sct/900000000000207008/version/20240701
-//   v2026.*              | 2025-07-01 | http://snomed.info/sct/900000000000207008/version/20250701
-//   v2027.*              | 2026-07-01 | http://snomed.info/sct/900000000000207008/version/20260701
+//   MII release (CalVer) | SNOMED CT edition (based on International) | version string
+//   v2025.*              | International 2024-07-01                  | http://snomed.info/sct/900000000000207008/version/20240701
+//   v2026.*              | International 2025-07-01                  | http://snomed.info/sct/900000000000207008/version/20250701
+//   v2027.*              | German Edition 2026-11-15 (2026-10-01)    | http://snomed.info/sct/11000274103/version/20261115
 //
 // The value below is the approved v2027.* pin for this module. When the module
 // moves to a later CalVer line, look
@@ -38,7 +38,7 @@
 // input/resources/Parameters-expansion-manifest.json — do not guess.
 // Note the policy applies to ValueSet expansion; MII profiles do not currently
 // require Coding.version for SNOMED CT in instance data.
-Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701
+Alias: $sct = http://snomed.info/sct|http://snomed.info/sct/11000274103/version/20261115
 Alias: $sct-no-ver = http://snomed.info/sct
 
 // ── Further code systems used across MII modules ─────────────────────────────

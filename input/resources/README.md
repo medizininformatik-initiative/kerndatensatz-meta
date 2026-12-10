@@ -19,13 +19,17 @@ when a downstream project re-validates data against the published package.
 
 MII policy — meta wiki, [*Terminology Version
 Policy*](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy):
-each MII CalVer release is bound to one SNOMED CT International release.
+each MII CalVer release is bound to one SNOMED CT release: the International
+Edition up to `v2026.*`, the German Edition (Germany National Extension, module
+`11000274103`) from `v2027.*`. The German Edition contains the International
+content of the release it is based on plus the German descriptions; it is
+available on the MII terminology server, not on tx.fhir.org.
 
-| MII release (CalVer) | SNOMED CT International release | Version string |
+| MII release (CalVer) | SNOMED CT edition (based on International) | Version string |
 |---|---|---|
-| `v2025.*` | 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701` |
-| `v2026.*` | 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701` |
-| `v2027.*` | 2026-07-01 | `http://snomed.info/sct/900000000000207008/version/20260701` |
+| `v2025.*` | International 2024-07-01 | `http://snomed.info/sct/900000000000207008/version/20240701` |
+| `v2026.*` | International 2025-07-01 | `http://snomed.info/sct/900000000000207008/version/20250701` |
+| `v2027.*` | German Edition 2026-11-15 (2026-10-01) | `http://snomed.info/sct/11000274103/version/20261115` |
 
 The shipped file carries the **approved `v2027.*` pin**, matching this module's
 2027 ballot line. When the module moves to a later CalVer line, look the release

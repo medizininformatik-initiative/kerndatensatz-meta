@@ -5,6 +5,10 @@
 
 **Datum:** unveröffentlicht
 
+* **Changed:** Das Expansionsmanifest und der Alias `$sct` pinnen die SNOMED CT
+  German Edition `20261115` (basierend auf der International Edition
+  `20261001`) statt der International Edition `20260701`, gemäß der
+  [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy).
 * **Changed:** Abhängigkeit `hl7.terminology.r4`: `7.1.0` → `7.5.0`
 * **Changed:** Abhängigkeit `hl7.fhir.uv.extensions.r4`: `5.2.0` → `5.4.1`
 * **Changed:** Die Startseite nennt den Autor und, neu, die Mitwirkenden mit
