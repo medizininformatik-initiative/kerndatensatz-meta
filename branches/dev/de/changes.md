@@ -14,6 +14,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 * **Changed:** Das Expansionsmanifest und der Alias `$sct` pinnen die SNOMED CT German Edition `20261115` (basierend auf der International Edition `20261001`) statt der International Edition `20260701`, gemäß der [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy).
 * **Changed:** Abhängigkeit `hl7.terminology.r4`: `7.1.0` → `7.5.0`
 * **Changed:** Abhängigkeit `hl7.fhir.uv.extensions.r4`: `5.2.0` → `5.4.1`
+* **Changed:** Abhängigkeit `hl7.fhir.uv.crmi`: `2.0.0` → `3.0.0-ballot`
 * **Changed:** Die Startseite nennt den Autor und, neu, die Mitwirkenden mit Namen und GitHub-Handle. Die Beitragenden-Metadaten der Konformitätsartefakte nennen Julian Saß als Autor und Redaktion (`artifact-author`, `artifact-editor`). Siehe: [#275](https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/275)
 * **Added:** Die [Anleitung für Implementierende](implementer-guidance.md) erläutert, wie Modul-CapabilityStatements die Ergebnisparameter `_count`, `_summary` und `_elements` aufführen. Siehe: [#91](https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/91)
 * **Changed:** Die [Metadaten-Übersicht](metadata.md) nennt das aktuelle Freigabedatum und die Metadaten, die das CapabilityStatement und die SearchParameter-Ressourcen tragen.
