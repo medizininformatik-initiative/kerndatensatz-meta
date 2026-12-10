@@ -22,8 +22,10 @@ Policy*](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki
 each MII CalVer release is bound to one SNOMED CT release: the International
 Edition up to `v2026.*`, the German Edition (Germany National Extension, module
 `11000274103`) from `v2027.*`. The German Edition contains the International
-content of the release it is based on plus the German descriptions; it is
-available on the MII terminology server, not on tx.fhir.org.
+content of the release it is based on plus the German descriptions. It is on
+the MII terminology server (`ontoserver.mii-termserv.de`); tx.fhir.org resolves
+it through the terminology ecosystem to the HL7 Germany terminology server
+(`tx.fhir.de`).
 
 | MII release (CalVer) | SNOMED CT edition (based on International) | Version string |
 |---|---|---|
