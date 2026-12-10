@@ -48,7 +48,7 @@ Kanonische Referenzen werden mit `pin-canonicals: pin-all` gepinnt. Die Terminol
 
 Das Manifest pinnt derzeit:
 
-* SNOMED CT International Edition `20260701`;
+* SNOMED CT German Edition `20261115` (basierend auf der International Edition `20261001`);
 * `artifact-version-policy-codes` Version `3.0.0`.
 
 ### Metadaten prüfen und nachnutzen
