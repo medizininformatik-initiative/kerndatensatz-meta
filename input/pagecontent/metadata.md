@@ -57,7 +57,8 @@ the ImplementationGuide through `cqf-expansionParameters` and configured by
 
 The manifest currently pins:
 
-* SNOMED CT International Edition `20260701`;
+* SNOMED CT German Edition `20261115` (based on the International Edition
+  `20261001`);
 * `artifact-version-policy-codes` version `3.0.0`.
 
 ### Inspecting and reusing metadata
