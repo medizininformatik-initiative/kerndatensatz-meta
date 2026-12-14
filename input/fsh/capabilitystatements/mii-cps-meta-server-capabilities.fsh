@@ -16,7 +16,7 @@ Description: "Requirements CapabilityStatement listing the resource types and th
 * insert CRMIVersionPolicyStrictInstance
 * insert CRMIPackageSource
 * insert CRMIArtifactUsageMetaCapabilityStatement
-* insert CRMIApprovalDateInstance(2026-09-10)
+* insert CRMIApprovalDateInstance(2026-12-08)
 * insert CRMIResourceEffectivePeriodInstance
 * insert CRMIArtifactTopicInstance(http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl, C80260)
 * insert CRMIArtifactContributorsInstance
@@ -32,7 +32,7 @@ Description: "Requirements CapabilityStatement listing the resource types and th
 * fhirVersion = #4.0.1
 * format[+] = #json
 * format[+] = #xml
-* implementationGuide[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-rc.1"
+* implementationGuide[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0"
 * rest[0].mode = #server
 * rest[0].documentation = "Resource types and SearchParameters defined by the Meta module. Which of them a server supports is defined by the CapabilityStatements of the individual MII modules."
 * insert Translation(rest[0].documentation, de-DE, Ressourcentypen und SearchParameter des Meta-Moduls. Welche davon ein Server unterstützt\, legen die CapabilityStatements der einzelnen MII-Module fest.)
@@ -754,7 +754,7 @@ Description: "Requirements CapabilityStatement listing the resource types and th
 * rest[0].resource[=].searchParam[=].type = #reference
 * rest[0].resource[=].searchParam[=].documentation = "**Example** (tested in CI): `GET [base]/ResearchSubject?_include=ResearchSubject:consent`"
 * rest[0].resource[+].type = #SearchParameter
-* rest[0].resource[=].supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-rc.1"
+* rest[0].resource[=].supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0"
 * rest[0].resource[+].type = #ServiceRequest
 * rest[0].resource[=].searchParam[+].name = "reason-code"
 * rest[0].resource[=].searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasoncode"

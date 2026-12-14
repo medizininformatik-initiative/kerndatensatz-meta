@@ -12,7 +12,7 @@ MII-Implementierungsleitfäden verwendet werden.
 | Veröffentlichung | |
 | --- | --- |
 | Datum | 2026-12-14 |
-| Version | `2027.0.0-rc.1` |
+| Version | `2027.0.0` |
 | Status | active |
 | Realm | DE |
 

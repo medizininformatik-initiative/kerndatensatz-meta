@@ -11,7 +11,7 @@ guides.
 | Publication | |
 | --- | --- |
 | Date | 2026-12-14 |
-| Version | `2027.0.0-rc.1` |
+| Version | `2027.0.0` |
 | Status | active |
 | Realm | DE |
 

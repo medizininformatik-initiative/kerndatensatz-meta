@@ -3,7 +3,10 @@
 
 ### Version 2027.0.0
 
-**Datum:** unveröffentlicht
+**Datum:** 2026-12-14
+
+Finale Version, freigegeben am 2026-12-08. Sie enthält den Release Candidate
+[2027.0.0-rc.1](#version-202700-rc1) und folgende Änderung:
 
 * **Fixed:** Die `SearchParameter`-Ressource `ultrasound-color`
   (`mii-sp-meta-imaging-study-series-ultrasound-color`) fragte die
