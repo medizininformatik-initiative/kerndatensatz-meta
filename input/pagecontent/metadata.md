@@ -8,7 +8,7 @@ guide's FHIR artifacts.
 
 The generated ImplementationGuide claims the CRMI shareable, publishable, and
 computable ImplementationGuide profiles from
-[CRMI STU2](https://hl7.org/fhir/uv/crmi/STU2/en/). It declares the following
+[CRMI 3.0.0-ballot](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/). It declares the following
 metadata:
 
 | Metadata | Value or use |
@@ -16,7 +16,7 @@ metadata:
 | Approval date | `2026-09-10` |
 | Effective period | starts in `2027` |
 | Knowledge capability | `shareable`, `publishable` |
-| Package source | `de.medizininformatikinitiative.kerndatensatz.meta` at `2027.0.0-ballot` |
+| Package source | `de.medizininformatikinitiative.kerndatensatz.meta` at `2027.0.0-rc.1` |
 | Version algorithm | `semver`, applied to the SemVer-compatible CalVer representation |
 | Purpose and usage | computable publication, discovery, validation, versioning, and consistent application of the Meta module |
 | Topic | NCI Thesaurus `C80260` |

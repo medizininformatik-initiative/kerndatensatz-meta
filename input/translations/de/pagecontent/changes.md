@@ -1,10 +1,17 @@
 <!-- markdownlint-disable MD041 -->
 
 
-### Version 2027.0.0-draft
+### Version 2027.0.0-rc.1
 
-**Datum:** unveröffentlicht
+**Datum:** 2026-12-14
 
+* **Added:** Die `SearchParameter`-Ressourcen `body-weight`
+  (`mii-sp-meta-imaging-study-bodyweight`) und `body-height`
+  (`mii-sp-meta-imaging-study-bodyheight`) für `ImagingStudy`, beide vom Typ
+  `reference` auf die `Observation` mit Körpergewicht bzw. Körpergröße der
+  Patientin oder des Patienten. Sie sind Teil der Collection- und
+  Transaction-Bundles und im CapabilityStatement aufgeführt. Siehe:
+  [#293](https://github.com/medizininformatik-initiative/kerndatensatz-meta/pull/293)
 * **Changed:** Das Expansionsmanifest und der Alias `$sct` pinnen die SNOMED CT
   German Edition `20261115` (basierend auf der International Edition
   `20261001`) statt der International Edition `20260701`, gemäß der

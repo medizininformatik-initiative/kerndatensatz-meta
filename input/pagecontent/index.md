@@ -10,8 +10,8 @@ guides.
 
 | Publication | |
 | --- | --- |
-| Date | 2026-08-31 |
-| Version | `2027.0.0-ballot` |
+| Date | 2026-12-14 |
+| Version | `2027.0.0-rc.1` |
 | Status | active |
 | Realm | DE |
 
