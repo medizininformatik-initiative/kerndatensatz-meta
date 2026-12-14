@@ -1,4 +1,4 @@
-# MII ImplementationGuide Resource - MII IG Meta v2027.0.0-ballot
+# MII ImplementationGuide Resource - MII IG Meta v2027.0.0-rc.1
 
 * [**Table of Contents**](toc.md)
 * **MII ImplementationGuide Resource**
@@ -75,7 +75,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "version",
-      "valueString" : "2027.0.0-ballot"
+      "valueString" : "2027.0.0-rc.1"
     },
     {
       "url" : "uri",
@@ -92,6 +92,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
     "valueContactDetail" : {
+      "name" : "Julian Saß",
       "telecom" : [{
         "system" : "email",
         "value" : "julian.sass@charite.de"
@@ -175,12 +176,12 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc.1",
   "name" : "MII_IG_Meta",
   "title" : "MII IG Meta",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-10",
+  "date" : "2026-12-14",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{

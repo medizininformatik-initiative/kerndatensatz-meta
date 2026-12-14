@@ -1,4 +1,4 @@
-# Artifacts Summary - MII IG Meta v2027.0.0-ballot
+# Artifacts Summary - MII IG Meta v2027.0.0-rc.1
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**

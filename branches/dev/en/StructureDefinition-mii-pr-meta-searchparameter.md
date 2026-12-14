@@ -1,4 +1,4 @@
-# MII PR Meta SearchParameter - MII IG Meta v2027.0.0-ballot
+# MII PR Meta SearchParameter - MII IG Meta v2027.0.0-rc.1
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter | *Version*:2027.0.0-ballot |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter | *Version*:2027.0.0-rc.1 |
 | Active as of 2026-09-01 | *Computable Name*:MII_PR_Meta_SearchParameter |
 
  
@@ -53,7 +53,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-meta-searc
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0-rc.1"
       },
       {
         "url" : "uri",
@@ -175,7 +175,7 @@ Other representations of profile: [CSV](../StructureDefinition-mii-pr-meta-searc
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc.1",
   "name" : "MII_PR_Meta_SearchParameter",
   "title" : "MII PR Meta SearchParameter",
   "status" : "active",

@@ -16,7 +16,7 @@
 <html xml:lang="de" xmlns="http://www.w3.org/1999/xhtml" lang="de" dir="ltr">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title> - MII IG Meta v2027.0.0-ballot</title>
+    <title> - MII IG Meta v2027.0.0-rc.1</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -151,7 +151,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Meta</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0-rc.1 - 
 
 
 
@@ -285,7 +285,7 @@
           <div class="inner-wrapper">
 
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">MII IG Meta - Local Development build (v2027.0.0-ballot) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-meta/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">MII IG Meta - Local Development build (v2027.0.0-rc.1) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='https://www.medizininformatik-initiative.de/fhir/modul-meta/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
 
 
 <h2 data-page-title="Instanz validieren">Instanz validieren</h2>
@@ -297,7 +297,7 @@ aus diesem Build - nichts muss nachgeschlagen werden:</p>
 
 <table class="table table-condensed" style="width:auto">
   <tbody>
-    <tr><th scope="row">Paket</th><td><code>de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot</code></td></tr>
+    <tr><th scope="row">Paket</th><td><code>de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1</code></td></tr>
     <tr><th scope="row">Canonical</th><td><code>https://www.medizininformatik-initiative.de/fhir/modul-meta</code></td></tr>
     <tr><th scope="row">FHIR-Version</th><td><code>4.0.1</code></td></tr>
     <tr><th scope="row">Terminologieserver</th><td><code>https://tx.fhir.org</code></td></tr>
@@ -323,8 +323,8 @@ Instanz an diesen externen Dienst.</p>
   <li><a href="https://validator.fhir.org/" target="_blank" rel="noopener">https://validator.fhir.org/</a> öffnen.</li>
   <li>Unter <em>FHIR Version</em> <code>4.0.1</code> belassen.</li>
   <li>Unter <em>Implementation Guides</em> <code>de.medizininformatikinitiative.kerndatensatz.meta</code>
-      eingeben und die Version <code>2027.0.0-ballot</code> wählen -
-      also den Eintrag <code>de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot</code>. Fehlt die Version, liegt das
+      eingeben und die Version <code>2027.0.0-rc.1</code> wählen -
+      also den Eintrag <code>de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1</code>. Fehlt die Version, liegt das
       Paket nicht in der Registry, die der Validator liest (etwa ein CI-Build):
       dann Weg B mit der Paketdatei nutzen.</li>
   <li>Unter <em>Profiles</em> die kanonische URL des zu prüfenden Profils
@@ -338,7 +338,7 @@ Instanz an diesen externen Dienst.</p>
 <p><code>validator_cli.jar</code> aus den
 <a href="https://github.com/hapifhir/org.hl7.fhir.core/releases/latest" target="_blank" rel="noopener">HL7-FHIR-Core-Releases</a>
 herunterladen (Java 11 oder neuer), dann:</p>
-<pre><code>java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot -tx https://tx.fhir.org instance.json</code></pre>
+<pre><code>java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1 -tx https://tx.fhir.org instance.json</code></pre>
 <p><code>-profile &lt;canonical&gt;</code> erzwingt ein Profil,
 <code>-ig pfad/zu/package.tgz</code> ersetzt die Registry, wenn die Version
 dort nicht liegt. <code>-tx n/a</code> schaltet Terminologieprüfungen ganz ab.</p>
@@ -373,7 +373,7 @@ sobald ein Terminologieserver bereitsteht. Er gehört zum FDPG-Data-Node-Stack:<
 sowie seine
 <a href="https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html" target="_blank" rel="noopener">Seite in der Data-Node-Dokumentation</a>.
 Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über
-<code>IG_PARAMS</code> gesetzt - dort <code>-ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot</code> ergänzen oder
+<code>IG_PARAMS</code> gesetzt - dort <code>-ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1</code> ergänzen oder
 auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.</p>
 <p><strong>Seine Schnittstelle ist nicht die aus Weg C.</strong> Er beantwortet
 <code>POST /validateResource</code> mit der Ressource als Rumpf, den Optionen
@@ -406,7 +406,7 @@ Sitzung.</p>
 <form class="ig-validate" onsubmit="return false"
       data-validator-url="https://validator.fhir.org"
       data-package-id="de.medizininformatikinitiative.kerndatensatz.meta"
-      data-package-version="2027.0.0-ballot"
+      data-package-version="2027.0.0-rc.1"
       data-fhir-version="4.0.1"
       data-locale="de"
       data-label-severity="Schweregrad" data-label-line="Zeile:Spalte"
@@ -463,8 +463,8 @@ Sitzung.</p>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Dec 14, 2026 13:27+0000">2026-12-14</span>
+          Package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Erstellt <span title="Mon, Dec 14, 2026 13:59+0000">2026-12-14</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.

@@ -1,15 +1,15 @@
-#  - MII IG Meta v2027.0.0-ballot
+#  - MII IG Meta v2027.0.0-rc.1
 
 ## Validate an instance
 
 This page replaces the ad-hoc validation that Simplifier offered: paste or upload your **own** FHIR instance and check it against the profiles of **this** guide. The values below are filled in from this build - nothing to look up:
 
 * Package: Canonical
-  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot`: `https://www.medizininformatik-initiative.de/fhir/modul-meta`
+  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`: `https://www.medizininformatik-initiative.de/fhir/modul-meta`
 * Package: FHIR version
-  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot`: `4.0.1`
+  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`: `4.0.1`
 * Package: Terminology server
-  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot`: `https://tx.fhir.org`
+  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`: `https://tx.fhir.org`
 
 ### Data protection - read before pasting anything
 
@@ -19,7 +19,7 @@ The public validator at `validator.fhir.org` is a **best-effort service hosted b
 
 1. Open[https://validator.fhir.org/](https://validator.fhir.org/).
 1. Under**FHIR Version**keep`4.0.1`.
-1. Under**Implementation Guides**type`de.medizininformatikinitiative.kerndatensatz.meta`and pick version`2027.0.0-ballot`- i.e. the entry`de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot`. If the version is not listed, the package is not on the registry the validator reads (a CI build, for example): use route B with the package file instead.
+1. Under**Implementation Guides**type`de.medizininformatikinitiative.kerndatensatz.meta`and pick version`2027.0.0-rc.1`- i.e. the entry`de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`. If the version is not listed, the package is not on the registry the validator reads (a CI build, for example): use route B with the package file instead.
 1. Under**Profiles**paste the canonical URL of the profile to check against (from the profile's page in this guide, the**Defining URL**). Without one, the validator uses the profiles the instance declares in`meta.profile`.
 1. Paste or upload the instance and press**Validate**.
 
@@ -28,7 +28,7 @@ The public validator at `validator.fhir.org` is a **best-effort service hosted b
 Download `validator_cli.jar` from the [HL7 FHIR core releases](https://github.com/hapifhir/org.hl7.fhir.core/releases/latest) (Java 11 or newer), then:
 
 ```
-java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot -tx https://tx.fhir.org instance.json
+java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1 -tx https://tx.fhir.org instance.json
 ```
 
 Add `-profile <canonical>` to force a profile, or `-ig path/to/package.tgz` when the version is not on the registry. `-tx n/a` switches terminology checks off entirely.
@@ -55,7 +55,7 @@ The MII publishes its own validator container for a data integration centre: it 
 docker run -d -p 8080:8080 ghcr.io/medizininformatik-initiative/mii-fhir-validator
 ```
 
-Documentation: [the validator's own guide](https://medizininformatik-initiative.github.io/mii-fhir-validator/) and its [page in the data-node documentation](https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html). Which guides it loads is fixed when the container starts, through `IG_PARAMS` - add `-ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot`, or point it at a package file for a version that is not on the registry.
+Documentation: [the validator's own guide](https://medizininformatik-initiative.github.io/mii-fhir-validator/) and its [page in the data-node documentation](https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html). Which guides it loads is fixed when the container starts, through `IG_PARAMS` - add `-ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`, or point it at a package file for a version that is not on the registry.
 
 **Its interface is not the one route C describes.** It answers `POST /validateResource` with the bare resource as the body, the options as query parameters, and an `OperationOutcome` as the result. So it fits a pipeline or a script, and it cannot serve the live box below - a browser page needs the wrapper's `POST /validate`. Note also that it is published as a pre-release [(`0.0.1-alpha` at the time of writing)](https://github.com/medizininformatik-initiative/mii-fhir-validator/releases).
 

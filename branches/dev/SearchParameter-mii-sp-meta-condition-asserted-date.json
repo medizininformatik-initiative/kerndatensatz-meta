@@ -13,7 +13,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0-rc.1"
       },
       {
         "url" : "uri",
@@ -47,7 +47,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-asserted-date",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc.1",
   "name" : "MII_SP_Meta_Condition_Asserted_Date",
   "status" : "active",
   "experimental" : false,

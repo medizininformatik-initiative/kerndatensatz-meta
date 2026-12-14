@@ -1,4 +1,4 @@
-# mii-sp-meta-consent-policyuri - MII IG Meta v2027.0.0-ballot
+# mii-sp-meta-consent-policyuri - MII IG Meta v2027.0.0-rc.1
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-policyuri | *Version*:2027.0.0-ballot |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-policyuri | *Version*:2027.0.0-rc.1 |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Consent_PolicyUri |
 
  
@@ -30,7 +30,7 @@ Suche in der Policy URI (versionsspezifische Policy / Broad Consent)
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0-rc.1"
       },
       {
         "url" : "uri",
@@ -64,7 +64,7 @@ Suche in der Policy URI (versionsspezifische Policy / Broad Consent)
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-policyuri",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc.1",
   "name" : "MII_SP_Meta_Consent_PolicyUri",
   "status" : "active",
   "experimental" : false,

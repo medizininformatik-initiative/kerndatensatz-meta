@@ -1,4 +1,4 @@
-# Modulkonventionen - MII IG Meta v2027.0.0-ballot
+# Modulkonventionen - MII IG Meta v2027.0.0-rc.1
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Anleitung**](guidance.md)

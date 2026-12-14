@@ -1,4 +1,4 @@
-# Startseite - MII IG Meta v2027.0.0-ballot
+# Startseite - MII IG Meta v2027.0.0-rc.1
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Startseite**
@@ -7,8 +7,8 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_IG_Meta |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta | *Version*:2027.0.0-rc.1 |
+| Active Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_IG_Meta |
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
@@ -18,8 +18,8 @@ Das Modul enthält Basisartefakte, die von allen weiteren MII-Implementierungsle
 
 | | |
 | :--- | :--- |
-| Datum | 2026-08-31 |
-| Version | `2027.0.0-ballot` |
+| Datum | 2026-12-14 |
+| Version | `2027.0.0-rc.1` |
 | Status | active |
 | Realm | DE |
 

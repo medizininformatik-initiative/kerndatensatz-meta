@@ -1,4 +1,4 @@
-# mii-sp-meta-medication-partof - MII IG Meta v2027.0.0-ballot
+# mii-sp-meta-medication-partof - MII IG Meta v2027.0.0-rc.1
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-partof | *Version*:2027.0.0-ballot |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-partof | *Version*:2027.0.0-rc.1 |
 | Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Medication_PartOf |
 
  
@@ -34,7 +34,7 @@ Suchparameter für MedicationAdministration.partOf
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0-rc.1"
       },
       {
         "url" : "uri",
@@ -64,7 +64,7 @@ Suchparameter für MedicationAdministration.partOf
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-partof",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0-rc.1",
   "name" : "MII_SP_Meta_Medication_PartOf",
   "status" : "active",
   "experimental" : false,

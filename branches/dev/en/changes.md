@@ -1,14 +1,15 @@
-# Changelog - MII IG Meta v2027.0.0-ballot
+# Changelog - MII IG Meta v2027.0.0-rc.1
 
 * [**Table of Contents**](toc.md)
 * **Changelog**
 
 ## Changelog
 
-### Version 2027.0.0-draft
+### Version 2027.0.0-rc.1
 
-**Date:** unreleased
+**Date:** 2026-12-14
 
+* **Added:** The `SearchParameter` resources `body-weight` (`mii-sp-meta-imaging-study-bodyweight`) and `body-height` (`mii-sp-meta-imaging-study-bodyheight`) for `ImagingStudy`, both of type `reference` to the `Observation` with the patient's body weight or height. They are part of the collection and transaction bundles and listed in the CapabilityStatement. See: [#293](https://github.com/medizininformatik-initiative/kerndatensatz-meta/pull/293)
 * **Changed:** The expansion manifest and the `$sct` alias pin the SNOMED CT German Edition `20261115` (based on the International Edition `20261001`) instead of the International Edition `20260701`, following the [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy).
 * **Changed:** Dependency `hl7.terminology.r4`: `7.1.0` → `7.5.0`
 * **Changed:** Dependency `hl7.fhir.uv.extensions.r4`: `5.2.0` → `5.4.1`

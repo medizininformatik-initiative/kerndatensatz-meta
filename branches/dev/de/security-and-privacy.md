@@ -1,4 +1,4 @@
-# Sicherheit und Datenschutz - MII IG Meta v2027.0.0-ballot
+# Sicherheit und Datenschutz - MII IG Meta v2027.0.0-rc.1
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Sicherheit und Datenschutz**
