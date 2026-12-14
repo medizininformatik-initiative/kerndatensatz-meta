@@ -56,7 +56,7 @@ These literals are stamped onto every artifact; update them on a release (see
 | `2026` | `version.fsh` (`resource-effectivePeriod.start`) |
 | `2019` | `crmi.fsh` (`artifact-copyrightLabel`) |
 | `julian.sass@charite.de` | `crmi.fsh` (`artifact-author`) |
-| `2026-09-10` | passed in at the call site: `insert CRMIApprovalDate(2026-09-10)` |
+| `2026-12-08` | passed in at the call site: `insert CRMIApprovalDate(2026-12-08)` |
 | `C80260` | passed in at the call site: `insert CRMIArtifactTopic(…, C80260)` |
 
 `input/fsh/profiles/MII_PR_Meta_SearchParameter.fsh` shows the full insert
