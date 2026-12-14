@@ -29,7 +29,7 @@ concurrency:
 env:
   # Keep in step with the build workflows — scripts/toolchain-pins.test.mjs
   # fails if this drifts.
-  SUSHI_VERSION: "3.21.0"
+  SUSHI_VERSION: "3.21.1"
 
 jobs:
   publish-fsh-output:
