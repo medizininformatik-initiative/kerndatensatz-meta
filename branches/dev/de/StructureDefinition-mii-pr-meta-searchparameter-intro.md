@@ -1,5 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-
 Das Profil legt die Mindestanforderungen fest, die SearchParameter-Ressourcen im
 Kerndatensatz erfüllen müssen.
 
