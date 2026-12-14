@@ -8,7 +8,7 @@ und Nachnutzung der FHIR-Artefakte des Leitfadens.
 
 Der erzeugte ImplementationGuide beansprucht die CRMI-Profile für
 verteilbare, veröffentlichbare und maschinenlesbare ImplementationGuides aus
-[CRMI STU2](https://hl7.org/fhir/uv/crmi/STU2/en/). Er deklariert folgende
+[CRMI 3.0.0-ballot](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/). Er deklariert folgende
 Metadaten:
 
 | Metadatum | Wert oder Verwendung |
@@ -16,7 +16,7 @@ Metadaten:
 | Freigabedatum | `2026-09-10` |
 | Geltungszeitraum | beginnt `2027` |
 | Wissensfähigkeit | `shareable`, `publishable` |
-| Paketquelle | `de.medizininformatikinitiative.kerndatensatz.meta` in `2027.0.0-ballot` |
+| Paketquelle | `de.medizininformatikinitiative.kerndatensatz.meta` in `2027.0.0-rc.1` |
 | Versionsalgorithmus | `semver`, angewendet auf die SemVer-kompatible CalVer-Darstellung |
 | Zweck und Verwendung | maschinenlesbare Publikation, Auffindbarkeit, Validierung, Versionierung und konsistente Anwendung des Meta-Moduls |
 | Thema | NCI Thesaurus `C80260` |

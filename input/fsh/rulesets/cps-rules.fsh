@@ -1,6 +1,6 @@
 // ─────────────────────────────────────────────────────────────────────────────
 // Ported from kerndatensatz-basis (main): input/fsh/rulesets/cps-rules.fsh
-// basis literal 2026.0.1 (the pinned supportedProfile version) → 2027.0.0-ballot.
+// basis literal 2026.0.1 (the pinned supportedProfile version) → 2027.0.0-rc.1.
 //
 // Building blocks for a module CapabilityStatement (input/fsh/capabilitystatements/,
 // naming MII_CPS_<Module>). They are ORDER-DEPENDENT: `SupportResource` opens a
@@ -43,7 +43,7 @@ RuleSet: Profile (profile)
 
 RuleSet: SupportProfile (profile, expectation)
 // This rule set must follow a SupportResource rule set, and applies to that resource.
-* rest.resource[=].supportedProfile[+] = "{profile}|2027.0.0-ballot"
+* rest.resource[=].supportedProfile[+] = "{profile}|2027.0.0-rc.1"
 * rest.resource[=].supportedProfile[=].extension[0].url = $exp
 * rest.resource[=].supportedProfile[=].extension[0].valueCode = {expectation}
 

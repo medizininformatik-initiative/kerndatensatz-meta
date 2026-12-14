@@ -24,7 +24,7 @@ Description: "Requirements CapabilityStatement listing the resource types and th
 * insert Translation(description, de-DE, Anforderungs-CapabilityStatement mit den Ressourcentypen und den im Meta-Modul definierten SearchParametern. Es ist informativ und legt keine normativen Serveranforderungen fest; die CapabilityStatements der einzelnen MII-Module referenzieren diese SearchParameter.)
 * status = #draft
 * experimental = true
-* date = "2026-09-10"
+* date = "2026-12-14"
 * jurisdiction = urn:iso:std:iso:3166#DE "Germany"
 * purpose = "Lists the SearchParameters defined by the MII Meta module as a reference for the CapabilityStatements of the individual MII modules."
 * insert Translation(purpose, de-DE, Listet die im MII-Meta-Modul definierten SearchParameter als Referenz für die CapabilityStatements der einzelnen MII-Module.)
@@ -32,7 +32,7 @@ Description: "Requirements CapabilityStatement listing the resource types and th
 * fhirVersion = #4.0.1
 * format[+] = #json
 * format[+] = #xml
-* implementationGuide[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-ballot"
+* implementationGuide[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-rc.1"
 * rest[0].mode = #server
 * rest[0].documentation = "Resource types and SearchParameters defined by the Meta module. Which of them a server supports is defined by the CapabilityStatements of the individual MII modules."
 * insert Translation(rest[0].documentation, de-DE, Ressourcentypen und SearchParameter des Meta-Moduls. Welche davon ein Server unterstützt\, legen die CapabilityStatements der einzelnen MII-Module fest.)
@@ -754,7 +754,7 @@ Description: "Requirements CapabilityStatement listing the resource types and th
 * rest[0].resource[=].searchParam[=].type = #reference
 * rest[0].resource[=].searchParam[=].documentation = "**Example** (tested in CI): `GET [base]/ResearchSubject?_include=ResearchSubject:consent`"
 * rest[0].resource[+].type = #SearchParameter
-* rest[0].resource[=].supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-ballot"
+* rest[0].resource[=].supportedProfile[+] = "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-rc.1"
 * rest[0].resource[+].type = #ServiceRequest
 * rest[0].resource[=].searchParam[+].name = "reason-code"
 * rest[0].resource[=].searchParam[=].definition = "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasoncode"
