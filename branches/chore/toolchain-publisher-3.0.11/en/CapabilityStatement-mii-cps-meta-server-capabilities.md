@@ -14,6 +14,8 @@
  
 Requirements CapabilityStatement listing the resource types and the SearchParameters defined by the Meta module. It is informative and does not define normative server requirements; the CapabilityStatements of the individual MII modules reference these SearchParameters. 
 
+### Implementation Guides
+
  [Raw OpenAPI-Swagger Definition file](../mii-cps-meta-server-capabilities.openapi.json) | [Download](../mii-cps-meta-server-capabilities.openapi.json) 
 
 
