@@ -3,7 +3,7 @@ MII_IG_Meta : Validation Results
 
 err = 0, warn = 2820, info = 611, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Mon Dec 14 11:55:49 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/modul-meta)
+Generated Mon Dec 14 13:21:22 UTC 2026. FHIR version 4.0.1 for de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot (canonical = https://www.medizininformatik-initiative.de/fhir/modul-meta)
  Build Errors : 0 / 1872 / 1
  /home/runner/work/kerndatensatz-meta/kerndatensatz-meta/fsh-generated/resources/Bundle-mii-exa-meta-searchparam-collection-bundle : 0 / 251 / 695
  /home/runner/work/kerndatensatz-meta/kerndatensatz-meta/fsh-generated/resources/Bundle-mii-exa-meta-searchparam-transaction-bundle : 0 / 251 / 701
