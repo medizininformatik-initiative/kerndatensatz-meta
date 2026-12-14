@@ -10,8 +10,8 @@ guides.
 
 | Publication | |
 | --- | --- |
-| Date | 2026-08-31 |
-| Version | `2027.0.0-ballot` |
+| Date | 2026-12-14 |
+| Version | `2027.0.0-rc.1` |
 | Status | active |
 | Realm | DE |
 
@@ -24,9 +24,8 @@ Technical Committees of HL7 Germany.
 
 ### Contacts
 
-* Julian Saß, Berlin Institute of Health at Charité (BIH)
-* Karoline Buckow, TMF – Technology and Methods Platform for Networked Medical
-  Research e. V.
+* Julian Saß ([@julsas](https://github.com/julsas))
+* Karoline Buckow ([@karoline-buckow](https://github.com/karoline-buckow))
 
 Questions about this publication may be asked at
 [chat.fhir.org](https://chat.fhir.org) in the `german/mi-initiative` stream.
@@ -35,11 +34,28 @@ Comments and criticism are welcome as
 
 ### Authors
 
-* Julian Saß, Berlin Institute of Health at Charité (BIH)
+* Julian Saß ([@julsas](https://github.com/julsas))
+
+### Contributors
+
+In alphabetical order:
+
+* Danny Ammon ([@DannyAmmon](https://github.com/DannyAmmon))
+* Karoline Buckow ([@karoline-buckow](https://github.com/karoline-buckow))
+* Thomas Debertshäuser ([@ThomasDeBe](https://github.com/ThomasDeBe))
+* Margaux Gatrio ([@Gauxi](https://github.com/Gauxi))
+* Alexa Iancu ([@alexa-ian](https://github.com/alexa-ian))
+* Alexander Kiel ([@alexanderkiel](https://github.com/alexanderkiel))
+* Matthias Löbe ([@beanformer](https://github.com/beanformer))
+* Thomas Smallert ([@ThomasSmallert](https://github.com/ThomasSmallert))
+* Holger Stenzhorn ([@holger-stenzhorn](https://github.com/holger-stenzhorn))
+* Marcel Susky ([@msusky](https://github.com/msusky))
+* Patrick Werner ([@patrick-werner](https://github.com/patrick-werner))
+* Alexander Zautke ([@alexzautke](https://github.com/alexzautke))
 
 ### Copyright and licence
 
-© 2019+ TMF e. V., Charlottenstraße 42, 10117 Berlin.
+© 2019+ Medical Informatics Initiative (MII).
 
 This work is licensed under the
 [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/).

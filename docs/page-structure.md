@@ -40,6 +40,7 @@ for the decision checklist and the per-entry removal procedure.
 | — Guidance | 1..1 | `guidance.html` |
 | — Guidance for Researchers | 0..1 | `researcher-guidance.html` |
 | — Guidance for Implementers | 1..1 | `implementer-guidance.html` |
+| — Module Conventions | Meta only | `conventions.html` — KDS-wide conventions for test data labels and licences; a Meta-specific addition, not part of the agreed module menu |
 | — Datasets and Descriptions | 1..1 | **link-only** → `logical-models.html` (same target as *Artifacts → Logical Models*; NEITHER Artifacts-Summary anchor is usable — see below) |
 | — UML Diagrams | 1..1 | `uml-diagrams.html` |
 | **Conformance** | 1..1 | dropdown (parent → Meta-module Conformance, external) |
@@ -112,14 +113,15 @@ KDS-wide conformance rules are maintained centrally in
 per the agreed structure, modules link them instead of restating them. The Meta
 module currently has **no published IG rendering** (only a CI build without
 conformance pages), so the menu links point at the authoritative wiki page
-sections:
+sections. The wiki keeps one page per language with the same structure; the
+English menu links the English page, the German menu the German one:
 
-| Menu entry | Interim target |
-| --- | --- |
-| Conformance | `…/kerndatensatz-meta/wiki/Conformance` |
-| General Requirements | `…/wiki/Conformance#anforderungsdokumentation` |
-| Must Support | `…/wiki/Conformance#must-support-ms` |
-| Handling Missing Data | `…/wiki/Conformance#fehlende-daten` |
+| Menu entry | Interim target, English menu | Interim target, German menu |
+| --- | --- | --- |
+| Conformance | `…/kerndatensatz-meta/wiki/Conformance-English` | `…/kerndatensatz-meta/wiki/Conformance` |
+| General Requirements | `…/wiki/Conformance-English#general-requirements` | `…/wiki/Conformance#anforderungsdokumentation` |
+| Must Support | `…/wiki/Conformance-English#must-support-ms` | `…/wiki/Conformance#must-support-ms` |
+| Handling Missing Data | `…/wiki/Conformance-English#handling-missing-data` | `…/wiki/Conformance#fehlende-daten` |
 
 > **Gate item:** when the Meta module publishes a stable IG rendering with its
 > own Conformance / General Requirements / Must Support / Handling Missing Data

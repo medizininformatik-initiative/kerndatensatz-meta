@@ -1,10 +1,51 @@
 <!-- markdownlint-disable MD041 -->
 
 
-### Version 2027.0.0-draft
+### Version 2027.0.0-rc.1
 
-**Datum:** unveröffentlicht
+**Datum:** 2026-12-14
 
+* **Added:** Die `SearchParameter`-Ressourcen `body-weight`
+  (`mii-sp-meta-imaging-study-bodyweight`) und `body-height`
+  (`mii-sp-meta-imaging-study-bodyheight`) für `ImagingStudy`, beide vom Typ
+  `reference` auf die `Observation` mit Körpergewicht bzw. Körpergröße der
+  Patientin oder des Patienten. Sie sind Teil der Collection- und
+  Transaction-Bundles und im CapabilityStatement aufgeführt. Siehe:
+  [#293](https://github.com/medizininformatik-initiative/kerndatensatz-meta/pull/293)
+* **Changed:** Das Expansionsmanifest und der Alias `$sct` pinnen die SNOMED CT
+  German Edition `20261115` (basierend auf der International Edition
+  `20261001`) statt der International Edition `20260701`, gemäß der
+  [Terminology Version Policy](https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy).
+* **Changed:** Abhängigkeit `hl7.terminology.r4`: `7.1.0` → `7.5.0`
+* **Changed:** Abhängigkeit `hl7.fhir.uv.extensions.r4`: `5.2.0` → `5.4.1`
+* **Changed:** Abhängigkeit `hl7.fhir.uv.crmi`: `2.0.0` → `3.0.0-ballot`
+* **Changed:** Die Startseite nennt den Autor und, neu, die Mitwirkenden mit
+  Namen und GitHub-Handle. Die Beitragenden-Metadaten der
+  Konformitätsartefakte nennen Julian Saß als Autor und Redaktion
+  (`artifact-author`, `artifact-editor`). Siehe:
+  [#275](https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/275)
+* **Added:** Die [Anleitung für Implementierende](implementer-guidance.html)
+  erläutert, wie Modul-CapabilityStatements die Ergebnisparameter `_count`,
+  `_summary` und `_elements` aufführen. Siehe:
+  [#91](https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/91)
+* **Changed:** Die [Metadaten-Übersicht](metadata.html) nennt das aktuelle
+  Freigabedatum und die Metadaten, die das CapabilityStatement und die
+  SearchParameter-Ressourcen tragen.
+* **Added:** Eine Seite [Modulkonventionen](conventions.html) beschreibt, wie
+  die KDS-Module Beispielinstanzen als Testdaten (`HTEST`) kennzeichnen und
+  Lizenzen angeben.
+* **Changed:** Der Urheberrechtshinweis auf der Startseite nennt die
+  Medizininformatik-Initiative (MII) statt TMF e. V. Die Seite
+  [Extensions](extensions.html) kennzeichnet MII EX Meta License Codeable als
+  veraltet zugunsten der CRMI-Extension `crmi-license`.
+* **Changed:** Das CapabilityStatement
+  [MII CapabilityStatement Meta Server Capabilities](CapabilityStatement-mii-cps-meta-server-capabilities.html)
+  hat eine eigentliche Beschreibung, `purpose`, `rest.documentation` und einen
+  Verwendungshinweis (`artifact-usage`) statt der Platzhaltertexte aus der
+  Migration („Review before use as a normative
+  capability statement“). Es bleibt ein informatives Anforderungsdokument
+  (`draft`, `experimental`). Siehe:
+  [HDB-1014](https://hl7germany.atlassian.net/browse/HDB-1014)
 * **Added:** Eine [Übersicht der Suchparameter](search-parameters.html) mit
   allen aktiven Suchparametern samt Ressourcentyp, Typ und FHIRPath-Ausdruck
   sowie den zurückgezogenen Suchparametern.

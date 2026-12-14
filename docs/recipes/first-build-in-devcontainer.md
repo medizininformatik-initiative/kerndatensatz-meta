@@ -61,7 +61,7 @@ access (the first build downloads the base image and tools):
    ```sh
    java -version     # OpenJDK 17.x
    node --version    # v22.23.1
-   sushi --version   # SUSHI v3.21.0
+   sushi --version   # SUSHI v3.21.1
    ruby --version    # ruby 3.3.12
    jekyll --version  # jekyll 4.4.1
    dot -V            # graphviz version ...
@@ -82,8 +82,8 @@ access (the first build downloads the base image and tools):
 
    ```sh
    curl -L -o publisher.jar \
-     https://github.com/HL7/fhir-ig-publisher/releases/download/2.3.2/publisher.jar
-   echo "07c576024df917cc1f879b6b5a64147cd0222d5b4129688e8f0ad9ccce58b1d5  publisher.jar" | sha256sum --check
+     https://github.com/HL7/fhir-ig-publisher/releases/download/3.0.11/publisher.jar
+   echo "7aa946c1f0d8c6fd46d7c3ce6b3fdde467f75030334c9191c11d5c4217b1131b  publisher.jar" | sha256sum --check
    java -Xmx6g -jar publisher.jar -ig ig.ini
    ```
 
@@ -94,8 +94,8 @@ access (the first build downloads the base image and tools):
    > publisher version is governed by the repository's CI pin and dependency
    > checker, not by the container image. Baking it in would mean rebuilding
    > and re-pinning the container for every publisher bump. Version
-   > `2.3.2` + its SHA-256 above were the latest release when this block
-   > was last swept (2026-08-19). **The CI pins are the source of truth** (see
+   > `3.0.11` + its SHA-256 above were the latest release when this block
+   > was last swept (2026-12-14). **The CI pins are the source of truth** (see
    > [`docs/maintenance.md`](../maintenance.md#where-each-pin-lives-single-source-of-truth))
    > — if they ever differ from the command above, CI wins.
 
