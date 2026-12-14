@@ -1,6 +1,16 @@
 <!-- markdownlint-disable MD041 -->
 
 
+### Version 2027.0.0
+
+**Date:** unreleased
+
+* **Fixed:** The `SearchParameter` resource `ultrasound-color`
+  (`mii-sp-meta-imaging-study-series-ultrasound-color`) queried the
+  sub-extension `ultrasoundPresent`, which the Bildgebung extension
+  `mii-ex-bildgebung-modalitaet-us` does not define, so it never matched. Its
+  expression now uses the sub-extension `ultrasoundColor`.
+
 ### Version 2027.0.0-rc.1
 
 **Date:** 2026-12-14

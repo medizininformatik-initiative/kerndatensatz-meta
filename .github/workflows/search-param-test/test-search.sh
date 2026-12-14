@@ -322,6 +322,12 @@ test "ImagingStudy with body-weight=Observation/no-such-id count" \
 test "ImagingStudy with body-height=Observation/no-such-id count" \
      "$(search "ImagingStudy" "body-height=Observation/no-such-id")" "0"
 
+# ultrasound-color: mii-testdata has no ImagingStudy with the
+# mii-ex-bildgebung-modalitaet-us extension yet; strict handling fails the
+# search if the parameter is unknown
+test "ImagingStudy with ultrasound-color=true count" \
+     "$(search "ImagingStudy" "ultrasound-color=true")" "0"
+
 # instance-image-type
 test_at_least_one "ImagingStudy with instance-image-type=https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type|ORIGINAL count" \
                   "$(search "ImagingStudy" "instance-image-type=https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type%7CORIGINAL")"
