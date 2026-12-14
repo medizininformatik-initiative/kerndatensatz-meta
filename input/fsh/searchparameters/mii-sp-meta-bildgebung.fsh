@@ -898,12 +898,12 @@ Usage: #definition
 * name = "MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color"
 * status = #active
 * experimental = false
-* date = "2025-11-06"
-* description = "ImagingStudy.series.extension.ultrasoundPresent"
+* date = "2026-12-14"
+* description = "ImagingStudy.series.extension.ultrasoundColor"
 * code = #ultrasound-color
 * base = #ImagingStudy
 * type = #token
-* expression = "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundPresent').value"
+* expression = "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundColor').value"
 * modifier[+] = #text
 * modifier[+] = #not
 * modifier[+] = #above
