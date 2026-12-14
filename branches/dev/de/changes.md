@@ -7,6 +7,12 @@
 
 Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
+### Version 2027.0.0
+
+**Datum:** unveröffentlicht
+
+* **Fixed:** Die `SearchParameter`-Ressource `ultrasound-color` (`mii-sp-meta-imaging-study-series-ultrasound-color`) fragte die Sub-Extension `ultrasoundPresent` ab, die die Bildgebungs-Extension `mii-ex-bildgebung-modalitaet-us` nicht definiert, und traf daher nie. Ihr Ausdruck verwendet jetzt die Sub-Extension `ultrasoundColor`.
+
 ### Version 2027.0.0-rc.1
 
 **Datum:** 2026-12-14

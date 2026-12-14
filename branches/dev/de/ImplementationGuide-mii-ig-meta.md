@@ -2588,7 +2588,7 @@ Expansionsparameter sind Query-Parameter, die an eine `ValueSet`- `$expand`-Oper
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color"
       },
       "name" : "mii-sp-meta-imaging-study-series-ultrasound-color",
-      "description" : "ImagingStudy.series.extension.ultrasoundPresent",
+      "description" : "ImagingStudy.series.extension.ultrasoundColor",
       "exampleBoolean" : false
     },
     {

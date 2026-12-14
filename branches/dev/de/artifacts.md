@@ -113,7 +113,7 @@ Diese definieren die Eigenschaften, nach denen ein RESTful-Server durchsucht wer
 | [ mii-sp-meta-imaging-study-series-tracer-exposure-time  ](SearchParameter-mii-sp-meta-imaging-study-series-tracer-exposure-time.md) | Suchparameter für ImagingStudy.series.tracerExposureTime |
 | [ mii-sp-meta-imaging-study-series-transducer-frequency  ](SearchParameter-mii-sp-meta-imaging-study-series-transducer-frequency.md) | Suchparameter für ImagingStudy.series.extension.transducerFrequency |
 | [ mii-sp-meta-imaging-study-series-transducer-type  ](SearchParameter-mii-sp-meta-imaging-study-series-transducer-type.md) | ImagingStudy.series.extension.transducerType |
-| [ mii-sp-meta-imaging-study-series-ultrasound-color  ](SearchParameter-mii-sp-meta-imaging-study-series-ultrasound-color.md) | ImagingStudy.series.extension.ultrasoundPresent |
+| [ mii-sp-meta-imaging-study-series-ultrasound-color  ](SearchParameter-mii-sp-meta-imaging-study-series-ultrasound-color.md) | ImagingStudy.series.extension.ultrasoundColor |
 | [ mii-sp-meta-imaging-study-series-units  ](SearchParameter-mii-sp-meta-imaging-study-series-units.md) | Suchparameter für ImagingStudy.series.extension.units |
 | [ mii-sp-meta-imaging-study-series-view-position  ](SearchParameter-mii-sp-meta-imaging-study-series-view-position.md) | Suchparameter für ImagingStudy.series.extension.viewPosition |
 | [ mii-sp-meta-imaging-study-series-xray-tube-current  ](SearchParameter-mii-sp-meta-imaging-study-series-xray-tube-current.md) | Suchparameter für ImagingStudy.series.extension.xRayTubeCurrent |

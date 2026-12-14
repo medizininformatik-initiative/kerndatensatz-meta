@@ -11020,7 +11020,7 @@
       "name" : "MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color",
       "status" : "active",
       "experimental" : false,
-      "date" : "2025-11-06",
+      "date" : "2026-12-14",
       "publisher" : "Medizininformatik Initiative",
       "contact" : [{
         "telecom" : [{
@@ -11028,11 +11028,11 @@
           "value" : "https://www.medizininformatik-initiative.de"
         }]
       }],
-      "description" : "ImagingStudy.series.extension.ultrasoundPresent",
+      "description" : "ImagingStudy.series.extension.ultrasoundColor",
       "code" : "ultrasound-color",
       "base" : ["ImagingStudy"],
       "type" : "token",
-      "expression" : "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundPresent').value",
+      "expression" : "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundColor').value",
       "modifier" : ["text",
       "not",
       "above",

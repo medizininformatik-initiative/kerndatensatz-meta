@@ -10867,7 +10867,7 @@
       },
       "text" : {
         "status" : "extensions",
-        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"SearchParameter_mii-sp-meta-imaging-study-series-ultrasound-color\"> </a><p class=\"res-header-id\"><b>Generated Narrative: SearchParameter mii-sp-meta-imaging-study-series-ultrasound-color</b></p><a name=\"mii-sp-meta-imaging-study-series-ultrasound-color\"> </a><a name=\"hcmii-sp-meta-imaging-study-series-ultrasound-color\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-meta-searchparameter.html\">MII PR Meta SearchParameter</a></p></div><p><b>Artifact Version Algorithm</b>: <a href=\"http://hl7.org/fhir/R5/codesystem-version-algorithm.html#version-algorithm-semver\">Version Algorithm: semver</a> (SemVer)</p><p><b>Artifact Version Policy</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes package}\">Package</span></p><p><b>url</b>: <a href=\"SearchParameter-mii-sp-meta-imaging-study-series-ultrasound-color.html\">MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color</a></p><p><b>version</b>: 2027.0.0-rc.1</p><p><b>name</b>: MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color</p><p><b>status</b>: Active</p><p><b>experimental</b>: false</p><p><b>date</b>: 2025-11-06</p><p><b>publisher</b>: Medizininformatik Initiative</p><p><b>contact</b>: <a href=\"https://www.medizininformatik-initiative.de\">https://www.medizininformatik-initiative.de</a></p><p><b>description</b>: </p><div><p>ImagingStudy.series.extension.ultrasoundPresent</p>\n</div><p><b>code</b>: ultrasound-color</p><p><b>base</b>: ImagingStudy</p><p><b>type</b>: Token</p><p><b>expression</b>: ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundPresent').value</p><p><b>modifier</b>: Text, Not, Above, Below, In, Not In, Missing</p></div></div>"
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><div xml:lang=\"en\" lang=\"en\"><hr/><p><b>English</b></p><hr/><a name=\"SearchParameter_mii-sp-meta-imaging-study-series-ultrasound-color\"> </a><p class=\"res-header-id\"><b>Generated Narrative: SearchParameter mii-sp-meta-imaging-study-series-ultrasound-color</b></p><a name=\"mii-sp-meta-imaging-study-series-ultrasound-color\"> </a><a name=\"hcmii-sp-meta-imaging-study-series-ultrasound-color\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-mii-pr-meta-searchparameter.html\">MII PR Meta SearchParameter</a></p></div><p><b>Artifact Version Algorithm</b>: <a href=\"http://hl7.org/fhir/R5/codesystem-version-algorithm.html#version-algorithm-semver\">Version Algorithm: semver</a> (SemVer)</p><p><b>Artifact Version Policy</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/artifact-version-policy-codes package}\">Package</span></p><p><b>url</b>: <a href=\"SearchParameter-mii-sp-meta-imaging-study-series-ultrasound-color.html\">MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color</a></p><p><b>version</b>: 2027.0.0-rc.1</p><p><b>name</b>: MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color</p><p><b>status</b>: Active</p><p><b>experimental</b>: false</p><p><b>date</b>: 2026-12-14</p><p><b>publisher</b>: Medizininformatik Initiative</p><p><b>contact</b>: <a href=\"https://www.medizininformatik-initiative.de\">https://www.medizininformatik-initiative.de</a></p><p><b>description</b>: </p><div><p>ImagingStudy.series.extension.ultrasoundColor</p>\n</div><p><b>code</b>: ultrasound-color</p><p><b>base</b>: ImagingStudy</p><p><b>type</b>: Token</p><p><b>expression</b>: ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundColor').value</p><p><b>modifier</b>: Text, Not, Above, Below, In, Not In, Missing</p></div></div>"
       },
       "extension" : [{
         "url" : "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -10893,7 +10893,7 @@
       "name" : "MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color",
       "status" : "active",
       "experimental" : false,
-      "date" : "2025-11-06",
+      "date" : "2026-12-14",
       "publisher" : "Medizininformatik Initiative",
       "contact" : [{
         "telecom" : [{
@@ -10901,11 +10901,11 @@
           "value" : "https://www.medizininformatik-initiative.de"
         }]
       }],
-      "description" : "ImagingStudy.series.extension.ultrasoundPresent",
+      "description" : "ImagingStudy.series.extension.ultrasoundColor",
       "code" : "ultrasound-color",
       "base" : ["ImagingStudy"],
       "type" : "token",
-      "expression" : "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundPresent').value",
+      "expression" : "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundColor').value",
       "modifier" : ["text",
       "not",
       "above",

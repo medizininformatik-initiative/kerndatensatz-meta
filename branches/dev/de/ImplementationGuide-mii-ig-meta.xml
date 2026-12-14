@@ -1813,7 +1813,7 @@
         <reference value="SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color"/>
       </reference>
       <name value="mii-sp-meta-imaging-study-series-ultrasound-color"/>
-      <description value="ImagingStudy.series.extension.ultrasoundPresent"/>
+      <description value="ImagingStudy.series.extension.ultrasoundColor"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

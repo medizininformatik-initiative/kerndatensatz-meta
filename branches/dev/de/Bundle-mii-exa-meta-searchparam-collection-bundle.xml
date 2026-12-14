@@ -9580,7 +9580,7 @@
         <name value="MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color"/>
         <status value="active"/>
         <experimental value="false"/>
-        <date value="2025-11-06"/>
+        <date value="2026-12-14"/>
         <publisher value="Medizininformatik Initiative"/>
         <contact>
           <telecom>
@@ -9588,11 +9588,11 @@
             <value value="https://www.medizininformatik-initiative.de"/>
           </telecom>
         </contact>
-        <description value="ImagingStudy.series.extension.ultrasoundPresent"/>
+        <description value="ImagingStudy.series.extension.ultrasoundColor"/>
         <code value="ultrasound-color"/>
         <base value="ImagingStudy"/>
         <type value="token"/>
-        <expression value="ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundPresent').value"/>
+        <expression value="ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundColor').value"/>
         <modifier value="text"/>
         <modifier value="not"/>
         <modifier value="above"/>

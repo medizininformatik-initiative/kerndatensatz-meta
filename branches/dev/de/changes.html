@@ -301,6 +301,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
+  <li><a href="#version-202700" id="markdown-toc-version-202700">Version 2027.0.0</a></li>
   <li><a href="#version-202700-rc1" id="markdown-toc-version-202700-rc1">Version 2027.0.0-rc.1</a></li>
   <li><a href="#version-202700-ballot" id="markdown-toc-version-202700-ballot">Version 2027.0.0-ballot</a></li>
   <li><a href="#version-202600" id="markdown-toc-version-202600">Version 2026.0.0</a></li>
@@ -319,6 +320,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 
 <!-- markdownlint-disable MD041 -->
+
+<h3 id="version-202700">Version 2027.0.0</h3>
+
+<p><strong>Datum:</strong> unveröffentlicht</p>
+
+<ul>
+  <li><strong>Fixed:</strong> Die <code class="language-plaintext highlighter-rouge">SearchParameter</code>-Ressource <code class="language-plaintext highlighter-rouge">ultrasound-color</code>
+(<code class="language-plaintext highlighter-rouge">mii-sp-meta-imaging-study-series-ultrasound-color</code>) fragte die
+Sub-Extension <code class="language-plaintext highlighter-rouge">ultrasoundPresent</code> ab, die die Bildgebungs-Extension
+<code class="language-plaintext highlighter-rouge">mii-ex-bildgebung-modalitaet-us</code> nicht definiert, und traf daher nie. Ihr
+Ausdruck verwendet jetzt die Sub-Extension <code class="language-plaintext highlighter-rouge">ultrasoundColor</code>.</li>
+</ul>
 
 <h3 id="version-202700-rc1">Version 2027.0.0-rc.1</h3>
 
@@ -487,7 +500,7 @@ Kerndatensatz veröffentlichte Artefakte bereitzustellen.</li>
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
           Package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1 basiert auf <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Erstellt <span title="Mon, Dec 14, 2026 13:59+0000">2026-12-14</span>
+          Erstellt <span title="Mon, Dec 14, 2026 14:58+0000">2026-12-14</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
