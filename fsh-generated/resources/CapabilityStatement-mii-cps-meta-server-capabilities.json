@@ -15,7 +15,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-rc.1"
+            "valueString": "2027.0.0"
           },
           {
             "url": "uri",
@@ -103,7 +103,7 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-      "valueDate": "2026-09-10"
+      "valueDate": "2026-12-08"
     },
     {
       "valuePeriod": {
@@ -221,7 +221,7 @@
     "xml"
   ],
   "implementationGuide": [
-    "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-rc.1"
+    "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0"
   ],
   "rest": [
     {
@@ -1415,7 +1415,7 @@
         },
         {
           "supportedProfile": [
-            "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-rc.1"
+            "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0"
           ],
           "type": "SearchParameter"
         },
@@ -1539,7 +1539,7 @@
       }
     }
   ],
-  "version": "2027.0.0-rc.1",
+  "version": "2027.0.0",
   "publisher": "Medizininformatik Initiative",
   "name": "MII_CPS_Meta_Server_Capabilities",
   "status": "draft",
