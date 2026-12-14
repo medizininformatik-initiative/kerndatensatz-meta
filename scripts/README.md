@@ -66,3 +66,8 @@ pins a different SUSHI version.
 `.github/fhir-settings.json` does not list the template `ig.ini` names under
 `trustedTemplates` (IG Publisher 3.0.5+ stops on an untrusted template that
 runs scripts), or lists `all`.
+
+`intro-notes.test.mjs` fails when a file in `input/intro-notes/` or
+`input/translations/de/intro-notes/` starts with `<`, such as a leading HTML
+comment. IG Publisher 3.x copies these files into the output and stops the
+`-go-publish` run on them (`FILE_MAY_BE_HTML`).

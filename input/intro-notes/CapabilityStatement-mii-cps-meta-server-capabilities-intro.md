@@ -1,7 +1,5 @@
-<!-- markdownlint-disable MD041 -->
+### Implementation Guides
 
 <!-- The heading keeps the heading levels in order: the generated narrative
      below starts at h4, directly under the page's h2 (IG Publisher 3.x
      reports the skipped level as an error). -->
-
-### Implementation Guides
