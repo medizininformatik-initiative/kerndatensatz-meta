@@ -63,7 +63,7 @@ in order of preference:
   GitHub URL reference.
 - The module already builds green today against the current template reference (so you
   have a clean baseline to compare against).
-- `sushi` (`3.21.0`), the IG Publisher jar (`2.3.2`), and `jq` are available —
+- `sushi` (`3.21.1`), the IG Publisher jar (`3.0.11`), and `jq` are available —
   the dev container has all three. Or push the branch and let the
   `IG build and preview` workflow build it for you.
 
