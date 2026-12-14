@@ -1,4 +1,4 @@
-# mii-sp-meta-imaging-study-series-ultrasound-color - MII IG Meta v2027.0.0-rc.1
+# mii-sp-meta-imaging-study-series-ultrasound-color - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color | *Version*:2027.0.0-rc.1 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color | *Version*:2027.0.0 |
 | Active Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color |
 
  
@@ -34,7 +34,7 @@ ImagingStudy.series.extension.ultrasoundColor
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +64,7 @@ ImagingStudy.series.extension.ultrasoundColor
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color",
   "status" : "active",
   "experimental" : false,

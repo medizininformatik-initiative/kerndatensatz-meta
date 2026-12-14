@@ -1,4 +1,4 @@
-# Modulkonventionen - MII IG Meta v2027.0.0-rc.1
+# Modulkonventionen - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Anleitung**](guidance.md)

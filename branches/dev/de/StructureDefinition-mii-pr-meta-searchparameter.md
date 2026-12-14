@@ -1,4 +1,4 @@
-# MII PR Meta SearchParameter - MII IG Meta v2027.0.0-rc.1
+# MII PR Meta SearchParameter - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter | *Version*:2027.0.0-rc.1 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter | *Version*:2027.0.0 |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_PR_Meta_SearchParameter |
 
  
@@ -93,7 +93,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-meta-
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -137,7 +137,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-meta-
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-10"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -215,7 +215,7 @@ Weitere Repräsentationen des Profils: [CSV](../StructureDefinition-mii-pr-meta-
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_PR_Meta_SearchParameter",
   "title" : "MII PR Meta SearchParameter",
   "status" : "active",

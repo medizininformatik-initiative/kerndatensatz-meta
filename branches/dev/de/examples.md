@@ -1,4 +1,4 @@
-# Beispiele - MII IG Meta v2027.0.0-rc.1
+# Beispiele - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Beispiele**

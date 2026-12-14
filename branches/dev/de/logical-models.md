@@ -1,4 +1,4 @@
-# Logische Modelle - MII IG Meta v2027.0.0-rc.1
+# Logische Modelle - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Logische Modelle**

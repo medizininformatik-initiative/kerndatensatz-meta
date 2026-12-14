@@ -1,4 +1,4 @@
-# CapabilityStatements - MII IG Meta v2027.0.0-rc.1
+# CapabilityStatements - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **CapabilityStatements**

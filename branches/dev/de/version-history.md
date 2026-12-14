@@ -1,4 +1,4 @@
-# Versionierung - MII IG Meta v2027.0.0-rc.1
+# Versionierung - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Versionierung**
@@ -9,7 +9,7 @@ Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfade
 
 ### Versionsschema
 
-Das Meta-Modul verwendet das KDS-Schema der Kalender-Versionierung in einer SemVer-kompatiblen Form: `JJJJ.MINOR.PATCH[-label]`. Die aktuelle Version ist `2027.0.0-rc.1`.
+Das Meta-Modul verwendet das KDS-Schema der Kalender-Versionierung in einer SemVer-kompatiblen Form: `JJJJ.MINOR.PATCH[-label]`. Die aktuelle Version ist `2027.0.0`.
 
 * `JJJJ` ist das Jahr, in dem der Leitfaden gilt und genutzt werden soll.
 * `MINOR` wird für nicht brechende Ergänzungen und Präzisierungen erhöht.

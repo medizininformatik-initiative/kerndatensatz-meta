@@ -13,7 +13,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -62,7 +62,7 @@
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-10"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -140,7 +140,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-ex-meta-license-codeable",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_EX_Meta_License_Codeable",
   "title" : "MII EX Meta License Codeable",
   "status" : "active",

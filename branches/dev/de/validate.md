@@ -1,15 +1,15 @@
-#  - MII IG Meta v2027.0.0-rc.1
+#  - MII IG Meta v2027.0.0
 
 ## Instanz validieren
 
 Diese Seite ersetzt die Ad-hoc-Validierung, die Simplifier angeboten hat: Fügen Sie Ihre **eigene** FHIR-Instanz ein und prüfen Sie sie gegen die Profile **dieses** Leitfadens. Die Werte unten stammen aus diesem Build - nichts muss nachgeschlagen werden:
 
 * Paket: Canonical
-  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`: `https://www.medizininformatik-initiative.de/fhir/modul-meta`
+  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0`: `https://www.medizininformatik-initiative.de/fhir/modul-meta`
 * Paket: FHIR-Version
-  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`: `4.0.1`
+  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0`: `4.0.1`
 * Paket: Terminologieserver
-  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`: `https://tx.fhir.org`
+  * `de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0`: `https://tx.fhir.org`
 
 ### Datenschutz - bitte vor dem Einfügen lesen
 
@@ -19,7 +19,7 @@ Der öffentliche Validator unter `validator.fhir.org` ist ein **Best-Effort-Dien
 
 1. [https://validator.fhir.org/](https://validator.fhir.org/)öffnen.
 1. Unter**FHIR Version**`4.0.1`belassen.
-1. Unter**Implementation Guides**`de.medizininformatikinitiative.kerndatensatz.meta`eingeben und die Version`2027.0.0-rc.1`wählen - also den Eintrag`de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1`. Fehlt die Version, liegt das Paket nicht in der Registry, die der Validator liest (etwa ein CI-Build): dann Weg B mit der Paketdatei nutzen.
+1. Unter**Implementation Guides**`de.medizininformatikinitiative.kerndatensatz.meta`eingeben und die Version`2027.0.0`wählen - also den Eintrag`de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0`. Fehlt die Version, liegt das Paket nicht in der Registry, die der Validator liest (etwa ein CI-Build): dann Weg B mit der Paketdatei nutzen.
 1. Unter**Profiles**die kanonische URL des zu prüfenden Profils einfügen (auf der Profilseite dieses Leitfadens die**Defining URL**). Ohne Angabe nutzt der Validator die Profile, die die Instanz in`meta.profile`deklariert.
 1. Instanz einfügen oder hochladen und**Validate**drücken.
 
@@ -28,7 +28,7 @@ Der öffentliche Validator unter `validator.fhir.org` ist ein **Best-Effort-Dien
 `validator_cli.jar` aus den [HL7-FHIR-Core-Releases](https://github.com/hapifhir/org.hl7.fhir.core/releases/latest) herunterladen (Java 11 oder neuer), dann:
 
 ```
-java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1 -tx https://tx.fhir.org instance.json
+java -jar validator_cli.jar -version 4.0.1 -ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0 -tx https://tx.fhir.org instance.json
 ```
 
 `-profile <canonical>` erzwingt ein Profil, `-ig pfad/zu/package.tgz` ersetzt die Registry, wenn die Version dort nicht liegt. `-tx n/a` schaltet Terminologieprüfungen ganz ab.
@@ -55,7 +55,7 @@ Die MII veröffentlicht einen eigenen Validator-Container für ein Datenintegrat
 docker run -d -p 8080:8080 ghcr.io/medizininformatik-initiative/mii-fhir-validator
 ```
 
-Dokumentation: [der Leitfaden des Validators](https://medizininformatik-initiative.github.io/mii-fhir-validator/) sowie seine [Seite in der Data-Node-Dokumentation](https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html). Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über `IG_PARAMS` gesetzt - dort `-ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-rc.1` ergänzen oder auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
+Dokumentation: [der Leitfaden des Validators](https://medizininformatik-initiative.github.io/mii-fhir-validator/) sowie seine [Seite in der Data-Node-Dokumentation](https://medizininformatik-initiative.github.io/dataportal/data-node/mii-fhir-validator.html). Welche Leitfäden er lädt, steht beim Start des Containers fest und wird über `IG_PARAMS` gesetzt - dort `-ig de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0` ergänzen oder auf eine Paketdatei zeigen, wenn die Version nicht in der Registry liegt.
 
 **Seine Schnittstelle ist nicht die aus Weg C.** Er beantwortet `POST /validateResource` mit der Ressource als Rumpf, den Optionen als Query-Parametern und einem `OperationOutcome` als Ergebnis. Er passt damit in eine Pipeline oder ein Skript, kann die Live-Box unten aber nicht bedienen - eine Browser-Seite benötigt `POST /validate` des Wrappers. Er erscheint zudem bislang als Vorabversion [(derzeit `0.0.1-alpha`)](https://github.com/medizininformatik-initiative/mii-fhir-validator/releases).
 

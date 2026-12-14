@@ -1,4 +1,4 @@
-# UML-Diagramme - MII IG Meta v2027.0.0-rc.1
+# UML-Diagramme - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Anleitung**](guidance.md)

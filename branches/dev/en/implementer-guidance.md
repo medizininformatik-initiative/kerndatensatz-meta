@@ -1,4 +1,4 @@
-# Guidance for Implementers - MII IG Meta v2027.0.0-rc.1
+# Guidance for Implementers - MII IG Meta v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Guidance**](guidance.md)

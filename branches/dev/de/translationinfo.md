@@ -1,4 +1,4 @@
-# Hinweise zur Übersetzung - MII IG Meta v2027.0.0-rc.1
+# Hinweise zur Übersetzung - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Hinweise zur Übersetzung**

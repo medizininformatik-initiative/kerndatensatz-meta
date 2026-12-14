@@ -1,4 +1,4 @@
-# mii-sp-meta-library-quellregister - MII IG Meta v2027.0.0-rc.1
+# mii-sp-meta-library-quellregister - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-library-quellregister | *Version*:2027.0.0-rc.1 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-library-quellregister | *Version*:2027.0.0 |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Library_Quellregister |
 
  
@@ -34,7 +34,7 @@ Suchparameter für Library.extension:QuellRegister
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +64,7 @@ Suchparameter für Library.extension:QuellRegister
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-library-quellregister",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Library_Quellregister",
   "status" : "active",
   "experimental" : false,

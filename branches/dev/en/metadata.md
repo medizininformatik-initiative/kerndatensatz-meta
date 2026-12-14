@@ -1,4 +1,4 @@
-# Metadata Overview - MII IG Meta v2027.0.0-rc.1
+# Metadata Overview - MII IG Meta v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * **Metadata Overview**
@@ -13,10 +13,10 @@ The generated ImplementationGuide claims the CRMI shareable, publishable, and co
 
 | | |
 | :--- | :--- |
-| Approval date | `2026-09-10` |
+| Approval date | `2026-12-08` |
 | Effective period | starts in`2027` |
 | Knowledge capability | `shareable`,`publishable` |
-| Package source | `de.medizininformatikinitiative.kerndatensatz.meta`at`2027.0.0-rc.1` |
+| Package source | `de.medizininformatikinitiative.kerndatensatz.meta`at`2027.0.0` |
 | Version algorithm | `semver`, applied to the SemVer-compatible CalVer representation |
 | Purpose and usage | computable publication, discovery, validation, versioning, and consistent application of the Meta module |
 | Topic | NCI Thesaurus`C80260` |

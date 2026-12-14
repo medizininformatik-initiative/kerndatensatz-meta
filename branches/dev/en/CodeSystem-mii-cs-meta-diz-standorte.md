@@ -1,4 +1,4 @@
-# MII CS Meta DIZ Standorte - MII IG Meta v2027.0.0-rc.1
+# MII CS Meta DIZ Standorte - MII IG Meta v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier | *Version*:2027.0.0-rc.1 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier | *Version*:2027.0.0 |
 | Active as of 2026-10-19 | *Computable Name*:MII_CS_Meta_DIZ_Standorte |
 | **Copyright/Legal**: Medizininformatik-Initiative | |
 
@@ -45,7 +45,7 @@ This Code system is referenced in the definition of the following value sets:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -155,7 +155,7 @@ This Code system is referenced in the definition of the following value sets:
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-10"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -164,7 +164,7 @@ This Code system is referenced in the definition of the following value sets:
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Meta_DIZ_Standorte",
   "title" : "MII CS Meta DIZ Standorte",
   "status" : "active",

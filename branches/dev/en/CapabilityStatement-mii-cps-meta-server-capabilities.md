@@ -1,4 +1,4 @@
-# MII CapabilityStatement Meta Server Capabilities - MII IG Meta v2027.0.0-rc.1
+# MII CapabilityStatement Meta Server Capabilities - MII IG Meta v2027.0.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/CapabilityStatement/mii-cps-meta-server-capabilities | *Version*:2027.0.0-rc.1 |
+| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/CapabilityStatement/mii-cps-meta-server-capabilities | *Version*:2027.0.0 |
 | Draft as of 2026-12-14 | *Computable Name*:MII_CPS_Meta_Server_Capabilities |
 
  
@@ -38,7 +38,7 @@ Requirements CapabilityStatement listing the resource types and the SearchParame
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -95,7 +95,7 @@ Requirements CapabilityStatement listing the resource types and the SearchParame
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-10"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -173,7 +173,7 @@ Requirements CapabilityStatement listing the resource types and the SearchParame
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/CapabilityStatement/mii-cps-meta-server-capabilities",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_Meta_Server_Capabilities",
   "title" : "MII CapabilityStatement Meta Server Capabilities",
   "status" : "draft",
@@ -238,7 +238,7 @@ Requirements CapabilityStatement listing the resource types and the SearchParame
   "kind" : "requirements",
   "fhirVersion" : "4.0.1",
   "format" : ["json", "xml"],
-  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-rc.1"],
+  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0"],
   "rest" : [{
     "mode" : "server",
     "documentation" : "Resource types and SearchParameters defined by the Meta module. Which of them a server supports is defined by the CapabilityStatements of the individual MII modules.",
@@ -1392,7 +1392,7 @@ Requirements CapabilityStatement listing the resource types and the SearchParame
     },
     {
       "type" : "SearchParameter",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-rc.1"]
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0"]
     },
     {
       "type" : "ServiceRequest",

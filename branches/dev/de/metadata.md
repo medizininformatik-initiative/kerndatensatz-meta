@@ -1,4 +1,4 @@
-# Metadaten-Übersicht - MII IG Meta v2027.0.0-rc.1
+# Metadaten-Übersicht - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * **Metadaten-Übersicht**
@@ -15,10 +15,10 @@ Der erzeugte ImplementationGuide beansprucht die CRMI-Profile für verteilbare, 
 
 | | |
 | :--- | :--- |
-| Freigabedatum | `2026-09-10` |
+| Freigabedatum | `2026-12-08` |
 | Geltungszeitraum | beginnt`2027` |
 | Wissensfähigkeit | `shareable`,`publishable` |
-| Paketquelle | `de.medizininformatikinitiative.kerndatensatz.meta`in`2027.0.0-rc.1` |
+| Paketquelle | `de.medizininformatikinitiative.kerndatensatz.meta`in`2027.0.0` |
 | Versionsalgorithmus | `semver`, angewendet auf die SemVer-kompatible CalVer-Darstellung |
 | Zweck und Verwendung | maschinenlesbare Publikation, Auffindbarkeit, Validierung, Versionierung und konsistente Anwendung des Meta-Moduls |
 | Thema | NCI Thesaurus`C80260` |

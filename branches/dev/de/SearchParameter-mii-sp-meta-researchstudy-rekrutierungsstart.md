@@ -1,4 +1,4 @@
-# mii-sp-meta-researchstudy-rekrutierungsstart - MII IG Meta v2027.0.0-rc.1
+# mii-sp-meta-researchstudy-rekrutierungsstart - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstart | *Version*:2027.0.0-rc.1 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstart | *Version*:2027.0.0 |
 | Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_ResearchStudy_Rekrutierungsstart |
 
  
@@ -34,7 +34,7 @@ Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungss
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +64,7 @@ Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungss
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstart",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_ResearchStudy_Rekrutierungsstart",
   "status" : "active",
   "experimental" : false,

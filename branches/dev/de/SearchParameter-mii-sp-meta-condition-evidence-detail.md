@@ -1,4 +1,4 @@
-# mii-sp-meta-condition-evidence-detail - MII IG Meta v2027.0.0-rc.1
+# mii-sp-meta-condition-evidence-detail - MII IG Meta v2027.0.0
 
 * [**Inhaltsverzeichnis**](toc.md)
 * [**Artefaktübersicht**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-evidence-detail | *Version*:2027.0.0-rc.1 |
+| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-evidence-detail | *Version*:2027.0.0 |
 | Retired Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Condition_Evidence_Detail |
 
  
@@ -34,7 +34,7 @@ SearchParameter for Condition.evidence.detail
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-rc.1"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +64,7 @@ SearchParameter for Condition.evidence.detail
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-evidence-detail",
-  "version" : "2027.0.0-rc.1",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Condition_Evidence_Detail",
   "status" : "retired",
   "experimental" : false,
