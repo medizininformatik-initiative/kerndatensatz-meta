@@ -1,5 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-
 > **Deprecated — do not use**
 >
 > The MII EX Meta License Codeable extension is deprecated and SHOULD NOT
