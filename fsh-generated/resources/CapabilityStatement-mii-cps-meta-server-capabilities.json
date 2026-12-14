@@ -15,7 +15,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot"
+            "valueString": "2027.0.0-rc.1"
           },
           {
             "url": "uri",
@@ -32,7 +32,24 @@
   },
   "url": "https://www.medizininformatik-initiative.de/fhir/modul-meta/CapabilityStatement/mii-cps-meta-server-capabilities",
   "title": "MII CapabilityStatement Meta Server Capabilities",
-  "description": "Migration-generated proposal describing the resource types and search parameters published by the Meta module. Review before use as a normative capability statement.",
+  "description": "Requirements CapabilityStatement listing the resource types and the SearchParameters defined by the Meta module. It is informative and does not define normative server requirements; the CapabilityStatements of the individual MII modules reference these SearchParameters.",
+  "_description": {
+    "extension": [
+      {
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Anforderungs-CapabilityStatement mit den Ressourcentypen und den im Meta-Modul definierten SearchParametern. Es ist informativ und legt keine normativen Serveranforderungen fest; die CapabilityStatements der einzelnen MII-Module referenzieren diese SearchParameter."
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/translation"
+      }
+    ]
+  },
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-versionAlgorithm",
@@ -65,7 +82,24 @@
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-usage",
-      "valueMarkdown": "Use this draft CapabilityStatement to inspect the resource types and custom SearchParameters published by the MII Meta module. It is a migration-generated proposal and does not establish normative server support expectations until it has been reviewed and approved."
+      "valueMarkdown": "Use this CapabilityStatement as a reference for the SearchParameters defined by the MII Meta module. It is informative; which SearchParameters a server supports is defined by the CapabilityStatements of the individual MII modules.",
+      "_valueMarkdown": {
+        "extension": [
+          {
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "de-DE"
+              },
+              {
+                "url": "content",
+                "valueString": "Dieses CapabilityStatement dient als Referenz für die im MII-Meta-Modul definierten SearchParameter. Es ist informativ; welche SearchParameter ein Server unterstützt, legen die CapabilityStatements der einzelnen MII-Module fest."
+              }
+            ],
+            "url": "http://hl7.org/fhir/StructureDefinition/translation"
+          }
+        ]
+      }
     },
     {
       "url": "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
@@ -95,13 +129,20 @@
             "system": "email",
             "value": "julian.sass@charite.de"
           }
-        ]
+        ],
+        "name": "Julian Saß"
       },
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-author"
     },
     {
       "valueContactDetail": {
-        "name": "Taskforce Core Data Set"
+        "telecom": [
+          {
+            "system": "email",
+            "value": "julian.sass@charite.de"
+          }
+        ],
+        "name": "Julian Saß"
       },
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-editor"
     },
@@ -180,7 +221,7 @@
     "xml"
   ],
   "implementationGuide": [
-    "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-ballot"
+    "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-rc.1"
   ],
   "rest": [
     {
@@ -1374,7 +1415,7 @@
         },
         {
           "supportedProfile": [
-            "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-ballot"
+            "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-rc.1"
           ],
           "type": "SearchParameter"
         },
@@ -1478,16 +1519,50 @@
         }
       ],
       "mode": "server",
-      "documentation": "Proposal derived from the module's published SearchParameter definitions; support expectations require module-team review."
+      "documentation": "Resource types and SearchParameters defined by the Meta module. Which of them a server supports is defined by the CapabilityStatements of the individual MII modules.",
+      "_documentation": {
+        "extension": [
+          {
+            "extension": [
+              {
+                "url": "lang",
+                "valueCode": "de-DE"
+              },
+              {
+                "url": "content",
+                "valueString": "Ressourcentypen und SearchParameter des Meta-Moduls. Welche davon ein Server unterstützt, legen die CapabilityStatements der einzelnen MII-Module fest."
+              }
+            ],
+            "url": "http://hl7.org/fhir/StructureDefinition/translation"
+          }
+        ]
+      }
     }
   ],
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0-rc.1",
   "publisher": "Medizininformatik Initiative",
   "name": "MII_CPS_Meta_Server_Capabilities",
   "status": "draft",
   "experimental": true,
-  "date": "2026-09-10",
-  "purpose": "Define the SearchParameter support described by the MII Meta module for implementations of the MII Core Data Set.",
+  "date": "2026-12-14",
+  "purpose": "Lists the SearchParameters defined by the MII Meta module as a reference for the CapabilityStatements of the individual MII modules.",
+  "_purpose": {
+    "extension": [
+      {
+        "extension": [
+          {
+            "url": "lang",
+            "valueCode": "de-DE"
+          },
+          {
+            "url": "content",
+            "valueString": "Listet die im MII-Meta-Modul definierten SearchParameter als Referenz für die CapabilityStatements der einzelnen MII-Module."
+          }
+        ],
+        "url": "http://hl7.org/fhir/StructureDefinition/translation"
+      }
+    ]
+  },
   "kind": "requirements",
   "fhirVersion": "4.0.1"
 }

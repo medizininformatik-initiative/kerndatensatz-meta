@@ -15,7 +15,7 @@
           },
           {
             "url": "version",
-            "valueString": "2027.0.0-ballot"
+            "valueString": "2027.0.0-rc.1"
           },
           {
             "url": "uri",
@@ -67,7 +67,7 @@
     "ServiceRequest"
   ],
   "publisher": "Medizininformatik Initiative",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0-rc.1",
   "name": "MII_SP_Meta_ServiceRequest_ReasonCode",
   "status": "active",
   "experimental": false,

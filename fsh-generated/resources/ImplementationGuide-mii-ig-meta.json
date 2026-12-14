@@ -30,7 +30,7 @@
         },
         {
           "url": "version",
-          "valueString": "2027.0.0-ballot"
+          "valueString": "2027.0.0-rc.1"
         },
         {
           "url": "uri",
@@ -47,6 +47,7 @@
     {
       "url": "http://hl7.org/fhir/StructureDefinition/artifact-author",
       "valueContactDetail": {
+        "name": "Julian Saß",
         "telecom": [
           {
             "system": "email",
@@ -143,12 +144,12 @@
     }
   ],
   "url": "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0-rc.1",
   "name": "MII_IG_Meta",
   "title": "MII IG Meta",
   "status": "active",
   "experimental": false,
-  "date": "2026-09-10",
+  "date": "2026-12-14",
   "publisher": "NUM-DIZ",
   "contact": [
     {
@@ -181,19 +182,19 @@
   "dependsOn": [
     {
       "packageId": "hl7.fhir.uv.crmi",
-      "version": "2.0.0",
+      "version": "3.0.0-ballot",
       "uri": "http://hl7.org/fhir/uv/crmi/ImplementationGuide/hl7.fhir.uv.crmi",
       "id": "hl7_fhir_uv_crmi"
     },
     {
       "packageId": "hl7.terminology.r4",
-      "version": "7.1.0",
+      "version": "7.5.0",
       "uri": "http://terminology.hl7.org/ImplementationGuide/hl7.terminology",
       "id": "hl7_terminology_r4"
     },
     {
       "packageId": "hl7.fhir.uv.extensions.r4",
-      "version": "5.2.0",
+      "version": "5.4.1",
       "uri": "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
       "id": "hl7_fhir_uv_extensions_r4"
     }
@@ -205,7 +206,7 @@
           "reference": "CapabilityStatement/mii-cps-meta-server-capabilities"
         },
         "name": "MII CapabilityStatement Meta Server Capabilities",
-        "description": "Migration-generated proposal describing the resource types and search parameters published by the Meta module. Review before use as a normative capability statement.",
+        "description": "Requirements CapabilityStatement listing the resource types and the SearchParameters defined by the Meta module. It is informative and does not define normative server requirements; the CapabilityStatements of the individual MII modules reference these SearchParameters.",
         "exampleBoolean": false
       },
       {
@@ -1658,6 +1659,11 @@
             {
               "nameUrl": "implementer-guidance.html",
               "title": "Guidance for Implementers",
+              "generation": "markdown"
+            },
+            {
+              "nameUrl": "conventions.html",
+              "title": "Module Conventions",
               "generation": "markdown"
             },
             {

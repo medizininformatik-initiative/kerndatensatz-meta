@@ -20,8 +20,8 @@
     "fshName": "mii-cps-meta-server-capabilities",
     "fshType": "Instance",
     "fshFile": "capabilitystatements/mii-cps-meta-server-capabilities.fsh",
-    "startLine": 10,
-    "endLine": 817
+    "startLine": 5,
+    "endLine": 815
   },
   {
     "outputFile": "CodeSystem-mii-cs-meta-diz-standorte.json",
