@@ -61,3 +61,8 @@ when the `env:` pin blocks of the build workflows stop agreeing (they must be
 copies — a workflow cannot read another workflow's `env:`), and when a
 SUSHI-only workflow (`publish-fsh-generated.yml`, `search-param-tests.yml`)
 pins a different SUSHI version.
+
+`template-trust.test.mjs` does the same for the IG template: it fails when
+`.github/fhir-settings.json` does not list the template `ig.ini` names under
+`trustedTemplates` (IG Publisher 3.0.5+ stops on an untrusted template that
+runs scripts), or lists `all`.
