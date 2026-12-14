@@ -1,18 +1,6 @@
-# mii-sp-meta-consent-provisioncodetype - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-consent-provisioncodetype**
+# mii-sp-meta-consent-provisioncodetype - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-consent-provisioncodetype 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisioncodetype | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Consent_ProvisionCodeType |
-
- 
-Composite-Suche nach Typ (type) einer bestimmten, durch einen Code definierten, Provision. 
 
 
 
@@ -34,7 +22,7 @@ Composite-Suche nach Typ (type) einer bestimmten, durch einen Code definierten, 
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Composite-Suche nach Typ (type) einer bestimmten, durch einen Code definierten, 
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisioncodetype",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Consent_ProvisionCodeType",
   "status" : "active",
   "experimental" : false,

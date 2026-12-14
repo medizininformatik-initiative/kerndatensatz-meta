@@ -1,18 +1,6 @@
-# mii-sp-meta-devicemetric-source - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-devicemetric-source**
+# mii-sp-meta-devicemetric-source - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-devicemetric-source 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-devicemetric-source | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_DeviceMetric_Source |
-
- 
-Suchparameter für DeviceMetric.source 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für DeviceMetric.source
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,9 +52,9 @@ Suchparameter für DeviceMetric.source
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-devicemetric-source",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_DeviceMetric_Source",
-  "status" : "active",
+  "status" : "retired",
   "experimental" : false,
   "date" : "2026-09-01",
   "publisher" : "NUM-DIZ",

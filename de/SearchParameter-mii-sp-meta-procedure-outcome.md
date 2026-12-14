@@ -1,18 +1,6 @@
-# mii-sp-meta-procedure-outcome - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-procedure-outcome**
+# mii-sp-meta-procedure-outcome - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-procedure-outcome 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-outcome | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Procedure_Outcome |
-
- 
-SearchParameter for Procedure.outcome 
 
 
 
@@ -34,7 +22,7 @@ SearchParameter for Procedure.outcome
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ SearchParameter for Procedure.outcome
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-outcome",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Procedure_Outcome",
   "status" : "active",
   "experimental" : false,

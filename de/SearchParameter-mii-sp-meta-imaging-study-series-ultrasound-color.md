@@ -1,18 +1,6 @@
-# mii-sp-meta-imaging-study-series-ultrasound-color - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-ultrasound-color**
+# mii-sp-meta-imaging-study-series-ultrasound-color - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-imaging-study-series-ultrasound-color 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color |
-
- 
-ImagingStudy.series.extension.ultrasoundPresent 
 
 
 
@@ -34,7 +22,7 @@ ImagingStudy.series.extension.ultrasoundPresent
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,11 +52,11 @@ ImagingStudy.series.extension.ultrasoundPresent
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color",
   "status" : "active",
   "experimental" : false,
-  "date" : "2025-11-06",
+  "date" : "2026-12-14",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -90,7 +78,7 @@ ImagingStudy.series.extension.ultrasoundPresent
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "ImagingStudy.series.extension.ultrasoundPresent",
+  "description" : "ImagingStudy.series.extension.ultrasoundColor",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -101,7 +89,7 @@ ImagingStudy.series.extension.ultrasoundPresent
   "code" : "ultrasound-color",
   "base" : ["ImagingStudy"],
   "type" : "token",
-  "expression" : "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundPresent').value",
+  "expression" : "ImagingStudy.series.extension('https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-modalitaet-us').extension('ultrasoundColor').value",
   "modifier" : ["text",
   "not",
   "above",

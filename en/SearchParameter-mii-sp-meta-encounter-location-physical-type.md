@@ -1,18 +1,6 @@
-# mii-sp-meta-encounter-location-physical-type - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-encounter-location-physical-type**
+# mii-sp-meta-encounter-location-physical-type - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-encounter-location-physical-type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-location-physical-type | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Encounter_Location_PhysicalType |
-
- 
-Suchparameter für Encounter.location.physicalType 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Encounter.location.physicalType
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Encounter.location.physicalType
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-location-physical-type",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Encounter_Location_PhysicalType",
   "status" : "active",
   "experimental" : false,

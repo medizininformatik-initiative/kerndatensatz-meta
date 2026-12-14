@@ -1,18 +1,6 @@
-# mii-sp-meta-adverseevent-encounter - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-adverseevent-encounter**
+# mii-sp-meta-adverseevent-encounter - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-adverseevent-encounter 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-adverseevent-encounter | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_AdverseEvent_Encounter |
-
- 
-SearchParameter for AdverseEvent.encounter 
 
 
 
@@ -34,7 +22,7 @@ SearchParameter for AdverseEvent.encounter
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ SearchParameter for AdverseEvent.encounter
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-adverseevent-encounter",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_AdverseEvent_Encounter",
   "status" : "active",
   "experimental" : false,

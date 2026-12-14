@@ -1,18 +1,6 @@
-# mii-sp-meta-imaging-study-bildgebungsgrund - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-imaging-study-bildgebungsgrund**
+# mii-sp-meta-imaging-study-bildgebungsgrund - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-imaging-study-bildgebungsgrund 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bildgebungsgrund | *Version*:2027.0.0-ballot |
-| Active as of 2025-11-06 | *Computable Name*:MII_SP_Bildgebung_Imaging_Study_Bildgebungsgrund |
-
- 
-Suchparameter für ImagingStudy.Extension.Bildgebungsgrund 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ImagingStudy.Extension.Bildgebungsgrund
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ImagingStudy.Extension.Bildgebungsgrund
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bildgebungsgrund",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Imaging_Study_Bildgebungsgrund",
   "status" : "active",
   "experimental" : false,

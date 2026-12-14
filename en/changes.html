@@ -3,10 +3,11 @@
 <!DOCTYPE HTML>
 
 
+
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
-  <head>
+  <head><meta http-equiv="Content-Security-Policy" content="script-src &#39;self&#39; https://*.googletagmanager.com https://hl7.org/fhir/history-cm.js https://hl7.org/fhir/assets-hist/js/jquery.js https://hl7.org/fhir/plain-lang.js; object-src &#39;none&#39;; base-uri &#39;none&#39;"/>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Changelog - MII IG Meta v2027.0.0-ballot</title>
+    <title>Changelog - MII IG Meta v2027.0.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -20,9 +21,9 @@
     <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
     <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
   	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
     <link href="assets/css/project.css" rel="stylesheet"/>
-  	<link href="assets/css/cqf.css" rel="stylesheet" />
-    <!-- Branding override for the fhir2.base.template CSS placeholder
+  	<!-- Branding override for the fhir2.base.template CSS placeholder
      (base ships includes/fragment-css.html as a single comment; it is included
      in <head> AFTER all base stylesheets, so the linked files win the
      cascade).
@@ -47,6 +48,7 @@
 
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -62,13 +64,14 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
-	  <script src="assets/js/prism.js"></script>
-    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"11"}
-    h3,h4,h5,h6{--heading-prefix:"11"}</style>
+    <style type="text/css">h2{--heading-prefix:"12"}
+    h3,h4,h5,h6{--heading-prefix:"12"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -138,10 +141,10 @@
 <script src="assets/js/back-to-top.js" defer></script>
 
 
-        <div id="ig-status">
+        <div id="ig-status" data-fhir="generated">
           <p><span style="font-size:12pt;font-weight:bold">MII IG Meta</span>
             <br/>
-            <span style="display:inline-block;">2027.0.0-ballot - 
+            <span style="display:inline-block;">2027.0.0 - ci-build
 
 
 
@@ -154,7 +157,7 @@
       </div> <!-- /container -->
     </div>  <!-- /segment-header -->
 
-    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
       <div id="stripe"> </div>
       <div class="container">  <!-- container -->
         <!-- HEADER CONTENT -->
@@ -213,6 +216,8 @@
     <ul class="dropdown-menu">
       <li><a href="guidance.html">Guidance</a></li>
       <li><a href="implementer-guidance.html">Guidance for Implementers</a></li>
+      <!-- Meta-specific addition to the agreed menu (docs/page-structure.md) -->
+      <li><a href="conventions.html">Module Conventions</a></li>
       <!-- link-only entry: Logical-Models section of the Artifacts Summary (see header note) -->
       <li><a href="logical-models.html">Datasets and Descriptions</a></li>
       <li><a href="uml-diagrams.html">UML Diagrams</a></li>
@@ -220,13 +225,14 @@
   </li>
   <li class="dropdown">
     <!-- The parent and the first four entries link to the KDS-wide conformance
-         rules of the Meta module (INTERIM: meta-wiki; see header note). -->
-    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
+         rules of the Meta module, English wiki page (INTERIM: meta-wiki; see
+         header note). -->
+    <a data-toggle="dropdown" href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English" class="dropdown-toggle">Conformance<b class="caret"> </b></a>
     <ul class="dropdown-menu">
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance">Conformance</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#anforderungsdokumentation">General Requirements</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#must-support-ms">Must Support</a></li>
-      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance#fehlende-daten">Handling Missing Data</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English">Conformance</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#general-requirements">General Requirements</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#must-support-ms">Must Support</a></li>
+      <li><a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Conformance-English#handling-missing-data">Handling Missing Data</a></li>
       <li><a href="security-and-privacy.html">Security and Privacy</a></li>
     </ul>
   </li>
@@ -237,7 +243,7 @@
       <li><a href="profiles.html">Profiles</a></li>
       <li><a href="extensions.html">Extensions</a></li>
       <li><a href="capability-statements.html">Capability Statements</a></li>
-      <li><a href="artifacts.html#2">Search Parameters</a></li>
+      <li><a href="search-parameters.html">Search Parameters</a></li>
       <li><a href="logical-models.html">Logical Models</a></li>
       <li><a href="code-systems.html">Code Systems</a></li>
       <li><a href="examples.html">Examples</a></li>
@@ -264,9 +270,10 @@
 
 
 
+
 <div style="float: var(--ig-right);padding: 8px 0px;" id="language">
   <div id="select_flg" class="flaglist" style="background-image: url(assets/images/icon_arrow_down.png);background-position: 133px 3px;">
-    <div><img class="flag" alt="flag en" src="assets/images/lang-en.png"/>English</div>
+    <div><img class="flag" alt="flag English" src="assets/images/lang-en.png"/>English</div>
   </div>
   <div style="float: var(--ig-right); margin: 2px 0px; padding: 1px 0;color: var(--btn-text-color);font-size:12px">Language:</div>
  	<div id="flaglist" class="flaglist" style="display: none;position: absolute;right: 0;z-index: 100;background-image: url(assets/images/icon_arrow_up.png);background-position: 133px 3px;">
@@ -279,6 +286,7 @@
 
 
 
+
           </div>  <!-- /.container -->
         </nav>  <!-- /.navbar -->
       <!-- /HEADER CONTENT -->
@@ -286,7 +294,7 @@
     </div>  <!-- /segment-navbar -->
     <!--status-bar-->
 
-    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
       <div class="container">  <!-- container -->
         <ul class="breadcrumb">
           <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Changelog</b></li>
@@ -309,9 +317,10 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Meta (v2027.0.0-ballot: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">This page is part of the MII IG Meta (v2027.0.0: Release) based on <a data-no-external="true" href="http://hl7.org/fhir/R4">FHIR (HL7® FHIR® Standard) R4</a>. This is the current published version.  For a full list of available versions, see the <a data-no-external="true" href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/history.html">Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Changelog</h2>
   
+
 
 
 
@@ -327,6 +336,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
+  <li><a href="#version-202700" id="markdown-toc-version-202700">Version 2027.0.0</a></li>
+  <li><a href="#version-202700-rc1" id="markdown-toc-version-202700-rc1">Version 2027.0.0-rc.1</a></li>
   <li><a href="#version-202700-ballot" id="markdown-toc-version-202700-ballot">Version 2027.0.0-ballot</a></li>
   <li><a href="#version-202600" id="markdown-toc-version-202600">Version 2026.0.0</a></li>
   <li><a href="#version-202503" id="markdown-toc-version-202503">Version 2025.0.3</a></li>
@@ -337,6 +348,88 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 <!-- markdownlint-disable MD041 -->
+
+<h3 id="version-202700">Version 2027.0.0</h3>
+
+<p><strong>Date:</strong> 2026-12-14</p>
+
+<p>Final release, approved on 2026-12-08. It contains the release candidate
+<a href="#version-202700-rc1">2027.0.0-rc.1</a> and the following change:</p>
+
+<ul>
+  <li><strong>Fixed:</strong> The <code class="language-plaintext highlighter-rouge">SearchParameter</code> resource <code class="language-plaintext highlighter-rouge">ultrasound-color</code>
+(<code class="language-plaintext highlighter-rouge">mii-sp-meta-imaging-study-series-ultrasound-color</code>) queried the
+sub-extension <code class="language-plaintext highlighter-rouge">ultrasoundPresent</code>, which the Bildgebung extension
+<code class="language-plaintext highlighter-rouge">mii-ex-bildgebung-modalitaet-us</code> does not define, so it never matched. Its
+expression now uses the sub-extension <code class="language-plaintext highlighter-rouge">ultrasoundColor</code>.</li>
+</ul>
+
+<h3 id="version-202700-rc1">Version 2027.0.0-rc.1</h3>
+
+<p><strong>Date:</strong> 2026-12-14</p>
+
+<ul>
+  <li><strong>Added:</strong> The <code class="language-plaintext highlighter-rouge">SearchParameter</code> resources <code class="language-plaintext highlighter-rouge">body-weight</code>
+(<code class="language-plaintext highlighter-rouge">mii-sp-meta-imaging-study-bodyweight</code>) and <code class="language-plaintext highlighter-rouge">body-height</code>
+(<code class="language-plaintext highlighter-rouge">mii-sp-meta-imaging-study-bodyheight</code>) for <code class="language-plaintext highlighter-rouge">ImagingStudy</code>, both of type
+<code class="language-plaintext highlighter-rouge">reference</code> to the <code class="language-plaintext highlighter-rouge">Observation</code> with the patient's body weight or height.
+They are part of the collection and transaction bundles and listed in the
+CapabilityStatement. See:
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/pull/293">#293</a></li>
+  <li><strong>Changed:</strong> The expansion manifest and the <code class="language-plaintext highlighter-rouge">$sct</code> alias pin the SNOMED CT
+German Edition <code class="language-plaintext highlighter-rouge">20261115</code> (based on the International Edition <code class="language-plaintext highlighter-rouge">20261001</code>)
+instead of the International Edition <code class="language-plaintext highlighter-rouge">20260701</code>, following the
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/wiki/Terminology-Version-Policy">Terminology Version Policy</a>.</li>
+  <li><strong>Changed:</strong> Dependency <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code>: <code class="language-plaintext highlighter-rouge">7.1.0</code> → <code class="language-plaintext highlighter-rouge">7.5.0</code></li>
+  <li><strong>Changed:</strong> Dependency <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.extensions.r4</code>: <code class="language-plaintext highlighter-rouge">5.2.0</code> → <code class="language-plaintext highlighter-rouge">5.4.1</code></li>
+  <li><strong>Changed:</strong> Dependency <code class="language-plaintext highlighter-rouge">hl7.fhir.uv.crmi</code>: <code class="language-plaintext highlighter-rouge">2.0.0</code> → <code class="language-plaintext highlighter-rouge">3.0.0-ballot</code></li>
+  <li><strong>Changed:</strong> The home page lists the author and, new, the contributors by
+name and GitHub handle. The contributor metadata of the conformance
+artifacts names Julian Saß as author and editor (<code class="language-plaintext highlighter-rouge">artifact-author</code>,
+<code class="language-plaintext highlighter-rouge">artifact-editor</code>). See:
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/275">#275</a></li>
+  <li><strong>Added:</strong> The <a href="implementer-guidance.html">Guidance for Implementers</a>
+explains how module CapabilityStatements list the result parameters
+<code class="language-plaintext highlighter-rouge">_count</code>, <code class="language-plaintext highlighter-rouge">_summary</code> and <code class="language-plaintext highlighter-rouge">_elements</code>. See:
+<a href="https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues/91">#91</a></li>
+  <li><strong>Changed:</strong> The <a href="metadata.html">Metadata Overview</a> states the current
+approval date and the metadata the CapabilityStatement and the
+SearchParameter resources carry.</li>
+  <li><strong>Added:</strong> A <a href="conventions.html">Module Conventions</a> page describing how the
+KDS modules label example instances as test data (<code class="language-plaintext highlighter-rouge">HTEST</code>) and declare
+licences.</li>
+  <li><strong>Changed:</strong> The copyright notice on the home page names the Medical
+Informatics Initiative (MII) instead of TMF e. V. The
+<a href="extensions.html">Extensions</a> page marks MII EX Meta License Codeable as
+deprecated in favour of the CRMI extension <code class="language-plaintext highlighter-rouge">crmi-license</code>.</li>
+  <li><strong>Changed:</strong> The CapabilityStatement
+<a href="CapabilityStatement-mii-cps-meta-server-capabilities.html">MII CapabilityStatement Meta Server Capabilities</a>
+has a proper description, <code class="language-plaintext highlighter-rouge">purpose</code>, <code class="language-plaintext highlighter-rouge">rest.documentation</code> and usage note
+(<code class="language-plaintext highlighter-rouge">artifact-usage</code>) instead of the placeholder texts from the migration ("Review before use as a normative capability
+statement"). It remains an informative requirements statement (<code class="language-plaintext highlighter-rouge">draft</code>,
+<code class="language-plaintext highlighter-rouge">experimental</code>). See:
+<a href="https://hl7germany.atlassian.net/browse/HDB-1014">HDB-1014</a></li>
+  <li><strong>Added:</strong> A <a href="search-parameters.html">search parameter overview</a> listing
+every active search parameter with its resource type, type and FHIRPath
+expression, and the retired search parameters.</li>
+  <li><strong>Added:</strong> The CapabilityStatement documents an example query for every
+search parameter covered by the CI search tests; see
+<a href="CapabilityStatement-mii-cps-meta-server-capabilities.html">MII CapabilityStatement Meta Server Capabilities</a>.</li>
+  <li><strong>Removed:</strong> The <code class="language-plaintext highlighter-rouge">SearchParameter</code> resources <code class="language-plaintext highlighter-rouge">verification-status</code> and
+<code class="language-plaintext highlighter-rouge">evidence-detail</code> for <code class="language-plaintext highlighter-rouge">Condition</code>, <code class="language-plaintext highlighter-rouge">has-member</code>, <code class="language-plaintext highlighter-rouge">focus</code> and <code class="language-plaintext highlighter-rouge">encounter</code> for
+<code class="language-plaintext highlighter-rouge">Observation</code>, and <code class="language-plaintext highlighter-rouge">source</code> for <code class="language-plaintext highlighter-rouge">DeviceMetric</code> were retired because they are
+identical to the FHIR Core search parameters. They are no longer part of the
+collection and transaction bundles.</li>
+  <li><strong>Changed:</strong> The <code class="language-plaintext highlighter-rouge">SearchParameter</code> resource <code class="language-plaintext highlighter-rouge">part-of</code>
+(<code class="language-plaintext highlighter-rouge">mii-sp-meta-medication-partof</code>) now covers <code class="language-plaintext highlighter-rouge">MedicationAdministration</code> only;
+for <code class="language-plaintext highlighter-rouge">MedicationStatement</code>, the FHIR Core search parameter <code class="language-plaintext highlighter-rouge">part-of</code> applies.</li>
+  <li><strong>Changed:</strong> The CapabilityStatement now references the FHIR Core
+definitions instead of the MII ones for <code class="language-plaintext highlighter-rouge">verification-status</code> and
+<code class="language-plaintext highlighter-rouge">evidence-detail</code> on <code class="language-plaintext highlighter-rouge">Condition</code>, <code class="language-plaintext highlighter-rouge">has-member</code>, <code class="language-plaintext highlighter-rouge">focus</code> and <code class="language-plaintext highlighter-rouge">encounter</code> on
+<code class="language-plaintext highlighter-rouge">Observation</code>, <code class="language-plaintext highlighter-rouge">source</code> on <code class="language-plaintext highlighter-rouge">DeviceMetric</code> and <code class="language-plaintext highlighter-rouge">part-of</code> on
+<code class="language-plaintext highlighter-rouge">MedicationStatement</code>; see
+<a href="CapabilityStatement-mii-cps-meta-server-capabilities.html">MII CapabilityStatement Meta Server Capabilities</a>.</li>
+</ul>
 
 <h3 id="version-202700-ballot">Version 2027.0.0-ballot</h3>
 
@@ -423,9 +516,11 @@ machine-processable licence information for published artifacts.</li>
   <script type="text/javascript" src="assets/js/flags.js"> </script>
 
   <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
   <a name="bottom"> </a>
   <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
-    <div class="container">  <!-- container -->
+    <div class="container" data-fhir="generated">  <!-- container -->
 
       <div class="inner-wrapper">
         <p>
@@ -433,8 +528,12 @@ machine-processable licence information for published artifacts.</li>
 
 
           IG © 2019+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.netzwerk-universitaetsmedizin.de">NUM-DIZ</a>.  
-          Package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0-ballot based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
-          Generated <span title="Thu, Sep 10, 2026 12:43+0000">2026-09-10</span>
+          Package de.medizininformatikinitiative.kerndatensatz.meta#2027.0.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Generated 
+  <span title="2026-12-14 19:07:00 +0000">
+    2026-12-14
+  </span>
+
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
             <!-- Branding override for the fhir2.base.template footer fragment.
@@ -444,9 +543,8 @@ machine-processable licence information for published artifacts.</li>
      reason this override supplies its own is the Imprint label: the base ships no
      stringsBase key for it and a child template cannot add one (docs/styleguide.md
      section 6), and the same include.lang branch then has to carry the other
-     labels too. (The blank-label problem that first motivated this is separately
-     mitigated: this repo vendors the base's own German catalogs into
-     translations/ — see translations/README.md.) The override preserves the base
+     labels too. (The blank-label problem that first motivated this is gone: the
+     base ships German catalogs since 1.0.0.) The override preserves the base
      links (TOC, QA, feedback dashboards) and appends the project information links.
      NUM-DIZ takes over IG development and maintenance when MII funding ends
      (end-2026), so the NUM-DIZ website link renders BEFORE the MII website link —
@@ -457,10 +555,25 @@ machine-processable licence information for published artifacts.</li>
      Imprint: points at the NUM-DIZ website's legal pages since 2026-08-14
      (TF-KDS: NUM-DIZ takes over from MII in 2027, so legal-aspect links use
      the NUM-DIZ counterpart where one exists) - German /impressum and English
-     /en/legal-notice (both verified HTTP 200 on 2026-08-14). -->
+     /en/legal-notice (both verified HTTP 200 on 2026-08-14).
+     Instance validation (NUM-DIZ request, 2026-08-31): the utility link
+     "Validate an instance" / "Instanz validieren" points at the
+     template-contributed page content/validate.html (docs/concepts.md
+     section 7). Like the TOC link it is folder-relative (the assets
+     prefix): the publisher copies template content into every language
+     folder, so a reader lands on the copy in the language they are reading
+     (and on the root copy in a single-language build).
+     The QA link is root-relative and carries the rootpath prefix: '../'
+     from a language-folder page, '' on a root page such as the root copy of
+     validate.html - a '../' from the site root would escape the output
+     folder and the publisher's HTML check aborts the build.
+     Base 1.1.1: values from the IG are escaped and feedback-dashboard links are
+     limited to http, https, mailto or relative, as in the base fragment. -->
+
 
           Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
-                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a>
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA Report</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="validate.html">Validate an instance</a>
                  
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.netzwerk-universitaetsmedizin.de/">netzwerk-universitaetsmedizin.de</a>
                  | <a style="color: var(--footer-hyperlink-text-color)" target="_blank" href="https://www.medizininformatik-initiative.de/">medizininformatik-initiative.de</a>

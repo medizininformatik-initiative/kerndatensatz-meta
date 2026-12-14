@@ -1,18 +1,6 @@
-# mii-sp-meta-device-property-type - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-device-property-type**
+# mii-sp-meta-device-property-type - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-device-property-type 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-device-property-type | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Device_Property_Type |
-
- 
-Suchparameter für Device.property.type 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Device.property.type
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Device.property.type
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-device-property-type",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Device_Property_Type",
   "status" : "active",
   "experimental" : false,

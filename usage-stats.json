@@ -1,6 +1,6 @@
 {
   "package": "de.medizininformatikinitiative.kerndatensatz.meta",
-  "version": "2027.0.0-ballot",
+  "version": "2027.0.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "DE",
   "extensions": [
@@ -21,6 +21,9 @@
     ]
   },
   "usage": {
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile": [
+      "ImplementationGuide.definition.resource"
+    ],
     "http://hl7.org/fhir/StructureDefinition/artifact-author": [
       "CapabilityStatement",
       "CodeSystem",
@@ -120,7 +123,10 @@
       "StructureDefinition.snapshot.element.type"
     ],
     "http://hl7.org/fhir/StructureDefinition/translation": [
+      "CapabilityStatement.description",
       "CapabilityStatement.publisher",
+      "CapabilityStatement.purpose",
+      "CapabilityStatement.rest.documentation",
       "CodeSystem.publisher",
       "ImplementationGuide.definition.page.page.page.title",
       "ImplementationGuide.definition.page.page.title",
@@ -134,11 +140,6 @@
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
       "ImplementationGuide.definition"
-    ],
-    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
-      "ImplementationGuide.definition.page",
-      "ImplementationGuide.definition.page.page",
-      "ImplementationGuide.definition.page.page.page"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
       "ImplementationGuide.definition"

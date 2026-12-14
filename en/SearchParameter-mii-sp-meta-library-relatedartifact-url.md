@@ -1,18 +1,6 @@
-# mii-sp-meta-library-relatedartifact-url - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-library-relatedartifact-url**
+# mii-sp-meta-library-relatedartifact-url - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-library-relatedartifact-url 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-library-relatedartifact-url | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Library_RelatedArtifact_Url |
-
- 
-Suchparameter für Library.relatedArtifact.document.url 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Library.relatedArtifact.document.url
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Library.relatedArtifact.document.url
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-library-relatedartifact-url",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Library_RelatedArtifact_Url",
   "status" : "active",
   "experimental" : false,

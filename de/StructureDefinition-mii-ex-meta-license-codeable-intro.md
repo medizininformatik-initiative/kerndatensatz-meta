@@ -1,5 +1,3 @@
-<!-- markdownlint-disable MD041 -->
-
 > **Veraltet — nicht mehr verwenden**
 >
 > Die Extension MII EX Meta License Codeable ist veraltet und SOLL NICHT mehr

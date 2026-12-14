@@ -1,23 +1,6 @@
-# mii-sp-meta-medication-dosage-doserange-low - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-medication-dosage-doserange-low**
+# mii-sp-meta-medication-dosage-doserange-low - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-medication-dosage-doserange-low 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-doserange-low | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Medication_Dosage_DoseRangeLow |
-
- 
-
-| | |
-| :--- | :--- |
-| Suchparameter für MedicationStatement.dosage.doseAndRate.doseRange.low | MedicationRequest.dosageInstruction.doseAndRate.doseRange.low |
-
- 
 
 
 
@@ -39,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -69,7 +52,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-doserange-low",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Medication_Dosage_DoseRangeLow",
   "status" : "active",
   "experimental" : false,

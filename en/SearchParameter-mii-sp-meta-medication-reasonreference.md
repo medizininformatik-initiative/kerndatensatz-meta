@@ -1,23 +1,6 @@
-# mii-sp-meta-medication-reasonreference - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-medication-reasonreference**
+# mii-sp-meta-medication-reasonreference - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-medication-reasonreference 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-reasonreference | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Medication_ReasonReference |
-
- 
-
-| | |
-| :--- | :--- |
-| Suchparameter für (MedicationAdministration | MedicationStatement).reasonReference |
-
- 
 
 
 
@@ -39,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -69,7 +52,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-reasonreference",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Medication_ReasonReference",
   "status" : "active",
   "experimental" : false,

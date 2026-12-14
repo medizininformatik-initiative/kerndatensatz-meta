@@ -1,18 +1,6 @@
-# mii-sp-meta-imaging-study-series-xray-tube-current - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-xray-tube-current**
+# mii-sp-meta-imaging-study-series-xray-tube-current - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-imaging-study-series-xray-tube-current 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-xray-tube-current | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_xRay_Tube_Current |
-
- 
-Suchparameter für ImagingStudy.series.extension.xRayTubeCurrent 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ImagingStudy.series.extension.xRayTubeCurrent
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ImagingStudy.series.extension.xRayTubeCurrent
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-xray-tube-current",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Imaging_Study_Series_xRay_Tube_Current",
   "status" : "active",
   "experimental" : false,

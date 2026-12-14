@@ -1,18 +1,6 @@
-# mii-sp-meta-researchstudy-arm-name - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-researchstudy-arm-name**
+# mii-sp-meta-researchstudy-arm-name - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-researchstudy-arm-name 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-arm-name | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_ResearchStudy_Arm_Name |
-
- 
-Suchparameter für ResearchStudy.arm.name 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ResearchStudy.arm.name
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ResearchStudy.arm.name
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-arm-name",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_ResearchStudy_Arm_Name",
   "status" : "active",
   "experimental" : false,

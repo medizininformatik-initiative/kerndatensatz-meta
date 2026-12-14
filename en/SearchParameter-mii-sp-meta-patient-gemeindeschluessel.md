@@ -1,18 +1,6 @@
-# mii-sp-meta-patient-gemeindeschluessel - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-patient-gemeindeschluessel**
+# mii-sp-meta-patient-gemeindeschluessel - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-patient-gemeindeschluessel 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-gemeindeschluessel | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Patient_Gemeindeschluessel |
-
- 
-Suchparameter für Patient.address.city.extension:gemeindeschluessel 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Patient.address.city.extension:gemeindeschluessel
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Patient.address.city.extension:gemeindeschluessel
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-gemeindeschluessel",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Patient_Gemeindeschluessel",
   "status" : "active",
   "experimental" : false,

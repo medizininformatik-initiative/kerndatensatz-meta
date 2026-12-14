@@ -1,18 +1,6 @@
-# mii-sp-meta-researchstudy-rekrutierungsstand-datum - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-researchstudy-rekrutierungsstand-datum**
+# mii-sp-meta-researchstudy-rekrutierungsstand-datum - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-researchstudy-rekrutierungsstand-datum 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand-datum | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_ResearchStudy_RekrutierungsstandDatum |
-
- 
-Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-datum 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungss
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungss
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand-datum",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_ResearchStudy_RekrutierungsstandDatum",
   "status" : "active",
   "experimental" : false,

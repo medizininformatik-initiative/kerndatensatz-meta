@@ -1,7 +1,4 @@
-# Security and Privacy - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Security and Privacy**
+# Security and Privacy - MII IG Meta v2027.0.0
 
 ## Security and Privacy
 

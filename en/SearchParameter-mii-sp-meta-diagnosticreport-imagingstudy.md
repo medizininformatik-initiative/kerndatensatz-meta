@@ -1,18 +1,6 @@
-# mii-sp-meta-diagnosticreport-imagingstudy - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-diagnosticreport-imagingstudy**
+# mii-sp-meta-diagnosticreport-imagingstudy - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-diagnosticreport-imagingstudy 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-diagnosticreport-imagingstudy | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_DiagnosticReport_ImagingStudy |
-
- 
-SearchParameter for DiagnosticReport.imagingStudy 
 
 
 
@@ -34,7 +22,7 @@ SearchParameter for DiagnosticReport.imagingStudy
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ SearchParameter for DiagnosticReport.imagingStudy
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-diagnosticreport-imagingstudy",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_DiagnosticReport_ImagingStudy",
   "status" : "active",
   "experimental" : false,

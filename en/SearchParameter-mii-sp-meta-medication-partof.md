@@ -1,23 +1,6 @@
-# mii-sp-meta-medication-partof - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-medication-partof**
+# mii-sp-meta-medication-partof - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-medication-partof 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-partof | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Medication_PartOf |
-
- 
-
-| | |
-| :--- | :--- |
-| Suchparameter für (MedicationAdministration | MedicationStatement).partOf |
-
- 
 
 
 
@@ -39,7 +22,7 @@
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -69,7 +52,7 @@
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-partof",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Medication_PartOf",
   "status" : "active",
   "experimental" : false,
@@ -95,7 +78,7 @@
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Suchparameter für (MedicationAdministration|MedicationStatement).partOf",
+  "description" : "Suchparameter für MedicationAdministration.partOf",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -104,14 +87,10 @@
     }]
   }],
   "code" : "part-of",
-  "base" : ["MedicationStatement", "MedicationAdministration"],
+  "base" : ["MedicationAdministration"],
   "type" : "reference",
-  "expression" : "MedicationAdministration.partOf | MedicationStatement.partOf",
-  "target" : ["MedicationAdministration",
-  "Procedure",
-  "MedicationDispense",
-  "MedicationStatement",
-  "Observation"]
+  "expression" : "MedicationAdministration.partOf",
+  "target" : ["MedicationAdministration", "Procedure"]
 }
 
 ```

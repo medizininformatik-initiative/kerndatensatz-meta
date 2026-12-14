@@ -1,18 +1,8 @@
-# MII CapabilityStatement Meta Server Capabilities - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CapabilityStatement Meta Server Capabilities**
+# MII CapabilityStatement Meta Server Capabilities - MII IG Meta v2027.0.0
 
 ## CapabilityStatement: MII CapabilityStatement Meta Server Capabilities (Experimentell) 
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/CapabilityStatement/mii-cps-meta-server-capabilities | *Version*:2027.0.0-ballot |
-| Draft Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_CPS_Meta_Server_Capabilities |
-
- 
-Migration-generated proposal describing the resource types and search parameters published by the Meta module. Review before use as a normative capability statement. 
+### Implementierungsleitfäden
 
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-meta-server-capabilities.openapi.json) | [Download](../mii-cps-meta-server-capabilities.openapi.json) 
 
@@ -36,7 +26,7 @@ Migration-generated proposal describing the resource types and search parameters
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -76,11 +66,24 @@ Migration-generated proposal describing the resource types and search parameters
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-usage",
-    "valueMarkdown" : "Use this draft CapabilityStatement to inspect the resource types and custom SearchParameters published by the MII Meta module. It is a migration-generated proposal and does not establish normative server support expectations until it has been reviewed and approved."
+    "valueMarkdown" : "Use this CapabilityStatement as a reference for the SearchParameters defined by the MII Meta module. It is informative; which SearchParameters a server supports is defined by the CapabilityStatements of the individual MII modules.",
+    "_valueMarkdown" : {
+      "extension" : [{
+        "extension" : [{
+          "url" : "lang",
+          "valueCode" : "de-DE"
+        },
+        {
+          "url" : "content",
+          "valueString" : "Dieses CapabilityStatement dient als Referenz für die im MII-Meta-Modul definierten SearchParameter. Es ist informativ; welche SearchParameter ein Server unterstützt, legen die CapabilityStatements der einzelnen MII-Module fest."
+        }],
+        "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+      }]
+    }
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-10"
+    "valueDate" : "2026-12-08"
   },
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
@@ -100,6 +103,7 @@ Migration-generated proposal describing the resource types and search parameters
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
     "valueContactDetail" : {
+      "name" : "Julian Saß",
       "telecom" : [{
         "system" : "email",
         "value" : "julian.sass@charite.de"
@@ -109,7 +113,11 @@ Migration-generated proposal describing the resource types and search parameters
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
     "valueContactDetail" : {
-      "name" : "Taskforce Core Data Set"
+      "name" : "Julian Saß",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "julian.sass@charite.de"
+      }]
     }
   },
   {
@@ -153,12 +161,12 @@ Migration-generated proposal describing the resource types and search parameters
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/CapabilityStatement/mii-cps-meta-server-capabilities",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CPS_Meta_Server_Capabilities",
   "title" : "MII CapabilityStatement Meta Server Capabilities",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-09-10",
+  "date" : "2026-12-14",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -180,7 +188,20 @@ Migration-generated proposal describing the resource types and search parameters
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Migration-generated proposal describing the resource types and search parameters published by the Meta module. Review before use as a normative capability statement.",
+  "description" : "Requirements CapabilityStatement listing the resource types and the SearchParameters defined by the Meta module. It is informative and does not define normative server requirements; the CapabilityStatements of the individual MII modules reference these SearchParameters.",
+  "_description" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Anforderungs-CapabilityStatement mit den Ressourcentypen und den im Meta-Modul definierten SearchParametern. Es ist informativ und legt keine normativen Serveranforderungen fest; die CapabilityStatements der einzelnen MII-Module referenzieren diese SearchParameter."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
@@ -188,25 +209,53 @@ Migration-generated proposal describing the resource types and search parameters
       "display" : "Germany"
     }]
   }],
-  "purpose" : "Define the SearchParameter support described by the MII Meta module for implementations of the MII Core Data Set.",
+  "purpose" : "Lists the SearchParameters defined by the MII Meta module as a reference for the CapabilityStatements of the individual MII modules.",
+  "_purpose" : {
+    "extension" : [{
+      "extension" : [{
+        "url" : "lang",
+        "valueCode" : "de-DE"
+      },
+      {
+        "url" : "content",
+        "valueString" : "Listet die im MII-Meta-Modul definierten SearchParameter als Referenz für die CapabilityStatements der einzelnen MII-Module."
+      }],
+      "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+    }]
+  },
   "kind" : "requirements",
   "fhirVersion" : "4.0.1",
   "format" : ["json", "xml"],
-  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0-ballot"],
+  "implementationGuide" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta|2027.0.0"],
   "rest" : [{
     "mode" : "server",
-    "documentation" : "Proposal derived from the module's published SearchParameter definitions; support expectations require module-team review.",
+    "documentation" : "Resource types and SearchParameters defined by the Meta module. Which of them a server supports is defined by the CapabilityStatements of the individual MII modules.",
+    "_documentation" : {
+      "extension" : [{
+        "extension" : [{
+          "url" : "lang",
+          "valueCode" : "de-DE"
+        },
+        {
+          "url" : "content",
+          "valueString" : "Ressourcentypen und SearchParameter des Meta-Moduls. Welche davon ein Server unterstützt, legen die CapabilityStatements der einzelnen MII-Module fest."
+        }],
+        "url" : "http://hl7.org/fhir/StructureDefinition/translation"
+      }]
+    },
     "resource" : [{
       "type" : "AdverseEvent",
       "searchParam" : [{
         "name" : "encounter",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-adverseevent-encounter",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/AdverseEvent?_include=AdverseEvent:encounter`"
       },
       {
         "name" : "instance",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-adverseevent-suspectentity-instance",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/AdverseEvent?_include=AdverseEvent:instance`"
       }]
     },
     {
@@ -214,7 +263,8 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "location-qualifier",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-body-structure-location-qualifier",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/BodyStructure?location-qualifier=http://snomed.info/sct|7771000`"
       }]
     },
     {
@@ -222,7 +272,8 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "addresses",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-careplan-addresses",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/CarePlan?_include=CarePlan:addresses`"
       },
       {
         "name" : "contributor",
@@ -232,17 +283,20 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "created",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-careplan-created",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/CarePlan?created=2024-03-28`"
       },
       {
         "name" : "description",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-description",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/CarePlan?description=The patient`"
       },
       {
         "name" : "supporting-info",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-supporting-info",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/CarePlan?_include=CarePlan:supporting-info`"
       }]
     },
     {
@@ -250,27 +304,32 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "attester-mode",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-attester-mode",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Composition?attester-mode=legal`"
       },
       {
         "name" : "custodian",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-custodian",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Composition?_include=Composition:custodian`"
       },
       {
         "name" : "relates-to-code",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-relatesto-code",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Composition?relates-to-code=replaces`"
       },
       {
         "name" : "section-author",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-section-author",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Composition?_include=Composition:section-author`"
       },
       {
         "name" : "section-title",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-section-title",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Composition?section-title=Diagnostic Report`"
       }]
     },
     {
@@ -278,32 +337,37 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "asserted-date",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-asserted-date",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Condition?asserted-date=2020-03-15`"
       },
       {
         "name" : "evidence-detail",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-evidence-detail",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Condition-evidence-detail",
         "type" : "reference"
       },
       {
         "name" : "icd10gm-diagnosesicherheit",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-icd10gm-diagnosesicherheit",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Condition?code=http://fhir.de/CodeSystem/bfarm/icd-10-gm|B05.3&icd10gm-diagnosesicherheit=https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_DIAGNOSESICHERHEIT|G`"
       },
       {
         "name" : "icd10gm-mehrfachcodierung",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-icd10gm-mehrfachcodierung",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Condition?code=http://fhir.de/CodeSystem/bfarm/icd-10-gm|B05.3&icd10gm-mehrfachcodierung=http://fhir.de/CodeSystem/icd-10-gm-mehrfachcodierungs-kennzeichen|†`"
       },
       {
         "name" : "icd10gm-seitenlokalisation",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-icd10gm-seitenlokalisation",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Condition?code=http://fhir.de/CodeSystem/bfarm/icd-10-gm|B05.3&icd10gm-seitenlokalisation=https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION|B`"
       },
       {
         "name" : "verification-status",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-verification-status",
-        "type" : "token"
+        "definition" : "http://hl7.org/fhir/SearchParameter/Condition-verification-status",
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Condition?verification-status=confirmed`"
       }]
     },
     {
@@ -311,12 +375,14 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "mii-policy-uri",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-policyuri",
-        "type" : "uri"
+        "type" : "uri",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Consent?mii-policy-uri=urn:oid:2.16.840.1.113883.3.1937.777.24.2.1791`"
       },
       {
         "name" : "mii-provision-provision-code",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisioncode",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Consent?mii-provision-provision-code=urn:oid:2.16.840.1.113883.3.1937.777.24.5.3|2.16.840.1.113883.3.1937.777.24.5.3.9`"
       },
       {
         "name" : "mii-provision-provision-code-period",
@@ -326,17 +392,20 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "mii-provision-provision-code-type",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisioncodetype",
-        "type" : "composite"
+        "type" : "composite",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Consent?mii-provision-provision-code-type=urn:oid:2.16.840.1.113883.3.1937.777.24.5.3|2.16.840.1.113883.3.1937.777.24.5.3.7$permit`"
       },
       {
         "name" : "mii-provision-provision-period",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisionperiod",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Consent?mii-provision-provision-period=ge2024`"
       },
       {
         "name" : "mii-provision-provision-type",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisiontype",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Consent?mii-provision-provision-type=permit`"
       }]
     },
     {
@@ -344,15 +413,17 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "property-type",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-device-property-type",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Device?property-type=urn:iso:std:iso:11073:10101|69684`"
       }]
     },
     {
       "type" : "DeviceMetric",
       "searchParam" : [{
         "name" : "source",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-devicemetric-source",
-        "type" : "reference"
+        "definition" : "http://hl7.org/fhir/SearchParameter/DeviceMetric-source",
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DeviceMetric?_include=DeviceMetric:source`"
       }]
     },
     {
@@ -360,12 +431,14 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "conclusion-text",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-diagnostic-report-conclusion",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DiagnosticReport?conclusion-text=There are`"
       },
       {
         "name" : "imaging-study",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-diagnosticreport-imagingstudy",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DiagnosticReport?_include=DiagnosticReport:imaging-study`"
       },
       {
         "name" : "supporting-info",
@@ -378,27 +451,32 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "creation",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-dokument-documentreference-attachment-creation",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DocumentReference?creation=2024-02-20`"
       },
       {
         "name" : "doc-status",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-dokument-documentreference-doc-status",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DocumentReference?doc-status=final`"
       },
       {
         "name" : "nlp-processing-status",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-dokument-documentreference-nlp-processing-status",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DocumentReference?nlp-processing-status=https://www.medizininformatik-initiative.de/fhir/ext/modul-dokument/CodeSystem/mii-cs-dokument-nlp-processing-status|unprocessed`"
       },
       {
         "name" : "size",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-documentreference-attachment-size",
-        "type" : "number"
+        "type" : "number",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DocumentReference?size=986112`"
       },
       {
         "name" : "title",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-documentreference-attachment-title",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/DocumentReference?title=Kolon-Organoid Kulturprotokoll`"
       }]
     },
     {
@@ -406,47 +484,56 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "aufnahmegrund-drittestelle",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-aufnahmegrund-drittestelle",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?aufnahmegrund-ersteundzweitestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle|01&aufnahmegrund-drittestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundDritteStelle|0&aufnahmegrund-viertestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundVierteStelle|1`"
       },
       {
         "name" : "aufnahmegrund-ersteundzweitestelle",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?aufnahmegrund-ersteundzweitestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle|01&aufnahmegrund-drittestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundDritteStelle|0&aufnahmegrund-viertestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundVierteStelle|1`"
       },
       {
         "name" : "aufnahmegrund-viertestelle",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-aufnahmegrund-viertestelle",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?aufnahmegrund-ersteundzweitestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundErsteUndZweiteStelle|01&aufnahmegrund-drittestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundDritteStelle|0&aufnahmegrund-viertestelle=http://fhir.de/CodeSystem/dkgev/AufnahmegrundVierteStelle|1`"
       },
       {
         "name" : "diagnosis-use",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-diagnosis-use",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?diagnosis-use=http://terminology.hl7.org/CodeSystem/diagnosis-role|AD`"
       },
       {
         "name" : "entlassungsgrund-drittestelle",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-entlassungsgrund-drittestelle",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?entlassungsgrund-ersteundzweitestelle=http://fhir.de/CodeSystem/dkgev/EntlassungsgrundErsteUndZweiteStelle|07&entlassungsgrund-drittestelle=http://fhir.de/CodeSystem/dkgev/EntlassungsgrundDritteStelle|9`"
       },
       {
         "name" : "entlassungsgrund-ersteundzweitestelle",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-entlassungsgrund-ersteundzweitestelle",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?entlassungsgrund-ersteundzweitestelle=http://fhir.de/CodeSystem/dkgev/EntlassungsgrundErsteUndZweiteStelle|07&entlassungsgrund-drittestelle=http://fhir.de/CodeSystem/dkgev/EntlassungsgrundDritteStelle|9`"
       },
       {
         "name" : "hospitalization-admitsource",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-hospitalization-admitsource",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?hospitalization-admitsource=http://fhir.de/CodeSystem/dgkev/Aufnahmeanlass|E`"
       },
       {
         "name" : "location-physical-type",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-location-physical-type",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?location-physical-type=http://terminology.hl7.org/CodeSystem/location-physical-type|ro`"
       },
       {
         "name" : "service-type",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-servicetype",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Encounter?service-type=http://fhir.de/CodeSystem/dkgev/Fachabteilungsschluessel|0100`"
       }]
     },
     {
@@ -454,7 +541,8 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "characteristicDescription",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-evidencevariable-characteristic-description",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/EvidenceVariable?characteristicDescription=Alter mindestens`"
       }]
     },
     {
@@ -462,12 +550,14 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "reason-code",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-familymemberhistory-reasoncode",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/FamilyMemberHistory?reason-code=http://snomed.info/sct|447886005`"
       },
       {
         "name" : "reason-reference",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-familymemberhistory-reasonreference",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/FamilyMemberHistory?_include=FamilyMemberHistory:reason-reference`"
       }]
     },
     {
@@ -475,17 +565,30 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "bildgebungsgrund",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bildgebungsgrund",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?bildgebungsgrund=Verdacht auf`"
+      },
+      {
+        "name" : "body-height",
+        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight",
+        "type" : "reference"
+      },
+      {
+        "name" : "body-weight",
+        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight",
+        "type" : "reference"
       },
       {
         "name" : "contrast-bolus",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-contrast-bolus",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?contrast-bolus=true`"
       },
       {
         "name" : "contrast-bolus-details",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-contrast-bolus-details",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?_include=ImagingStudy:contrast-bolus-details`"
       },
       {
         "name" : "convolutional-kernel",
@@ -500,12 +603,14 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "description",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-description",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?description=Mamma`"
       },
       {
         "name" : "echo-time",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-echo-time",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?echo-time=388`"
       },
       {
         "name" : "exposure",
@@ -520,7 +625,8 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "flip-angle",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-flip-angle",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?flip-angle=130`"
       },
       {
         "name" : "instance-burned-in-annotation",
@@ -530,32 +636,38 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "instance-image-type",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-instance-image-type",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?instance-image-type=https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type|ORIGINAL`"
       },
       {
         "name" : "instance-number",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-instance-number",
-        "type" : "number"
+        "type" : "number",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?instance-number=28`"
       },
       {
         "name" : "instance-pixel-spacing-x",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-instance-pixel-x",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?instance-pixel-spacing-x=0.260417`"
       },
       {
         "name" : "instance-pixel-spacing-y",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-instance-pixel-y",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?instance-pixel-spacing-y=0.260417`"
       },
       {
         "name" : "instance-slice-thickness",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-instance-slice-thickness",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?instance-slice-thickness=3`"
       },
       {
         "name" : "inversion-time",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-inversion-time",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?inversion-time=900`"
       },
       {
         "name" : "kvp",
@@ -565,27 +677,32 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "magnetic-field-strength",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-magnetic-field-strength",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?magnetic-field-strength=3`"
       },
       {
         "name" : "modality-body-site",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-modality-body-site",
-        "type" : "composite"
+        "type" : "composite",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?modality-body-site=http://dicom.nema.org/resources/ontology/DCM|MR$http://snomed.info/sct|76752008`"
       },
       {
         "name" : "number-instances",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-number-instances",
-        "type" : "number"
+        "type" : "number",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?number-instances=294`"
       },
       {
         "name" : "number-series",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-number-series",
-        "type" : "number"
+        "type" : "number",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?number-series=11`"
       },
       {
         "name" : "procedure-reference",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-procedure-reference",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?_include=ImagingStudy:procedure-reference`"
       },
       {
         "name" : "pulse-frequency",
@@ -615,37 +732,44 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "reason-reference",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-reason-reference",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?_include=ImagingStudy:reason-reference`"
       },
       {
         "name" : "repetition-time",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-repetition-time",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?repetition-time=5000`"
       },
       {
         "name" : "scanning-sequence",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-scanning-sequence",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?scanning-sequence=https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence|SE`"
       },
       {
         "name" : "scanning-sequence-variant",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-scanning-sequence-variant",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?scanning-sequence-variant=https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence-variant|SP`"
       },
       {
         "name" : "series-laterality",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-laterality",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?series-laterality=http://snomed.info/sct|419161000`"
       },
       {
         "name" : "series-number",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-number",
-        "type" : "number"
+        "type" : "number",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?series-number=9`"
       },
       {
         "name" : "series-started",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-started",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?series-started=2024-07-19`"
       },
       {
         "name" : "series-type",
@@ -660,7 +784,8 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "study-modality",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-modality",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ImagingStudy?study-modality=http://dicom.nema.org/resources/ontology/DCM|MR`"
       },
       {
         "name" : "tracer-exposure-time",
@@ -703,12 +828,14 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "quellregister",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-library-quellregister",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Library?quellregister=true`"
       },
       {
         "name" : "relatedArtifactUrl",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-library-relatedartifact-url",
-        "type" : "uri"
+        "type" : "uri",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Library?relatedArtifactUrl=https://drks.de/`"
       }]
     },
     {
@@ -716,7 +843,8 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "mode",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-list-mode",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/List?mode=snapshot`"
       }]
     },
     {
@@ -737,12 +865,14 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "ingredient-strength-denominator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-ingredient-strength-denominator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Medication?ingredient-strength-denominator=1|http://standardterms.edqm.eu|10219000`"
       },
       {
         "name" : "ingredient-strength-numerator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-ingredient-strength-numerator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Medication?ingredient-strength-numerator=100|http://unitsofmeasure.org|mg`"
       }]
     },
     {
@@ -750,27 +880,32 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "dosage-route",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-route",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?dosage-route=http://standardterms.edqm.eu|20045000`"
       },
       {
         "name" : "dosage-site",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-site",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?dosage-site=http://snomed.info/sct|368208006`"
       },
       {
         "name" : "dose-quantity",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-dosequantity",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?dose-quantity=111|http://unitsofmeasure.org|mL`"
       },
       {
         "name" : "part-of",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-partof",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?_include=MedicationAdministration:part-of`"
       },
       {
         "name" : "ratequantity",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-ratequantity",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?ratequantity=111|http://unitsofmeasure.org|mL/min`"
       },
       {
         "name" : "rateratio",
@@ -780,17 +915,20 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "rateratio-denominator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-rateratio-denominator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?rateratio-denominator=1|http://unitsofmeasure.org|min`"
       },
       {
         "name" : "rateratio-numerator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-rateratio-numerator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?rateratio-numerator=30|http://unitsofmeasure.org|mL`"
       },
       {
         "name" : "reason-reference",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-reasonreference",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationAdministration?_include=MedicationAdministration:reason-reference`"
       }]
     },
     {
@@ -798,17 +936,20 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "dosage-route",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-route",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?dosage-route=http://snomed.info/sct|26643006`"
       },
       {
         "name" : "dosage-site",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-site",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?dosage-site=http://snomed.info/sct|123851003`"
       },
       {
         "name" : "dose-quantity",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-dosequantity",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?dose-quantity=1500|http://unitsofmeasure.org|mg`"
       },
       {
         "name" : "doserange",
@@ -818,17 +959,20 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "doserange-high",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-doserange-high",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?doserange-high=1000|http://unitsofmeasure.org|mg`"
       },
       {
         "name" : "doserange-low",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-doserange-low",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?doserange-low=500|http://unitsofmeasure.org|mg`"
       },
       {
         "name" : "ratequantity",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-ratequantity",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?ratequantity=5|http://unitsofmeasure.org|mg/min`"
       },
       {
         "name" : "raterange",
@@ -838,12 +982,14 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "raterange-high",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-raterange-high",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?raterange-high=120|http://unitsofmeasure.org|mL/h`"
       },
       {
         "name" : "raterange-low",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-raterange-low",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?raterange-low=60|http://unitsofmeasure.org|mL/h`"
       },
       {
         "name" : "rateratio",
@@ -853,12 +999,14 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "rateratio-denominator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-rateratio-denominator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?rateratio-denominator=1|http://unitsofmeasure.org|min`"
       },
       {
         "name" : "rateratio-numerator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-rateratio-numerator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationRequest?rateratio-numerator=6.5|http://unitsofmeasure.org|mg`"
       }]
     },
     {
@@ -866,17 +1014,20 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "dosage-route",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-route",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?dosage-route=http://snomed.info/sct|26643006`"
       },
       {
         "name" : "dosage-site",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-site",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?dosage-site=http://snomed.info/sct|789218009`"
       },
       {
         "name" : "dose-quantity",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-dosequantity",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?dose-quantity=80|http://unitsofmeasure.org|mg`"
       },
       {
         "name" : "doserange",
@@ -886,22 +1037,25 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "doserange-high",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-doserange-high",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?doserange-high=80|http://unitsofmeasure.org|mg`"
       },
       {
         "name" : "doserange-low",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-doserange-low",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?doserange-low=40|http://unitsofmeasure.org|mg`"
       },
       {
         "name" : "part-of",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-partof",
+        "definition" : "http://hl7.org/fhir/SearchParameter/MedicationStatement-part-of",
         "type" : "reference"
       },
       {
         "name" : "ratequantity",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-ratequantity",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?ratequantity=3.3|http://unitsofmeasure.org|mg/h`"
       },
       {
         "name" : "raterange",
@@ -911,12 +1065,14 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "raterange-high",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-raterange-high",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?raterange-high=4|http://unitsofmeasure.org|mg/h`"
       },
       {
         "name" : "raterange-low",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-raterange-low",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?raterange-low=2|http://unitsofmeasure.org|mg/h`"
       },
       {
         "name" : "rateratio",
@@ -926,17 +1082,20 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "rateratio-denominator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-rateratio-denominator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?rateratio-denominator=1|http://unitsofmeasure.org|d`"
       },
       {
         "name" : "rateratio-numerator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-rateratio-numerator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?rateratio-numerator=80|http://unitsofmeasure.org|mg`"
       },
       {
         "name" : "reason-reference",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-reasonreference",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/MedicationStatement?_include=MedicationStatement:reason-reference`"
       }]
     },
     {
@@ -944,7 +1103,8 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "body-site",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-bodysite",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?body-site=http://snomed.info/sct|76752008`"
       },
       {
         "name" : "body-structure",
@@ -954,32 +1114,36 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "component-interpretation",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-component-interpretation",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?component-interpretation=http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation|N`"
       },
       {
         "name" : "encounter",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-encounter",
+        "definition" : "http://hl7.org/fhir/SearchParameter/clinical-encounter",
         "type" : "reference"
       },
       {
         "name" : "focus",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-focus",
+        "definition" : "http://hl7.org/fhir/SearchParameter/Observation-focus",
         "type" : "reference"
       },
       {
         "name" : "has-member",
-        "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-hasmember",
-        "type" : "reference"
+        "definition" : "http://hl7.org/fhir/SearchParameter/Observation-has-member",
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?_include=Observation:has-member`"
       },
       {
         "name" : "interpretation",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-interpretation",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?interpretation=http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation|H`"
       },
       {
         "name" : "issued",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-issued",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?issued=2024-02-15`"
       },
       {
         "name" : "reference-range",
@@ -989,22 +1153,26 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "reference-range-high",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-referencerange-high",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?reference-range-high=3000|http://unitsofmeasure.org|mL`"
       },
       {
         "name" : "reference-range-low",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-referencerange-low",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?reference-range-low=1000|http://unitsofmeasure.org|mL`"
       },
       {
         "name" : "series-uid",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-series-uid",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?series-uid=1.2.34.5.6789.1.2.34.5678912.34567891234567891234`"
       },
       {
         "name" : "sop-instance-uid",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-sop-instance-uid",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?sop-instance-uid=1.2.34.5.6789.1.2.3.45678.9123456789123456789123456789`"
       },
       {
         "name" : "value-ratio",
@@ -1014,12 +1182,14 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "value-ratio-denominator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-denominator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?value-ratio-denominator=128|http://unitsofmeasure.org|{titer}`"
       },
       {
         "name" : "value-ratio-numerator",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio-numerator",
-        "type" : "quantity"
+        "type" : "quantity",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Observation?value-ratio-numerator=1|http://unitsofmeasure.org|{titer}`"
       }]
     },
     {
@@ -1027,52 +1197,62 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "adresszusatz",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-adresszusatz",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?adresszusatz=Schloss`"
       },
       {
         "name" : "assigner-pid",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-assignerpid",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?assigner-pid=http://fhir.de/sid/arge-ik/iknr|123456789`"
       },
       {
         "name" : "gemeindeschluessel",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-gemeindeschluessel",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?gemeindeschluessel=http://fhir.de/sid/destatis/ags|11000000`"
       },
       {
         "name" : "hausnummer",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-hausnummer",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?strasse=Dorfstraße&hausnummer=9&stadtteil=Malchow`"
       },
       {
         "name" : "other-amtlich",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-otheramtlich",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?other-amtlich=http://fhir.de/CodeSystem/gender-amtlich-de|D`"
       },
       {
         "name" : "postfach",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-postfach",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?postfach=Postfach-252618`"
       },
       {
         "name" : "prefix",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-prefix",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?prefix=Prinz von Preußen`"
       },
       {
         "name" : "prefix-qualifier",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-prefixqualifier",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Patient?prefix-qualifier=NB`"
       },
       {
         "name" : "stadtteil",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-stadtteil",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Examples** (tested in CI):\n\n- `GET [base]/Patient?strasse=Dorfstraße&hausnummer=9&stadtteil=Malchow`\n- `GET [base]/Patient?stadtteil=Malchow`"
       },
       {
         "name" : "strasse",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-strasse",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Examples** (tested in CI):\n\n- `GET [base]/Patient?strasse=Dorfstraße&hausnummer=9&stadtteil=Malchow`\n- `GET [base]/Patient?strasse=Dorfstraße`"
       }]
     },
     {
@@ -1080,42 +1260,50 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "bodySite",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-bodysite",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?bodySite=http://snomed.info/sct|44714003`"
       },
       {
         "name" : "complication",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-complication",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?complication=https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-komplikation|N`"
       },
       {
         "name" : "dokumentationsdatum",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-dokumentationsdatum",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?dokumentationsdatum=2024-02-20`"
       },
       {
         "name" : "durchfuehrungsabsicht",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-durchfuehrungsabsicht",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?durchfuehrungsabsicht=http://snomed.info/sct|262202000`"
       },
       {
         "name" : "ops-seitenlokalisation",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-ops-seitenlokalisation",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?code=http://fhir.de/CodeSystem/bfarm/ops|5-322.d1&ops-seitenlokalisation=https://fhir.kbv.de/CodeSystem/KBV_CS_SFHIR_ICD_SEITENLOKALISATION|R`"
       },
       {
         "name" : "outcome",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-outcome",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?outcome=http://snomed.info/sct|385669000`"
       },
       {
         "name" : "recorder",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-recorder",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?_include=Procedure:recorder`"
       },
       {
         "name" : "report",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-read-proc-report",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Procedure?_include=Procedure:report`"
       }]
     },
     {
@@ -1123,52 +1311,62 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "akronym",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-akronym",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?akronym=NSCLC-EGFR-III`"
       },
       {
         "name" : "armName",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-arm-name",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?armName=Arm A: Osimertinib`"
       },
       {
         "name" : "finanzierung",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-finanzierung",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?finanzierung=Industriefinanzierte Studie`"
       },
       {
         "name" : "label",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-label",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?label=Phase-III-Studie zu`"
       },
       {
         "name" : "rekrutierungsstand",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand",
-        "type" : "number"
+        "type" : "number",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?rekrutierungsstand=120`"
       },
       {
         "name" : "rekrutierungsstand-datum",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand-datum",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?rekrutierungsstand-datum=2024-06-01`"
       },
       {
         "name" : "rekrutierungsstand-genauigkeit",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand-genauigkeit",
-        "type" : "string"
+        "type" : "string",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?rekrutierungsstand-genauigkeit=exakt`"
       },
       {
         "name" : "rekrutierungsstart",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstart",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?rekrutierungsstart=2024-01-01`"
       },
       {
         "name" : "rekrutierungsziel",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsziel",
-        "type" : "number"
+        "type" : "number",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?rekrutierungsziel=300`"
       },
       {
         "name" : "studienregister",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-studienregister",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchStudy?_include=ResearchStudy:studienregister`"
       }]
     },
     {
@@ -1176,29 +1374,33 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "consent",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchsubject-consent",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ResearchSubject?_include=ResearchSubject:consent`"
       }]
     },
     {
       "type" : "SearchParameter",
-      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0-ballot"]
+      "supportedProfile" : ["https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter|2027.0.0"]
     },
     {
       "type" : "ServiceRequest",
       "searchParam" : [{
         "name" : "reason-code",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasoncode",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ServiceRequest?reason-code=http://snomed.info/sct|447886005`"
       },
       {
         "name" : "reason-reference",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-reasonreference",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ServiceRequest?_include=ServiceRequest:reason-reference`"
       },
       {
         "name" : "supporting-info",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-servicerequest-supportinginfo",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/ServiceRequest?_include=ServiceRequest:supporting-info`"
       }]
     },
     {
@@ -1211,37 +1413,44 @@ Migration-generated proposal describing the resource types and search parameters
       {
         "name" : "collection-method",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-collection-method",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Specimen?collection-method=http://snomed.info/sct|129300006`"
       },
       {
         "name" : "container-additive",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-container-additive",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Specimen?_include=Specimen:container-additive`"
       },
       {
         "name" : "diagnose",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-diagnose",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Specimen?_include=Specimen:diagnose`"
       },
       {
         "name" : "processing-additive",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-processing-additive",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Specimen?_include=Specimen:processing-additive`"
       },
       {
         "name" : "processing-date",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-processing-date",
-        "type" : "date"
+        "type" : "date",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Specimen?processing-date=2024-02-15`"
       },
       {
         "name" : "processing-procedure",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-processing-procedure",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Specimen?processing-procedure=http://snomed.info/sct|1186936003`"
       },
       {
         "name" : "request",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-request",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Specimen?_include=Specimen:request`"
       }]
     },
     {
@@ -1249,17 +1458,20 @@ Migration-generated proposal describing the resource types and search parameters
       "searchParam" : [{
         "name" : "for",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-for",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Task?_include=Task:for`"
       },
       {
         "name" : "reason-code",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-reasoncode",
-        "type" : "token"
+        "type" : "token",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Task?reason-code=http://snomed.info/sct|447886005`"
       },
       {
         "name" : "reason-reference",
         "definition" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-task-reasonreference",
-        "type" : "reference"
+        "type" : "reference",
+        "documentation" : "**Example** (tested in CI): `GET [base]/Task?_include=Task:reason-reference`"
       }]
     }]
   }]

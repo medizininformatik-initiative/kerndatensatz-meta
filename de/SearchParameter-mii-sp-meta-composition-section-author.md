@@ -1,18 +1,6 @@
-# mii-sp-meta-composition-section-author - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-composition-section-author**
+# mii-sp-meta-composition-section-author - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-composition-section-author 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-section-author | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Composition_Section_Author |
-
- 
-Suchparameter für Composition.section.author 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Composition.section.author
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Composition.section.author
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-section-author",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Composition_Section_Author",
   "status" : "active",
   "experimental" : false,

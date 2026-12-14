@@ -1,18 +1,6 @@
-# mii-sp-meta-observation-hasmember - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-observation-hasmember**
+# mii-sp-meta-observation-hasmember - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-observation-hasmember 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-hasmember | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Observation_hasMember |
-
- 
-SearchParameter for Observation.hasMember 
 
 
 
@@ -34,7 +22,7 @@ SearchParameter for Observation.hasMember
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,9 +52,9 @@ SearchParameter for Observation.hasMember
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-hasmember",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Observation_hasMember",
-  "status" : "active",
+  "status" : "retired",
   "experimental" : false,
   "date" : "2026-09-01",
   "publisher" : "NUM-DIZ",

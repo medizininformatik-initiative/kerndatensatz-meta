@@ -7,13 +7,22 @@
     "desc" : "Continuous Integration Build (latest in version control) - Content subject to frequent changes"
   },
   {
+    "version" : "2027.0.0",
+    "path" : "https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0",
+    "status" : "release",
+    "sequence" : "2027",
+    "fhirversion" : "4.0.1",
+    "date" : "2026-12-14",
+    "current" : true,
+    "desc" : "Meta module release 2027.0.0."
+  },
+  {
     "version" : "2027.0.0-ballot",
     "path" : "https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0-ballot",
     "status" : "release",
     "sequence" : "2027",
     "fhirversion" : "4.0.1",
     "date" : "2026-09-10",
-    "current" : true,
     "desc" : "Meta module ballot release 2027.0.0-ballot."
   }],
   "package-id" : "de.medizininformatikinitiative.kerndatensatz.meta",

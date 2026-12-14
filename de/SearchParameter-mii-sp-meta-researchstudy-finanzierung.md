@@ -1,18 +1,6 @@
-# mii-sp-meta-researchstudy-finanzierung - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-researchstudy-finanzierung**
+# mii-sp-meta-researchstudy-finanzierung - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-researchstudy-finanzierung 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-finanzierung | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_ResearchStudy_Finanzierung |
-
- 
-Suchparameter für ResearchStudy.extension:Finanzierung 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ResearchStudy.extension:Finanzierung
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ResearchStudy.extension:Finanzierung
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-finanzierung",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_ResearchStudy_Finanzierung",
   "status" : "active",
   "experimental" : false,

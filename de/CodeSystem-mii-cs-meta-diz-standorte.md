@@ -1,19 +1,6 @@
-# MII CS Meta DIZ Standorte - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Meta DIZ Standorte**
+# MII CS Meta DIZ Standorte - MII IG Meta v2027.0.0
 
 ## CodeSystem: MII CS Meta DIZ Standorte 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_CS_Meta_DIZ_Standorte |
-| **Copyright/Rechtliches**: Medizininformatik-Initiative | |
-
- 
-Medizininformatik-Initiative Standorte 
 
 Dieses vollständige, aktive CodeSystem identifiziert 52 Standorte der Medizininformatik-Initiative. Seine kanonische URL verbleibt absichtlich im MII-Core-Namensraum. Die nachfolgenden erzeugten Artefaktabschnitte stellen die Konzeptliste sowie die JSON- und XML-Darstellungen bereit.
 
@@ -45,7 +32,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -85,16 +72,6 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     }
   },
   {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
-    "valueDate" : "2026-09-10"
-  },
-  {
-    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
-    "valuePeriod" : {
-      "start" : "2027"
-    }
-  },
-  {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-topic",
     "valueCodeableConcept" : {
       "coding" : [{
@@ -106,6 +83,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-author",
     "valueContactDetail" : {
+      "name" : "Julian Saß",
       "telecom" : [{
         "system" : "email",
         "value" : "julian.sass@charite.de"
@@ -115,7 +93,11 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   {
     "url" : "http://hl7.org/fhir/StructureDefinition/artifact-editor",
     "valueContactDetail" : {
-      "name" : "Taskforce Core Data Set"
+      "name" : "Julian Saß",
+      "telecom" : [{
+        "system" : "email",
+        "value" : "julian.sass@charite.de"
+      }]
     }
   },
   {
@@ -156,15 +138,25 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
         "system" : "url",
         "value" : "https://www.medizininformatik-initiative.de/en/collaboration/national-steering-committee"
       }]
+    }
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-approvalDate",
+    "valueDate" : "2026-12-08"
+  },
+  {
+    "url" : "http://hl7.org/fhir/StructureDefinition/resource-effectivePeriod",
+    "valuePeriod" : {
+      "start" : "2027"
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_CS_Meta_DIZ_Standorte",
   "title" : "MII CS Meta DIZ Standorte",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-09-01",
+  "date" : "2026-10-19",
   "publisher" : "NUM-DIZ",
   "_publisher" : {
     "extension" : [{
@@ -199,7 +191,7 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
   "valueSet" : "https://www.medizininformatik-initiative.de/fhir/core/ValueSet/core-location-identifier",
   "compositional" : false,
   "content" : "complete",
-  "count" : 52,
+  "count" : 53,
   "property" : [{
     "code" : "consortium",
     "uri" : "https://www.medizininformatik-initiative.de/de/konsortien",
@@ -655,6 +647,10 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     {
       "code" : "status",
       "valueCode" : "active"
+    },
+    {
+      "code" : "dataManagement",
+      "valueBoolean" : true
     },
     {
       "code" : "contract",
@@ -1578,6 +1574,35 @@ Dieses CodeSystem wird in der Definition der folgenden ValueSets referenziert:
     {
       "code" : "dic",
       "valueBoolean" : true
+    }]
+  },
+  {
+    "code" : "UKT-FLAME",
+    "display" : "Universitätsklinikum Tübingen - FLAME",
+    "definition" : "Tübingen",
+    "property" : [{
+      "code" : "consortium",
+      "valueString" : "MII"
+    },
+    {
+      "code" : "uri",
+      "valueString" : "private-aim.de"
+    },
+    {
+      "code" : "status",
+      "valueCode" : "active"
+    },
+    {
+      "code" : "dataManagement",
+      "valueBoolean" : true
+    },
+    {
+      "code" : "contract",
+      "valueString" : "V6.15"
+    },
+    {
+      "code" : "abbreviation",
+      "valueString" : "UKT-FLAME"
     }]
   },
   {

@@ -5,9 +5,20 @@
     <description>MII Meta Module — publication feed</description>
     <atom:link href="https://medizininformatik-initiative.github.io/kerndatensatz-meta/publication-feed.xml" rel="self" type="application/rss+xml"/>
     <generator>MII module go-publish bootstrap</generator>
-    <lastBuildDate>Thu, 10 Sep 2026 12:37:47 +0000</lastBuildDate>
-    <pubDate>Thu, 10 Sep 2026 12:37:47 +0000</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:06:01 +0000</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 19:06:01 +0000</pubDate>
   
+    <item>
+      <title>MII IG Meta version 2027.0.0</title>
+      <description>Meta module release 2027.0.0.</description>
+      <link>https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/index.html</link>
+      <guid isPermaLink="true">https://medizininformatik-initiative.github.io/kerndatensatz-meta/2027.0.0/index.html</guid>
+      <dc:creator>Medical Informatics Initiative (MII)</dc:creator>
+      <fhir:version>4.0.1</fhir:version>
+      <fhir:kind>IG</fhir:kind>
+      <pubDate>Mon, 14 Dec 2026 19:06:01 +0000</pubDate>
+      <fhir:details>Publication run at 14/12/2026 by runner using Version 3.0.11 (Git# faaea65c941a). Built 2026-12-09T22:18:56.871Z (4 days old) source id Unknown (todo)</fhir:details>
+    </item>
     <item>
       <title>MII IG Meta version 2027.0.0-ballot</title>
       <description>Meta module ballot release 2027.0.0-ballot.</description>

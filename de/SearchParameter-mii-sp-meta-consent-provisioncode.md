@@ -1,18 +1,6 @@
-# mii-sp-meta-consent-provisioncode - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-consent-provisioncode**
+# mii-sp-meta-consent-provisioncode - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-consent-provisioncode 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisioncode | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Consent_ProvisionCode |
-
- 
-Suche im Code der Provison 
 
 
 
@@ -34,7 +22,7 @@ Suche im Code der Provison
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suche im Code der Provison
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisioncode",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Consent_ProvisionCode",
   "status" : "active",
   "experimental" : false,
@@ -90,7 +78,7 @@ Suche im Code der Provison
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Suche im Code der Provison",
+  "description" : "Suche im Code der Provision",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",

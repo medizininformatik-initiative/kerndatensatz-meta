@@ -1,18 +1,6 @@
-# mii-sp-meta-encounter-servicetype - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-encounter-servicetype**
+# mii-sp-meta-encounter-servicetype - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-encounter-servicetype 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-servicetype | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Encounter_ServiceType |
-
- 
-Suchparameter für Encounter.serviceType 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Encounter.serviceType
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Encounter.serviceType
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-servicetype",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Encounter_ServiceType",
   "status" : "active",
   "experimental" : false,

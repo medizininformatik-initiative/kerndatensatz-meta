@@ -1,18 +1,6 @@
-# mii-sp-meta-imaging-study-series-exposure-time - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-exposure-time**
+# mii-sp-meta-imaging-study-series-exposure-time - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-imaging-study-series-exposure-time 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-exposure-time | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_Exposure_Time |
-
- 
-Suchparameter für ImagingStudy.series.extension.exposureTime 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ImagingStudy.series.extension.exposureTime
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ImagingStudy.series.extension.exposureTime
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-exposure-time",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Imaging_Study_Series_Exposure_Time",
   "status" : "active",
   "experimental" : false,

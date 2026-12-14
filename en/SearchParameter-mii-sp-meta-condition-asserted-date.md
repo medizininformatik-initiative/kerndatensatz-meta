@@ -1,18 +1,6 @@
-# mii-sp-meta-condition-asserted-date - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-condition-asserted-date**
+# mii-sp-meta-condition-asserted-date - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-condition-asserted-date 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-asserted-date | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-10 | *Computable Name*:MII_SP_Meta_Condition_Asserted_Date |
-
- 
-Suchparameter für Condition.extension:assertedDate (Standardextension http://hl7.org/fhir/StructureDefinition/condition-assertedDate) 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Condition.extension:assertedDate (Standardextension http://hl
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Condition.extension:assertedDate (Standardextension http://hl
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-asserted-date",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Condition_Asserted_Date",
   "status" : "active",
   "experimental" : false,

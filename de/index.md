@@ -1,23 +1,17 @@
-# Startseite - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* **Startseite**
+# Startseite - MII IG Meta v2027.0.0
 
 ## Startseite
 
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-10 | *Maschinenlesbarer Name*:MII_IG_Meta |
+Diese Seite enthält Übersetzungen aus der Originalsprache, in der der Leitfaden verfasst wurde. Informationen zu diesen Übersetzungen und Anweisungen zum Abgeben von Feedback zu den Übersetzungen finden Sie [hier](translationinfo.md).
 
-Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-Moduls 'Meta' der Medizinformatik-Initative. Im Folgenden werden die Use Cases des Moduls, sowie die dazugehörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
+Die vorliegende Spezifikation beschreibt die FHIR-Repräsentation des Kerndatensatz-Moduls 'Meta' der Medizininformatik-Initiative. Im Folgenden werden die Use Cases des Moduls, sowie die dazugehörigen FHIR-Profile und Terminologie-Ressourcen in ihrer verbindlichen Form beschrieben.
 
 Das Modul enthält Basisartefakte, die von allen weiteren MII-Implementierungsleitfäden verwendet werden.
 
 | | |
 | :--- | :--- |
-| Datum | 2026-08-31 |
-| Version | `2027.0.0-ballot` |
+| Datum | 2026-12-14 |
+| Version | `2027.0.0` |
 | Status | active |
 | Realm | DE |
 
@@ -27,20 +21,37 @@ Dieser Leitfaden ist im Rahmen der Medizininformatik-Initiative erstellt worden 
 
 ### Ansprechpartner
 
-* Julian Saß, Berlin Institute of Health at Charité (BIH)
-* Karoline Buckow, TMF – Technologie- und Methodenplattform für die vernetzte medizinische Forschung e.V.
+* Julian Saß ([@julsas](https://github.com/julsas))
+* Karoline Buckow ([@karoline-buckow](https://github.com/karoline-buckow))
 
 Fragen zu der vorliegenden Publikation können unter [chat.fhir.org](https://chat.fhir.org) im Stream 'german/mi-initiative' gestellt werden.
 
 Anmerkungen und Kritik werden in Form von 'Issues' auf [GitHub](https://github.com/medizininformatik-initiative/kerndatensatz-meta/issues) gern entgegengenommen.
 
-### Autoren (in alphabetischer Reihenfolge)
+### Autor
 
-* Julian Saß, Berlin Institute of Health at Charité (BIH)
+* Julian Saß ([@julsas](https://github.com/julsas))
+
+### Mitwirkende
+
+In alphabetischer Reihenfolge:
+
+* Danny Ammon ([@DannyAmmon](https://github.com/DannyAmmon))
+* Karoline Buckow ([@karoline-buckow](https://github.com/karoline-buckow))
+* Thomas Debertshäuser ([@ThomasDeBe](https://github.com/ThomasDeBe))
+* Margaux Gatrio ([@Gauxi](https://github.com/Gauxi))
+* Alexa Iancu ([@alexa-ian](https://github.com/alexa-ian))
+* Alexander Kiel ([@alexanderkiel](https://github.com/alexanderkiel))
+* Matthias Löbe ([@beanformer](https://github.com/beanformer))
+* Thomas Smallert ([@ThomasSmallert](https://github.com/ThomasSmallert))
+* Holger Stenzhorn ([@holger-stenzhorn](https://github.com/holger-stenzhorn))
+* Marcel Susky ([@msusky](https://github.com/msusky))
+* Patrick Werner ([@patrick-werner](https://github.com/patrick-werner))
+* Alexander Zautke ([@alexzautke](https://github.com/alexzautke))
 
 ### Copyright-Hinweis und Nutzungshinweise
 
-© 2019+ TMF e. V., Charlottenstraße 42, 10117 Berlin.
+© 2019+ Medizininformatik-Initiative (MII).
 
 Dieses Werk ist lizenziert unter der [Creative Commons Namensnennung 4.0 International Lizenz](https://creativecommons.org/licenses/by/4.0/).
 

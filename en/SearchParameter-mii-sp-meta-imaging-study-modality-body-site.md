@@ -1,18 +1,6 @@
-# mii-sp-meta-imaging-study-modality-body-site - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-imaging-study-modality-body-site**
+# mii-sp-meta-imaging-study-modality-body-site - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-imaging-study-modality-body-site 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-modality-body-site | *Version*:2027.0.0-ballot |
-| Active as of 2025-11-06 | *Computable Name*:MII_SP_Bildgebung_Imaging_Study_Modality_Body_Site |
-
- 
-Suchparameter für ImagingStudy.series.modality and ImagingStudy.series.bodySite 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für ImagingStudy.series.modality and ImagingStudy.series.bodySite
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für ImagingStudy.series.modality and ImagingStudy.series.bodySite
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-modality-body-site",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Imaging_Study_Modality_Body_Site",
   "status" : "active",
   "experimental" : false,
@@ -108,7 +96,7 @@ Suchparameter für ImagingStudy.series.modality and ImagingStudy.series.bodySite
   },
   {
     "definition" : "http://hl7.org/fhir/SearchParameter/ImagingStudy-bodysite",
-    "expression" : "bodysite"
+    "expression" : "bodySite"
   }]
 }
 

@@ -1,18 +1,6 @@
-# mii-sp-meta-encounter-diagnosis-use - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-encounter-diagnosis-use**
+# mii-sp-meta-encounter-diagnosis-use - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-encounter-diagnosis-use 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-diagnosis-use | *Version*:2027.0.0-ballot |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Encounter_DiagnosisUse |
-
- 
-Suchparameter für Encounter.diagnosis.use 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Encounter.diagnosis.use
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Encounter.diagnosis.use
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-diagnosis-use",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Encounter_DiagnosisUse",
   "status" : "active",
   "experimental" : false,

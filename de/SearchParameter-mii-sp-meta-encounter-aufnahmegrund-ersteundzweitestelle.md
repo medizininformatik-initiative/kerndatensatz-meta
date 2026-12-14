@@ -1,18 +1,6 @@
-# mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle**
+# mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Encounter_Aufnahmegrund_ErsteUndZweiteStelle |
-
- 
-Suchparameter für Encounter.extension:Aufnahmegrund.extension:ErsteUndZweiteStelle 
 
 
 
@@ -34,7 +22,7 @@ Suchparameter für Encounter.extension:Aufnahmegrund.extension:ErsteUndZweiteSte
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suchparameter für Encounter.extension:Aufnahmegrund.extension:ErsteUndZweiteSte
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Encounter_Aufnahmegrund_ErsteUndZweiteStelle",
   "status" : "active",
   "experimental" : false,

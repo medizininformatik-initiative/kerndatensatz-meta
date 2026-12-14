@@ -1,18 +1,6 @@
-# mii-sp-meta-imaging-study-series-transducer-type - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-transducer-type**
+# mii-sp-meta-imaging-study-series-transducer-type - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-imaging-study-series-transducer-type 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-transducer-type | *Version*:2027.0.0-ballot |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_Transducer_Type |
-
- 
-ImagingStudy.series.extension.transducerType 
 
 
 
@@ -34,7 +22,7 @@ ImagingStudy.series.extension.transducerType
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ ImagingStudy.series.extension.transducerType
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-transducer-type",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Bildgebung_Imaging_Study_Series_Transducer_Type",
   "status" : "active",
   "experimental" : false,

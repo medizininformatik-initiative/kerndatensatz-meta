@@ -1,7 +1,4 @@
-# Metadata Overview - MII IG Meta v2027.0.0-ballot
-
-* [**Table of Contents**](toc.md)
-* **Metadata Overview**
+# Metadata Overview - MII IG Meta v2027.0.0
 
 ## Metadata Overview
 
@@ -9,14 +6,14 @@ This page describes the computable metadata of the Meta module. The metadata sup
 
 ### CRMI conformance
 
-The generated ImplementationGuide claims the CRMI shareable, publishable, and computable ImplementationGuide profiles from [CRMI STU2](https://hl7.org/fhir/uv/crmi/STU2/en/). It declares the following metadata:
+The generated ImplementationGuide claims the CRMI shareable, publishable, and computable ImplementationGuide profiles from [CRMI 3.0.0-ballot](https://hl7.org/fhir/uv/crmi/3.0.0-202701-ballot/). It declares the following metadata:
 
 | | |
 | :--- | :--- |
-| Approval date | `2026-08-31` |
+| Approval date | `2026-12-08` |
 | Effective period | starts in`2027` |
 | Knowledge capability | `shareable`,`publishable` |
-| Package source | `de.medizininformatikinitiative.kerndatensatz.meta`at`2027.0.0-ballot` |
+| Package source | `de.medizininformatikinitiative.kerndatensatz.meta`at`2027.0.0` |
 | Version algorithm | `semver`, applied to the SemVer-compatible CalVer representation |
 | Purpose and usage | computable publication, discovery, validation, versioning, and consistent application of the Meta module |
 | Topic | NCI Thesaurus`C80260` |
@@ -33,8 +30,8 @@ The Meta module applies the Basis module's CRMI publication pattern to the resou
 | MII SearchParameter profile | CRMI shareable and publishable StructureDefinition profiles; knowledge capabilities; version algorithm and package policy; package source; usage; approval and effective dates; topic; contributors; CRMI licence |
 | Deprecated MII licence extension | The same StructureDefinition metadata, with usage directing implementers to the CRMI License extension |
 | MII site CodeSystem | CRMI shareable and publishable CodeSystem profiles; knowledge capabilities; version algorithm and package policy; package source; approval and effective dates; topic; contributors; CRMI licence |
-| Meta CapabilityStatement | CRMI shareable and publishable CapabilityStatement profiles; knowledge capabilities; version algorithm and package policy; package source; draft-specific usage; approval and effective dates; topic; contributors; CRMI licence |
-| SearchParameter resources | MII SearchParameter profile; CRMI licence; version algorithm |
+| Meta CapabilityStatement | CRMI shareable and publishable CapabilityStatement profiles; knowledge capabilities; version algorithm and package policy; package source; usage; approval and effective dates; topic; contributors; CRMI licence |
+| SearchParameter resources | MII SearchParameter profile; CRMI licence; version algorithm and package policy; package source |
 | SearchParameter collection and transaction bundles | Package source |
 | Expansion manifest | CRMI Manifest Parameters profile |
 
@@ -46,7 +43,7 @@ Canonical references are pinned with `pin-canonicals: pin-all`. Terminology expa
 
 The manifest currently pins:
 
-* SNOMED CT International Edition `20260701`;
+* SNOMED CT German Edition `20261115` (based on the International Edition `20261001`);
 * `artifact-version-policy-codes` version `3.0.0`.
 
 ### Inspecting and reusing metadata

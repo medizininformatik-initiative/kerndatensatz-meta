@@ -1,18 +1,6 @@
-# mii-sp-meta-consent-provisionperiod - MII IG Meta v2027.0.0-ballot
-
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-consent-provisionperiod**
+# mii-sp-meta-consent-provisionperiod - MII IG Meta v2027.0.0
 
 ## SearchParameter: mii-sp-meta-consent-provisionperiod 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisionperiod | *Version*:2027.0.0-ballot |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Consent_ProvisionPeriod |
-
- 
-Suche im Zeitraum der Provision. Dieser Suchparameter bezieht sich explizit auf die zweite Verschachtelungsebene von provison. 
 
 
 
@@ -34,7 +22,7 @@ Suche im Zeitraum der Provision. Dieser Suchparameter bezieht sich explizit auf 
       },
       {
         "url" : "version",
-        "valueString" : "2027.0.0-ballot"
+        "valueString" : "2027.0.0"
       },
       {
         "url" : "uri",
@@ -64,7 +52,7 @@ Suche im Zeitraum der Provision. Dieser Suchparameter bezieht sich explizit auf 
     }
   }],
   "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-provisionperiod",
-  "version" : "2027.0.0-ballot",
+  "version" : "2027.0.0",
   "name" : "MII_SP_Meta_Consent_ProvisionPeriod",
   "status" : "active",
   "experimental" : false,
@@ -90,7 +78,7 @@ Suche im Zeitraum der Provision. Dieser Suchparameter bezieht sich explizit auf 
       "value" : "https://www.netzwerk-universitaetsmedizin.de"
     }]
   }],
-  "description" : "Suche im Zeitraum der Provision. Dieser Suchparameter bezieht sich explizit auf die zweite Verschachtelungsebene von provison.",
+  "description" : "Suche im Zeitraum der Provision. Dieser Suchparameter bezieht sich explizit auf die zweite Verschachtelungsebene von provision.",
   "jurisdiction" : [{
     "coding" : [{
       "system" : "urn:iso:std:iso:3166",
