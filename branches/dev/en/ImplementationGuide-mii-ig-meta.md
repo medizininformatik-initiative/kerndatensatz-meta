@@ -233,501 +233,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
   }],
   "definition" : {
     "extension" : [{
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "copyrightyear"
-      },
-      {
-        "url" : "value",
-        "valueString" : "2019+"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "releaselabel"
-      },
-      {
-        "url" : "value",
-        "valueString" : "ci-build"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-default-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "en"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "i18n-lang"
-      },
-      {
-        "url" : "value",
-        "valueString" : "de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "translation-sources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/translations/de"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludexml"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludejson"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludettl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludemap"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "init"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "progress"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "context"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "logging"
-      },
-      {
-        "url" : "value",
-        "valueString" : "tx"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-canonicals"
-      },
-      {
-        "url" : "value",
-        "valueString" : "pin-all"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-expansion-params"
-      },
-      {
-        "url" : "value",
-        "valueString" : "../../input/resources/Parameters-expansion-manifest.json"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "pin-manifest"
-      },
-      {
-        "url" : "value",
-        "valueString" : "mii-param-meta-manifest"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "suppress-mappings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/v3/cda"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "special-url"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "autoload-resources"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-liquid"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/liquid"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-qa"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/qa"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-temp"
-      },
-      {
-        "url" : "value",
-        "valueString" : "temp/pages"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-output"
-      },
-      {
-        "url" : "value",
-        "valueString" : "output"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-suppressed-warnings"
-      },
-      {
-        "url" : "value",
-        "valueString" : "input/ignoreWarnings.txt"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "path-history"
-      },
-      {
-        "url" : "value",
-        "valueString" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/history.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "template-md"
-      },
-      {
-        "url" : "value",
-        "valueString" : "template-page-md.html"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-contact"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-context"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-copyright"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-jurisdiction"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-license"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-publisher"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-version"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "apply-wg"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "active-tables"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "fmm-definition"
-      },
-      {
-        "url" : "value",
-        "valueString" : "http://hl7.org/fhir/versions.html#maturity"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "propagate-status"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "excludelogbinaryformat"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "tabbed-snapshots"
-      },
-      {
-        "url" : "value",
-        "valueString" : "true"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
-      "extension" : [{
-        "url" : "code",
-        "valueString" : "wantGen-ttl-html"
-      },
-      {
-        "url" : "value",
-        "valueString" : "false"
-      }],
-      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    },
-    {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/expansion-parameters",
       "valueReference" : {
         "reference" : "Parameters/expansion-parameters"
@@ -735,7 +240,7 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency",
-      "valueCode" : "hl7.fhir.uv.tools.r4#1.1.2"
+      "valueCode" : "hl7.fhir.uv.tools.r4#1.3.1"
     },
     {
       "extension" : [{
@@ -1351,6 +856,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-adverseevent-encounter.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-adverseevent-encounter"
@@ -1367,6 +876,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-adverseevent-suspectentity-instance.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-adverseevent-suspectentity-instance"
@@ -1383,6 +896,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-body-structure-location-qualifier.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-body-structure-location-qualifier"
@@ -1399,6 +916,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-careplan-addresses.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-careplan-addresses"
@@ -1415,6 +936,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-careplan-contributor.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-careplan-contributor"
@@ -1431,6 +956,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-careplan-created.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-careplan-created"
@@ -1447,6 +976,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-composition-attester-mode.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-composition-attester-mode"
@@ -1463,6 +996,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-composition-custodian.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-composition-custodian"
@@ -1479,6 +1016,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-composition-relatesto-code.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-composition-relatesto-code"
@@ -1495,6 +1036,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-composition-section-author.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-composition-section-author"
@@ -1511,6 +1056,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-composition-section-title.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-composition-section-title"
@@ -1527,6 +1076,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-condition-asserted-date.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-condition-asserted-date"
@@ -1543,6 +1096,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-condition-evidence-detail.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-condition-evidence-detail"
@@ -1559,6 +1116,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-condition-icd10gm-diagnosesicherheit.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-condition-icd10gm-diagnosesicherheit"
@@ -1575,6 +1136,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-condition-icd10gm-mehrfachcodierung.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-condition-icd10gm-mehrfachcodierung"
@@ -1591,6 +1156,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-condition-icd10gm-seitenlokalisation.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-condition-icd10gm-seitenlokalisation"
@@ -1607,6 +1176,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-condition-verification-status.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-condition-verification-status"
@@ -1623,6 +1196,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-consent-policyuri.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-consent-policyuri"
@@ -1639,6 +1216,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-consent-provisioncode.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-consent-provisioncode"
@@ -1655,6 +1236,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-consent-provisioncodeperiod.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-consent-provisioncodeperiod"
@@ -1671,6 +1256,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-consent-provisioncodetype.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-consent-provisioncodetype"
@@ -1687,6 +1276,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-consent-provisionperiod.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-consent-provisionperiod"
@@ -1703,6 +1296,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-consent-provisiontype.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-consent-provisiontype"
@@ -1719,6 +1316,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-description.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-description"
@@ -1735,6 +1336,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-device-property-type.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-device-property-type"
@@ -1751,6 +1356,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-devicemetric-source.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-devicemetric-source"
@@ -1767,6 +1376,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-diagnostic-report-conclusion.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-diagnostic-report-conclusion"
@@ -1783,6 +1396,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-diagnosticreport-imagingstudy.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-diagnosticreport-imagingstudy"
@@ -1799,6 +1416,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-documentreference-attachment-size.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-documentreference-attachment-size"
@@ -1815,6 +1436,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-documentreference-attachment-title.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-documentreference-attachment-title"
@@ -1831,6 +1456,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-dokument-documentreference-attachment-creation.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-dokument-documentreference-attachment-creation"
@@ -1847,6 +1476,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-dokument-documentreference-doc-status.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-dokument-documentreference-doc-status"
@@ -1863,6 +1496,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-dokument-documentreference-nlp-processing-status.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-dokument-documentreference-nlp-processing-status"
@@ -1879,6 +1516,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-aufnahmegrund-drittestelle.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-aufnahmegrund-drittestelle"
@@ -1895,6 +1536,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-aufnahmegrund-ersteundzweitestelle"
@@ -1911,6 +1556,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-aufnahmegrund-viertestelle.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-aufnahmegrund-viertestelle"
@@ -1927,6 +1576,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-diagnosis-use.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-diagnosis-use"
@@ -1943,6 +1596,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-entlassungsgrund-drittestelle.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-entlassungsgrund-drittestelle"
@@ -1959,6 +1616,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-entlassungsgrund-ersteundzweitestelle.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-entlassungsgrund-ersteundzweitestelle"
@@ -1975,6 +1636,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-hospitalization-admitsource.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-hospitalization-admitsource"
@@ -1991,6 +1656,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-location-physical-type.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-location-physical-type"
@@ -2007,6 +1676,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-encounter-servicetype.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-encounter-servicetype"
@@ -2023,6 +1696,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-evidencevariable-characteristic-description.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-evidencevariable-characteristic-description"
@@ -2039,6 +1716,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-familymemberhistory-reasoncode.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-familymemberhistory-reasoncode"
@@ -2055,6 +1736,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-familymemberhistory-reasonreference.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-familymemberhistory-reasonreference"
@@ -2071,6 +1756,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-bildgebungsgrund.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-bildgebungsgrund"
@@ -2087,6 +1776,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-bodyheight.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyheight"
@@ -2103,6 +1796,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-bodyweight.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-bodyweight"
@@ -2119,6 +1816,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-instance-burned-in-annotation.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-instance-burned-in-annotation"
@@ -2135,6 +1836,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-instance-image-type.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-instance-image-type"
@@ -2151,6 +1856,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-instance-number.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-instance-number"
@@ -2167,6 +1876,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-instance-pixel-x.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-instance-pixel-x"
@@ -2183,6 +1896,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-instance-pixel-y.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-instance-pixel-y"
@@ -2199,6 +1916,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-instance-slice-thickness.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-instance-slice-thickness"
@@ -2215,6 +1936,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-modality.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-modality"
@@ -2231,6 +1956,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-modality-body-site.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-modality-body-site"
@@ -2247,6 +1976,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-number-instances.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-number-instances"
@@ -2263,6 +1996,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-number-series.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-number-series"
@@ -2279,6 +2016,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-procedure-reference.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-procedure-reference"
@@ -2295,6 +2036,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-contrast-bolus.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-contrast-bolus"
@@ -2311,6 +2056,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-contrast-bolus-details.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-contrast-bolus-details"
@@ -2327,6 +2076,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-convolutional-kernel.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-convolutional-kernel"
@@ -2343,6 +2096,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-ctdi-volume.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-ctdi-volume"
@@ -2359,6 +2116,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-echo-time.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-echo-time"
@@ -2375,6 +2136,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-exposure.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-exposure"
@@ -2391,6 +2156,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-exposure-time.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-exposure-time"
@@ -2407,6 +2176,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-flip-angle.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-flip-angle"
@@ -2423,6 +2196,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-inversion-time.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-inversion-time"
@@ -2439,6 +2216,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-kvp.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-kvp"
@@ -2455,6 +2236,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-laterality.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-laterality"
@@ -2471,6 +2256,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-magnetic-field-strength.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-magnetic-field-strength"
@@ -2487,6 +2276,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-number.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-number"
@@ -2503,6 +2296,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-pulse-frequency.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-pulse-frequency"
@@ -2519,6 +2316,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-radionuclide.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-radionuclide"
@@ -2535,6 +2336,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-radionuclide-half-life.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-radionuclide-half-life"
@@ -2551,6 +2356,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-radionuclide-total-dose.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-radionuclide-total-dose"
@@ -2567,6 +2376,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-radiopharmaceutical.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-radiopharmaceutical"
@@ -2583,6 +2396,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-repetition-time.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-repetition-time"
@@ -2599,6 +2416,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-scanning-sequence.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-scanning-sequence"
@@ -2615,6 +2436,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-scanning-sequence-variant.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-scanning-sequence-variant"
@@ -2631,6 +2456,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-series-type.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-series-type"
@@ -2647,6 +2476,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-slice-thickness.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-slice-thickness"
@@ -2663,6 +2496,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-started.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-started"
@@ -2679,6 +2516,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-tracer-exposure-time.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-tracer-exposure-time"
@@ -2695,6 +2536,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-transducer-frequency.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-transducer-frequency"
@@ -2711,6 +2556,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-transducer-type.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-transducer-type"
@@ -2727,6 +2576,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-ultrasound-color.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color"
@@ -2743,6 +2596,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-units.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-units"
@@ -2759,6 +2616,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-view-position.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-view-position"
@@ -2775,6 +2636,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-imaging-study-series-xray-tube-current.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-imaging-study-series-xray-tube-current"
@@ -2791,6 +2656,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-library-quellregister.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-library-quellregister"
@@ -2807,6 +2676,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-library-relatedartifact-url.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-library-relatedartifact-url"
@@ -2823,6 +2696,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-media-partof.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-media-partof"
@@ -2839,6 +2716,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-dosequantity.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-dosequantity"
@@ -2855,6 +2736,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-doserange.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-doserange"
@@ -2871,6 +2756,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-doserange-high.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-doserange-high"
@@ -2887,6 +2776,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-doserange-low.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-doserange-low"
@@ -2903,6 +2796,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-ratequantity.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-ratequantity"
@@ -2919,6 +2816,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-raterange.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-raterange"
@@ -2935,6 +2836,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-raterange-high.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-raterange-high"
@@ -2951,6 +2856,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-raterange-low.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-raterange-low"
@@ -2967,6 +2876,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-rateratio.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-rateratio"
@@ -2983,6 +2896,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-rateratio-denominator.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-rateratio-denominator"
@@ -2999,6 +2916,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-rateratio-numerator.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-rateratio-numerator"
@@ -3015,6 +2936,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-route.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-route"
@@ -3031,6 +2956,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-dosage-site.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-dosage-site"
@@ -3047,6 +2976,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-ingredient-strength.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-ingredient-strength"
@@ -3063,6 +2996,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-ingredient-strength-denominator.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-ingredient-strength-denominator"
@@ -3079,6 +3016,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-ingredient-strength-numerator.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-ingredient-strength-numerator"
@@ -3095,6 +3036,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-list-mode.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-list-mode"
@@ -3111,6 +3056,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-partof.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-partof"
@@ -3127,6 +3076,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-medication-reasonreference.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-medication-reasonreference"
@@ -3143,6 +3096,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-body-structure.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-body-structure"
@@ -3159,6 +3116,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-bodysite.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-bodysite"
@@ -3175,6 +3136,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-component-interpretation.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-component-interpretation"
@@ -3191,6 +3156,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-encounter.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-encounter"
@@ -3207,6 +3176,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-focus.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-focus"
@@ -3223,6 +3196,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-hasmember.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-hasmember"
@@ -3239,6 +3216,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-interpretation.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-interpretation"
@@ -3255,6 +3236,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-issued.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-issued"
@@ -3271,6 +3256,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-referencerange.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-referencerange"
@@ -3287,6 +3276,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-referencerange-high.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-referencerange-high"
@@ -3303,6 +3296,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-referencerange-low.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-referencerange-low"
@@ -3319,6 +3316,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-series-uid.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-series-uid"
@@ -3335,6 +3336,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-sop-instance-uid.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-sop-instance-uid"
@@ -3351,6 +3356,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-value-ratio.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-value-ratio"
@@ -3367,6 +3376,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-value-ratio-denominator.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-value-ratio-denominator"
@@ -3383,6 +3396,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-observation-value-ratio-numerator.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-observation-value-ratio-numerator"
@@ -3399,6 +3416,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-adresszusatz.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-adresszusatz"
@@ -3415,6 +3436,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-assignerpid.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-assignerpid"
@@ -3431,6 +3456,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-gemeindeschluessel.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-gemeindeschluessel"
@@ -3447,6 +3476,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-hausnummer.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-hausnummer"
@@ -3463,6 +3496,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-otheramtlich.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-otheramtlich"
@@ -3479,6 +3516,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-postfach.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-postfach"
@@ -3495,6 +3536,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-prefix.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-prefix"
@@ -3511,6 +3556,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-prefixqualifier.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-prefixqualifier"
@@ -3527,6 +3576,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-stadtteil.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-stadtteil"
@@ -3543,6 +3596,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-patient-strasse.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-patient-strasse"
@@ -3559,6 +3616,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-procedure-bodysite.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-procedure-bodysite"
@@ -3575,6 +3636,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-procedure-complication.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-procedure-complication"
@@ -3591,6 +3656,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-procedure-dokumentationsdatum.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-procedure-dokumentationsdatum"
@@ -3607,6 +3676,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-procedure-durchfuehrungsabsicht.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-procedure-durchfuehrungsabsicht"
@@ -3623,6 +3696,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-procedure-ops-seitenlokalisation.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-procedure-ops-seitenlokalisation"
@@ -3639,6 +3716,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-procedure-outcome.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-procedure-outcome"
@@ -3655,6 +3736,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-procedure-recorder.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-procedure-recorder"
@@ -3671,6 +3756,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-read-proc-report.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-read-proc-report"
@@ -3687,6 +3776,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-reason-reference.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-reason-reference"
@@ -3703,6 +3796,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-akronym.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-akronym"
@@ -3719,6 +3816,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-arm-name.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-arm-name"
@@ -3735,6 +3836,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-finanzierung.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-finanzierung"
@@ -3751,6 +3856,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-label.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-label"
@@ -3767,6 +3876,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-rekrutierungsstand.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand"
@@ -3783,6 +3896,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-rekrutierungsstand-datum.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand-datum"
@@ -3799,6 +3916,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-rekrutierungsstand-genauigkeit.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand-genauigkeit"
@@ -3815,6 +3936,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-rekrutierungsstart.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstart"
@@ -3831,6 +3956,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-rekrutierungsziel.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-rekrutierungsziel"
@@ -3847,6 +3976,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchstudy-studienregister.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchstudy-studienregister"
@@ -3863,6 +3996,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-researchsubject-consent.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-researchsubject-consent"
@@ -3879,6 +4016,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-servicerequest-reasoncode.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-servicerequest-reasoncode"
@@ -3895,6 +4036,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-servicerequest-reasonreference.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-servicerequest-reasonreference"
@@ -3911,6 +4056,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-servicerequest-supportinginfo.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-servicerequest-supportinginfo"
@@ -3927,6 +4076,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-collection-body-site.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-collection-body-site"
@@ -3943,6 +4096,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-collection-method.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-collection-method"
@@ -3959,6 +4116,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-container-additive.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-container-additive"
@@ -3975,6 +4136,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-diagnose.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-diagnose"
@@ -3991,6 +4156,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-processing-additive.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-processing-additive"
@@ -4007,6 +4176,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-processing-date.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-processing-date"
@@ -4023,6 +4196,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-processing-procedure.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-processing-procedure"
@@ -4039,6 +4216,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-specimen-request.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-specimen-request"
@@ -4055,6 +4236,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-supporting-info.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-supporting-info"
@@ -4071,6 +4256,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-task-for.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-task-for"
@@ -4087,6 +4276,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-task-reasoncode.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-task-reasoncode"
@@ -4103,6 +4296,10 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "SearchParameter-mii-sp-meta-task-reasonreference.html"
+      },
+      {
+        "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-ImplementationGuide.definition.resource.profile",
+        "valueCanonical" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/StructureDefinition/mii-pr-meta-searchparameter"
       }],
       "reference" : {
         "reference" : "SearchParameter/mii-sp-meta-task-reasonreference"
@@ -4112,10 +4309,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "_title" : {
@@ -4133,10 +4326,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
       },
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "Home",
         "_title" : {
@@ -4155,10 +4344,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "guidance.html"
-        }],
         "nameUrl" : "guidance.html",
         "title" : "Guidance",
         "_title" : {
@@ -4176,10 +4361,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         },
         "generation" : "markdown",
         "page" : [{
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "implementer-guidance.html"
-          }],
           "nameUrl" : "implementer-guidance.html",
           "title" : "Guidance for Implementers",
           "_title" : {
@@ -4198,10 +4379,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "conventions.html"
-          }],
           "nameUrl" : "conventions.html",
           "title" : "Module Conventions",
           "_title" : {
@@ -4220,10 +4397,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
           "generation" : "markdown"
         },
         {
-          "extension" : [{
-            "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-            "valueUrl" : "uml-diagrams.html"
-          }],
           "nameUrl" : "uml-diagrams.html",
           "title" : "UML Diagrams",
           "_title" : {
@@ -4243,10 +4416,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         }]
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "security-and-privacy.html"
-        }],
         "nameUrl" : "security-and-privacy.html",
         "title" : "Security and Privacy",
         "_title" : {
@@ -4265,10 +4434,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "_title" : {
@@ -4287,10 +4452,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "extensions.html"
-        }],
         "nameUrl" : "extensions.html",
         "title" : "Extensions",
         "_title" : {
@@ -4309,10 +4470,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "capability-statements.html"
-        }],
         "nameUrl" : "capability-statements.html",
         "title" : "Capability Statements",
         "_title" : {
@@ -4331,10 +4488,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "search-parameters.html"
-        }],
         "nameUrl" : "search-parameters.html",
         "title" : "Search Parameters",
         "_title" : {
@@ -4353,10 +4506,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "logical-models.html"
-        }],
         "nameUrl" : "logical-models.html",
         "title" : "Logical Models",
         "_title" : {
@@ -4375,10 +4524,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "code-systems.html"
-        }],
         "nameUrl" : "code-systems.html",
         "title" : "Code Systems",
         "_title" : {
@@ -4397,10 +4542,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "examples.html"
-        }],
         "nameUrl" : "examples.html",
         "title" : "Examples",
         "_title" : {
@@ -4419,10 +4560,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "downloads.html"
-        }],
         "nameUrl" : "downloads.html",
         "title" : "Downloads",
         "_title" : {
@@ -4441,10 +4578,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "changes.html"
-        }],
         "nameUrl" : "changes.html",
         "title" : "Changelog",
         "_title" : {
@@ -4463,10 +4596,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "metadata.html"
-        }],
         "nameUrl" : "metadata.html",
         "title" : "Metadata Overview",
         "_title" : {
@@ -4485,10 +4614,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "version-history.html"
-        }],
         "nameUrl" : "version-history.html",
         "title" : "Versioning",
         "_title" : {
@@ -4507,10 +4632,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "ImplementationGuide-mii-ig-meta.html"
-        }],
         "nameUrl" : "ImplementationGuide-mii-ig-meta.html",
         "title" : "MII ImplementationGuide Resource",
         "_title" : {
@@ -4529,10 +4650,6 @@ Expansion parameters are query parameters that can be passed to a `ValueSet` `$e
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "translationinfo.html"
-        }],
         "nameUrl" : "translationinfo.html",
         "title" : "Translation Information",
         "_title" : {

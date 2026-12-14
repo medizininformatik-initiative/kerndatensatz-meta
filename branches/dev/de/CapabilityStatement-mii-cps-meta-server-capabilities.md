@@ -14,6 +14,8 @@
  
 Anforderungs-CapabilityStatement mit den Ressourcentypen und den im Meta-Modul definierten SearchParametern. Es ist informativ und legt keine normativen Serveranforderungen fest; die CapabilityStatements der einzelnen MII-Module referenzieren diese SearchParameter. 
 
+### Implementierungsleitfäden
+
  [Rohdatei der OpenAPI-/Swagger-Definition](../mii-cps-meta-server-capabilities.openapi.json) | [Download](../mii-cps-meta-server-capabilities.openapi.json) 
 
 
