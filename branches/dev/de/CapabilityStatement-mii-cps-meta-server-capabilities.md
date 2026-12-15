@@ -1,18 +1,6 @@
 # MII CapabilityStatement Meta Server Capabilities - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CapabilityStatement Meta Server Capabilities**
-
 ## CapabilityStatement: MII CapabilityStatement Meta Server Capabilities (Experimentell) 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/CapabilityStatement/mii-cps-meta-server-capabilities | *Version*:2027.0.0 |
-| Draft Stand: 2026-12-14 | *Maschinenlesbarer Name*:MII_CPS_Meta_Server_Capabilities |
-
- 
-Anforderungs-CapabilityStatement mit den Ressourcentypen und den im Meta-Modul definierten SearchParametern. Es ist informativ und legt keine normativen Serveranforderungen fest; die CapabilityStatements der einzelnen MII-Module referenzieren diese SearchParameter. 
 
 ### Implementierungsleitfäden
 

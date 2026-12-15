@@ -1,8 +1,5 @@
 # Extensions - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Extensions**
-
 ## Extensions
 
 The Meta module defines one extension:

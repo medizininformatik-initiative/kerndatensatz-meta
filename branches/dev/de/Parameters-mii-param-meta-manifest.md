@@ -1,9 +1,5 @@
 # mii-param-meta-manifest - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-param-meta-manifest**
-
 ## Parameters: mii-param-meta-manifest
 
 

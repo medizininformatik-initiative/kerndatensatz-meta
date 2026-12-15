@@ -1,18 +1,6 @@
 # mii-sp-meta-dokument-documentreference-nlp-processing-status - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-dokument-documentreference-nlp-processing-status**
-
 ## SearchParameter: mii-sp-meta-dokument-documentreference-nlp-processing-status 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-dokument-documentreference-nlp-processing-status | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_DocumentReference_NLP_Processing_Status |
-
- 
-Suchparameter für DocumentReference.extension[nlp-processing-status].valueCodeableConcept 
 
 
 

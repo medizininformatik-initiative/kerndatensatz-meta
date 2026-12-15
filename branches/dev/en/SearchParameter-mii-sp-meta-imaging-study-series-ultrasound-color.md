@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-series-ultrasound-color - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-ultrasound-color**
-
 ## SearchParameter: mii-sp-meta-imaging-study-series-ultrasound-color 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-ultrasound-color | *Version*:2027.0.0 |
-| Active as of 2026-12-14 | *Computable Name*:MII_SP_Bildgebung_Imaging_Study_Series_Ultrasound_Color |
-
- 
-ImagingStudy.series.extension.ultrasoundColor 
 
 
 

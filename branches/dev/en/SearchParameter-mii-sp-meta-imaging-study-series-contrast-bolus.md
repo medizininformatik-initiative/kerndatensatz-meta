@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-series-contrast-bolus - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-contrast-bolus**
-
 ## SearchParameter: mii-sp-meta-imaging-study-series-contrast-bolus 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-contrast-bolus | *Version*:2027.0.0 |
-| Active as of 2025-11-06 | *Computable Name*:MII_SP_Bildgebung_Imaging_Study_Series_Contrast_Bolus |
-
- 
-Suchparameter für ImagingStudy.series.extension.contrastBolus 
 
 
 

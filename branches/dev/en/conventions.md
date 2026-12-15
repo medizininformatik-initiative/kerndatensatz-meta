@@ -1,9 +1,5 @@
 # Module Conventions - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **Module Conventions**
-
 ## Module Conventions
 
 This page describes conventions that the KDS modules apply to their artifacts and examples. The Meta module documents them because they apply across modules. They are implemented as a shared library of FSH `RuleSet` definitions that each module inserts into its artifacts; see [input/fsh/rulesets](https://github.com/medizininformatik-initiative/kerndatensatz-meta/tree/main/input/fsh/rulesets).

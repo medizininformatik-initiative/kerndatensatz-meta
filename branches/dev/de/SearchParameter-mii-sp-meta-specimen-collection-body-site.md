@@ -1,18 +1,6 @@
 # mii-sp-meta-specimen-collection-body-site - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-specimen-collection-body-site**
-
 ## SearchParameter: mii-sp-meta-specimen-collection-body-site 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-collection-body-site | *Version*:2027.0.0 |
-| Retired Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Specimen_Collection_Body_Site |
-
- 
-SearchParameter for Specimen.collection.bodySite 
 
 
 

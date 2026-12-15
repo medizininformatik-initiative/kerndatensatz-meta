@@ -1,8 +1,5 @@
 # Profiles - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Profiles**
-
 ## Profiles
 
 The Meta module defines one profile:

@@ -1,18 +1,6 @@
 # mii-sp-meta-researchstudy-rekrutierungsstand-genauigkeit - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-researchstudy-rekrutierungsstand-genauigkeit**
-
 ## SearchParameter: mii-sp-meta-researchstudy-rekrutierungsstand-genauigkeit 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-researchstudy-rekrutierungsstand-genauigkeit | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_ResearchStudy_RekrutierungsstandGenauigkeit |
-
- 
-Suchparameter für ResearchStudy.extension:Rekrutierung.extension:rekrutierungsstand-genauigkeit 
 
 
 

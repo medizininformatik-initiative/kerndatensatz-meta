@@ -1,23 +1,6 @@
 # mii-sp-meta-description - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-description**
-
 ## SearchParameter: mii-sp-meta-description 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-description | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Bildgebung_Description |
-
- 
-
-| | | |
-| :--- | :--- | :--- |
-| Suchparameter für CarePlan.description | ImagingStudy.description | ImagingStudy.series.description |
-
- 
 
 
 

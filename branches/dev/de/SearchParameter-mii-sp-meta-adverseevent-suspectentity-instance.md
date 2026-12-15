@@ -1,18 +1,6 @@
 # mii-sp-meta-adverseevent-suspectentity-instance - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-adverseevent-suspectentity-instance**
-
 ## SearchParameter: mii-sp-meta-adverseevent-suspectentity-instance 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-adverseevent-suspectentity-instance | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_AdverseEvent_SuspectEntity_Instance |
-
- 
-SearchParameter for AdverseEvent.suspectEntity.instance 
 
 
 

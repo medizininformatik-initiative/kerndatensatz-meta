@@ -1,18 +1,6 @@
 # mii-sp-meta-documentreference-attachment-title - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-documentreference-attachment-title**
-
 ## SearchParameter: mii-sp-meta-documentreference-attachment-title 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-documentreference-attachment-title | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_DocumentReference_Attachment_Title |
-
- 
-Suchparameter für DocumentReference.content.attachment.title 
 
 
 

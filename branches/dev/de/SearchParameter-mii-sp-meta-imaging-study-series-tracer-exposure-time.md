@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-series-tracer-exposure-time - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-tracer-exposure-time**
-
 ## SearchParameter: mii-sp-meta-imaging-study-series-tracer-exposure-time 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-tracer-exposure-time | *Version*:2027.0.0 |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_Tracer_Exposure_Time |
-
- 
-Suchparameter für ImagingStudy.series.tracerExposureTime 
 
 
 

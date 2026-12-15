@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-bodyheight - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-imaging-study-bodyheight**
-
 ## SearchParameter: mii-sp-meta-imaging-study-bodyheight 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyheight | *Version*:2027.0.0 |
-| Active as of 2026-12-02 | *Computable Name*:MII_SP_Bildgebung_Imaging_Study_Bodyheight |
-
- 
-Suchparameter für ImagingStudy.Extension.Bodyheight 
 
 
 

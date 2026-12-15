@@ -1,18 +1,6 @@
 # mii-sp-meta-procedure-complication - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-procedure-complication**
-
 ## SearchParameter: mii-sp-meta-procedure-complication 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-procedure-complication | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Procedure_Complication |
-
- 
-SearchParameter for Procedure.complication 
 
 
 

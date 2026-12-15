@@ -1,18 +1,6 @@
 # mii-sp-meta-patient-gemeindeschluessel - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-patient-gemeindeschluessel**
-
 ## SearchParameter: mii-sp-meta-patient-gemeindeschluessel 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-gemeindeschluessel | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Patient_Gemeindeschluessel |
-
- 
-Suchparameter für Patient.address.city.extension:gemeindeschluessel 
 
 
 

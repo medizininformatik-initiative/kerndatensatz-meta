@@ -1,23 +1,6 @@
 # mii-sp-meta-medication-dosage-rateratio - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-medication-dosage-rateratio**
-
 ## SearchParameter: mii-sp-meta-medication-dosage-rateratio 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-rateratio | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Medication_Dosage_RateRatio |
-
- 
-
-| | | |
-| :--- | :--- | :--- |
-| MedicationStatement.dosage.doseAndRate.rate.ofType(Ratio) | MedicationAdministration.dosage.rate.ofType(Ratio) | MedicationRequest.dosageInstruction.doseAndRate.rate.ofType(Ratio) |
-
- 
 
 
 

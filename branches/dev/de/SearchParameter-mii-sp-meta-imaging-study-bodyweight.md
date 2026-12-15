@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-bodyweight - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-bodyweight**
-
 ## SearchParameter: mii-sp-meta-imaging-study-bodyweight 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-bodyweight | *Version*:2027.0.0 |
-| Active Stand: 2026-12-02 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Bodyweight |
-
- 
-Suchparameter für ImagingStudy.Extension.Bodyweight 
 
 
 

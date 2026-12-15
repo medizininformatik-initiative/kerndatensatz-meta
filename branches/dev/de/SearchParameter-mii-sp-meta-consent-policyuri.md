@@ -1,18 +1,6 @@
 # mii-sp-meta-consent-policyuri - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-consent-policyuri**
-
 ## SearchParameter: mii-sp-meta-consent-policyuri 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-consent-policyuri | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Consent_PolicyUri |
-
- 
-Suche in der Policy URI (versionsspezifische Policy / Broad Consent) 
 
 
 

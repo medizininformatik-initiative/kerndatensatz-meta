@@ -1,18 +1,6 @@
 # mii-sp-meta-careplan-created - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-careplan-created**
-
 ## SearchParameter: mii-sp-meta-careplan-created 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-careplan-created | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_CarePlan_Created |
-
- 
-SearchParameter for CarePlan.created 
 
 
 

@@ -2,7 +2,7 @@
    ======================================================================
 
    PALETTE FILE ONLY. This file declares CSS custom properties and nothing
-   else: the fhir2.base.template (0.1.0) variables from project.css (":root"
+   else: the fhir2.base.template (1.1.1) variables from project.css (":root"
    block, variables 1-32) plus the template's own --ig-table-* and
    --ig-highlight-* variables consumed by the brand-independent rule blocks in
    template-base.css. It is linked by includes/fragment-css.html ONLY when the

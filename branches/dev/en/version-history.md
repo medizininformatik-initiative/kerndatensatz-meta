@@ -1,8 +1,5 @@
 # Versioning - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Versioning**
-
 ## Versioning
 
 ### Version scheme

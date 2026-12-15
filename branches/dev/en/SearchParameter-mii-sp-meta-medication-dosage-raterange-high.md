@@ -1,23 +1,6 @@
 # mii-sp-meta-medication-dosage-raterange-high - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-medication-dosage-raterange-high**
-
 ## SearchParameter: mii-sp-meta-medication-dosage-raterange-high 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-raterange-high | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Medication_Dosage_RateRangeHigh |
-
- 
-
-| | |
-| :--- | :--- |
-| Suchparameter für MedicationStatement.dosage.doseAndRate.rateRange.high | MedicationRequest.dosageInstruction.doseAndRate.rateRange.high |
-
- 
 
 
 

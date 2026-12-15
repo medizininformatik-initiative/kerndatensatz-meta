@@ -299,6 +299,12 @@
       profilePick.addEventListener("change", function () { profileInput.value = profilePick.value; });
     }
     var button = form.querySelector("button[type=submit]");
+    /* The button ships disabled, so the form cannot be submitted before this
+     * script has wired it or without JavaScript: a plain submit would put the
+     * pasted instance into the page URL. A disabled default button also blocks
+     * implicit submission (Enter). This replaces the former inline
+     * onsubmit="return false", which IG Publisher 3.0.10+ rejects. */
+    if (button) button.disabled = false;
     var status = form.querySelector(".ig-validate-status");
     var result = form.querySelector(".ig-validate-result");
     var labels = {

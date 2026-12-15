@@ -1,9 +1,5 @@
 # MII Meta SearchParameter Collection Bundle - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII Meta SearchParameter Collection Bundle**
-
 ## Beispiel Bundle: MII Meta SearchParameter Collection Bundle
 
 

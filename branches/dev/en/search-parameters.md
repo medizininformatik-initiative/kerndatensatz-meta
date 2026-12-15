@@ -1,8 +1,5 @@
 # Search Parameters - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Search Parameters**
-
 ## Search Parameters
 
 The Meta module defines the search parameters that are shared across the modules of the MII core data set. The table lists every active search parameter, ordered by the resource type it applies to.

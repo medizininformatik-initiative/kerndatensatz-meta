@@ -1,18 +1,6 @@
 # mii-sp-meta-encounter-hospitalization-admitsource - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-encounter-hospitalization-admitsource**
-
 ## SearchParameter: mii-sp-meta-encounter-hospitalization-admitsource 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-encounter-hospitalization-admitsource | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Encounter_Hospitalization_AdmitSource |
-
- 
-Suchparameter für Encounter.hospitalization.admitSource 
 
 
 

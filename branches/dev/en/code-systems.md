@@ -1,8 +1,5 @@
 # Code Systems - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Code Systems**
-
 ## Code Systems
 
 The Meta module publishes one CodeSystem:

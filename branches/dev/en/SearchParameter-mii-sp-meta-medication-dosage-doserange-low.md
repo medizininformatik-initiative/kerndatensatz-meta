@@ -1,23 +1,6 @@
 # mii-sp-meta-medication-dosage-doserange-low - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-medication-dosage-doserange-low**
-
 ## SearchParameter: mii-sp-meta-medication-dosage-doserange-low 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-dosage-doserange-low | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Medication_Dosage_DoseRangeLow |
-
- 
-
-| | |
-| :--- | :--- |
-| Suchparameter für MedicationStatement.dosage.doseAndRate.doseRange.low | MedicationRequest.dosageInstruction.doseAndRate.doseRange.low |
-
- 
 
 
 

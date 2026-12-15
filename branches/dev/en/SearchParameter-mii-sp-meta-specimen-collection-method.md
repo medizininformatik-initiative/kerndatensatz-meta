@@ -1,18 +1,6 @@
 # mii-sp-meta-specimen-collection-method - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-specimen-collection-method**
-
 ## SearchParameter: mii-sp-meta-specimen-collection-method 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-collection-method | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Specimen_Collection_Method |
-
- 
-SearchParameter for Specimen.collection.method 
 
 
 

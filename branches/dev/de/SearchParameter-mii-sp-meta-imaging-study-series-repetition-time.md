@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-series-repetition-time - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-repetition-time**
-
 ## SearchParameter: mii-sp-meta-imaging-study-series-repetition-time 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-repetition-time | *Version*:2027.0.0 |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_Repetition_Time |
-
- 
-Suchparameter für ImagingStudy.series.extension.repetitionTime 
 
 
 

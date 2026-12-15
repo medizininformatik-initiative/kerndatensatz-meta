@@ -1,18 +1,6 @@
 # mii-sp-meta-specimen-container-additive - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-specimen-container-additive**
-
 ## SearchParameter: mii-sp-meta-specimen-container-additive 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-specimen-container-additive | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Specimen_Container_Additive |
-
- 
-SearchParameter for Specimen.container.additive 
 
 
 

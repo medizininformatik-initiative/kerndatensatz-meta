@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-instance-image-type - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-instance-image-type**
-
 ## SearchParameter: mii-sp-meta-imaging-study-instance-image-type 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-instance-image-type | *Version*:2027.0.0 |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Instance_Image_Type |
-
- 
-Suchparameter für ImagingStudy.series.instance.extension.imageType 
 
 
 

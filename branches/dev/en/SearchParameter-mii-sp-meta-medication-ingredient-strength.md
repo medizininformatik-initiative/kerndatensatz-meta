@@ -1,18 +1,6 @@
 # mii-sp-meta-medication-ingredient-strength - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-medication-ingredient-strength**
-
 ## SearchParameter: mii-sp-meta-medication-ingredient-strength 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-medication-ingredient-strength | *Version*:2027.0.0 |
-| Active as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Medication_Ingredient_Strength |
-
- 
-Suchparameter für Medication.ingredient.strength 
 
 
 

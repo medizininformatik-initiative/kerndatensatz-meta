@@ -1,18 +1,6 @@
 # mii-sp-meta-observation-encounter - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-observation-encounter**
-
 ## SearchParameter: mii-sp-meta-observation-encounter 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-encounter | *Version*:2027.0.0 |
-| Retired as of 2026-09-01 | *Computable Name*:MII_SP_Meta_Observation_Encounter |
-
- 
-SearchParameter for Observation.encounter 
 
 
 

@@ -1,18 +1,6 @@
 # mii-sp-meta-patient-prefixqualifier - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-patient-prefixqualifier**
-
 ## SearchParameter: mii-sp-meta-patient-prefixqualifier 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-patient-prefixqualifier | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Patient_PrefixQualifier |
-
- 
-Suchparameter für Patient.name.prefix.extension:prefix-qualifier 
 
 
 

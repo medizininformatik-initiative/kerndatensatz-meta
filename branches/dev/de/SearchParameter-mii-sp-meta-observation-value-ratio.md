@@ -1,18 +1,6 @@
 # mii-sp-meta-observation-value-ratio - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-observation-value-ratio**
-
 ## SearchParameter: mii-sp-meta-observation-value-ratio 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-observation-value-ratio | *Version*:2027.0.0 |
-| Active Stand: 2026-09-01 | *Maschinenlesbarer Name*:MII_SP_Meta_Observation_Value_Ratio |
-
- 
-SearchParameter for Observation.valueRatio 
 
 
 

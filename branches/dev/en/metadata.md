@@ -1,8 +1,5 @@
 # Metadata Overview - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* **Metadata Overview**
-
 ## Metadata Overview
 
 This page describes the computable metadata of the Meta module. The metadata supports discovery, validation, governance, versioning, and reuse of the guide's FHIR artifacts.

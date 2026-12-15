@@ -1,18 +1,6 @@
 # mii-sp-meta-diagnostic-report-conclusion - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-diagnostic-report-conclusion**
-
 ## SearchParameter: mii-sp-meta-diagnostic-report-conclusion 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-diagnostic-report-conclusion | *Version*:2027.0.0 |
-| Active as of 2025-11-06 | *Computable Name*:MII_SP_Bildgebung_Diagnostic_Report_Conclusion |
-
- 
-Suchparameter für DiagnosticReport.conclusion 
 
 
 

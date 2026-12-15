@@ -1,18 +1,6 @@
 # mii-sp-meta-imaging-study-series-xray-tube-current - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **mii-sp-meta-imaging-study-series-xray-tube-current**
-
 ## SearchParameter: mii-sp-meta-imaging-study-series-xray-tube-current 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-imaging-study-series-xray-tube-current | *Version*:2027.0.0 |
-| Active Stand: 2025-11-06 | *Maschinenlesbarer Name*:MII_SP_Bildgebung_Imaging_Study_Series_xRay_Tube_Current |
-
- 
-Suchparameter für ImagingStudy.series.extension.xRayTubeCurrent 
 
 
 

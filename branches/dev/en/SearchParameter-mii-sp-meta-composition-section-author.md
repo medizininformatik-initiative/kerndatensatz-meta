@@ -1,18 +1,6 @@
 # mii-sp-meta-composition-section-author - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-composition-section-author**
-
 ## SearchParameter: mii-sp-meta-composition-section-author 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-composition-section-author | *Version*:2027.0.0 |
-| Active as of 2025-11-06 | *Computable Name*:MII_SP_Bildgebung_Composition_Section_Author |
-
- 
-Suchparameter für Composition.section.author 
 
 
 

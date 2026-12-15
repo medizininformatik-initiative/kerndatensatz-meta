@@ -1,19 +1,6 @@
 # MII CS Meta DIZ Standorte - MII IG Meta v2027.0.0
 
-* [**Inhaltsverzeichnis**](toc.md)
-* [**Artefaktübersicht**](artifacts.md)
-* **MII CS Meta DIZ Standorte**
-
 ## CodeSystem: MII CS Meta DIZ Standorte 
-
-| | |
-| :--- | :--- |
-| *Offizielle URL*:https://www.medizininformatik-initiative.de/fhir/core/CodeSystem/core-location-identifier | *Version*:2027.0.0 |
-| Active Stand: 2026-10-19 | *Maschinenlesbarer Name*:MII_CS_Meta_DIZ_Standorte |
-| **Copyright/Rechtliches**: Medizininformatik-Initiative | |
-
- 
-Medizininformatik-Initiative Standorte 
 
 Dieses vollständige, aktive CodeSystem identifiziert 52 Standorte der Medizininformatik-Initiative. Seine kanonische URL verbleibt absichtlich im MII-Core-Namensraum. Die nachfolgenden erzeugten Artefaktabschnitte stellen die Konzeptliste sowie die JSON- und XML-Darstellungen bereit.
 

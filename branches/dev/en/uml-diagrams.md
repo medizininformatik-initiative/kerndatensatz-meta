@@ -1,9 +1,5 @@
 # UML Diagrams - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Guidance**](guidance.md)
-* **UML Diagrams**
-
 ## UML Diagrams
 
 The module contains no UML diagrams.

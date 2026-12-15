@@ -1,18 +1,6 @@
 # mii-sp-meta-condition-asserted-date - MII IG Meta v2027.0.0
 
-* [**Table of Contents**](toc.md)
-* [**Artifacts Summary**](artifacts.md)
-* **mii-sp-meta-condition-asserted-date**
-
 ## SearchParameter: mii-sp-meta-condition-asserted-date 
-
-| | |
-| :--- | :--- |
-| *Official URL*:https://www.medizininformatik-initiative.de/fhir/modul-meta/SearchParameter/mii-sp-meta-condition-asserted-date | *Version*:2027.0.0 |
-| Active as of 2026-09-10 | *Computable Name*:MII_SP_Meta_Condition_Asserted_Date |
-
- 
-Suchparameter für Condition.extension:assertedDate (Standardextension http://hl7.org/fhir/StructureDefinition/condition-assertedDate) 
 
 
 
