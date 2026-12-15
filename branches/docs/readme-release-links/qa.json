@@ -1,0 +1,21 @@
+{
+  "url" : "https://www.medizininformatik-initiative.de/fhir/modul-meta/ImplementationGuide/mii-ig-meta",
+  "name" : "MII_IG_Meta",
+  "title" : "MII IG Meta",
+  "description" : "The Meta module contains foundational artifacts used by all other MII implementation guides.",
+  "ig-date" : "2026-12-14",
+  "status" : "active",
+  "package-id" : "de.medizininformatikinitiative.kerndatensatz.meta",
+  "ig-ver" : "2027.0.0",
+  "date" : "Tue, 15 Dec, 2026 10:01:17 +0000",
+  "dateISO8601" : "2026-12-15T10:01:17+00:00",
+  "errs" : 0,
+  "warnings" : 952,
+  "hints" : 610,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 2326956544
+}
